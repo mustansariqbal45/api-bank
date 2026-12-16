@@ -1,0 +1,17 @@
+{
+  "architecture": "direct",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "temperature": 0.0,
+  "repeats": 5,
+  "timeout_seconds": 300,
+  "max_steps": 14,
+  "step_limits": {
+    "minimum": 6,
+    "maximum": 16
+  },
+  "task_count": 10,
+  "started_at": "2026-09-08T13:57:58.642875+00:00",
+  "output_dir": "run_logs/reports/direct_qwen35_100_tests_20260908",
+  "model": "qwen3.5:latest",
+  "completed_at": "2026-09-08T15:22:31.815262+00:00"
+}

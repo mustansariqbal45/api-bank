@@ -1,0 +1,23 @@
+{
+  "architecture": "direct",
+  "model": "qwen3.5:latest",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "temperature": 0,
+  "repeats": 5,
+  "timeout_seconds": 300,
+  "max_steps": 14,
+  "tool_set": "all",
+  "step_limits": {
+    "minimum": 6,
+    "maximum": 16
+  },
+  "task_count": 30,
+  "suite": "trajectory_30_suite.json",
+  "seed": 42,
+  "runtime": {
+    "ollama_version": "0.40.16",
+    "model_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7"
+  },
+  "started_at": "2026-11-23T13:25:49.319060+00:00",
+  "output_dir": "run_logs/supplement/s2_alltools_direct"
+}

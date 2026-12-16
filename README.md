@@ -23,7 +23,7 @@ Recent research has demonstrated that Large Language Models (LLMs) can enhance t
 ![ability](./figures/three_ability.png)
 
 ## Demo
-As far as we know, there is a conflict between the dependencies of the `googletrans` package and the dependencies of the `gradio` package, which may cause the demo not to run properly. There is no good solution, you can uninstall `googletrans` first when using the demo.
+The main dependency set now avoids the older `googletrans` package because it frequently breaks modern Python environments. If you need the `Translate` API specifically, install `googletrans` separately after the main setup and treat it as optional.
 
 ```
 python demo.py

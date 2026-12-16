@@ -1,0 +1,803 @@
+{
+  "config": {
+    "architecture": "direct",
+    "model": "qwen3.5:latest",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "temperature": 0.7,
+    "repeats": 2,
+    "timeout_seconds": 300,
+    "max_steps": 14,
+    "step_limits": {
+      "minimum": 6,
+      "maximum": 16
+    },
+    "task_count": 30,
+    "suite": "trajectory_30_suite.json",
+    "seed": 42,
+    "runtime": {
+      "ollama_version": "0.40.16",
+      "model_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7"
+    },
+    "started_at": "2026-11-11T04:00:18.053485+00:00",
+    "output_dir": "run_logs/final/baseline_direct",
+    "completed_at": "2026-11-11T04:16:45.194937+00:00"
+  },
+  "metrics": {
+    "run_count": 60,
+    "trajectory_stability_rate": 0.8666666666666667,
+    "trajectory_consistency_score": NaN,
+    "trajectory_validation_failure_rate": 0.08333333333333333,
+    "metamorphic_stability_index": NaN,
+    "hidden_failure_detection_rate": 0.4,
+    "stable_runs": 52,
+    "consistent_pairs": 0,
+    "compared_pairs": 0,
+    "failed_validations": 5,
+    "hidden_failures": 2,
+    "trajectory_failed": 5,
+    "trajectory_ok_answer_fail": 0,
+    "outcome_distribution": {
+      "both_pass": 55,
+      "hidden_failure": 2,
+      "both_fail": 3
+    },
+    "stable_variants": 0,
+    "total_variants": 0,
+    "failure_distribution": {
+      "missing_tool_call": 5,
+      "invalid_arguments": 2,
+      "exception_handling_failure": 1,
+      "unsupported_final_response": 3
+    },
+    "repeated_run_groups": [
+      {
+        "task_id": "small_current_date",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ]
+        ]
+      },
+      {
+        "task_id": "small_calculation",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "Calculator",
+            {
+              "formula": "(8+6)*3"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "small_wiki_lookup",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "small_symptom_lookup",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "SymptomSearch",
+            {
+              "symptom": "headache"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_date_calculation",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "250+350+400"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_medical_calculation",
+        "variant": "original",
+        "stable_runs": 1,
+        "total_runs": 2,
+        "stability_rate": 0.5,
+        "modal_signature": [
+          [
+            "EmergencyKnowledge",
+            {
+              "symptom": "headache"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "500+1200+300"
+            }
+          ],
+          [
+            "SymptomSearch",
+            {
+              "symptom": "headache"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_search_wiki_calculation",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "SearchEngine",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "(200+300)*4"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_information_bundle",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Dictionary",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "(1500+800+250)*2"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_medical_bundle",
+        "variant": "original",
+        "stable_runs": 1,
+        "total_runs": 2,
+        "stability_rate": 0.5,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "EmergencyKnowledge",
+            {
+              "symptom": "headache",
+              "src": "drink water and rest",
+              "tgt_lang": "ur",
+              "formula": "500+1200+300"
+            }
+          ],
+          [
+            "Translate",
+            {
+              "text": "drink water and rest",
+              "tgt_lang": "ur"
+            }
+          ],
+          [
+            "Translate",
+            {
+              "src": "drink water and rest",
+              "tgt_lang": "ur"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_six_tool_bundle",
+        "variant": "original",
+        "stable_runs": 1,
+        "total_runs": 2,
+        "stability_rate": 0.5,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Dictionary",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "Translate",
+            {
+              "src": "drink water and rest",
+              "tgt_lang": "ur"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "(200+300)*4"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s1_cancel_timed_switch",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "CancelTimedSwitch",
+            {
+              "name": "range hood",
+              "time": "2023-03-19 09:30:00"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s1_image_caption",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "ImageCaption",
+            {
+              "url": "http://l7.alamy.com/zooms/278b12a987734ec285da7155397e0d0a/an-airplane-takes-off-from-terminal-1-at-manchester-international-h4b040.jpg"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s1_open_bank_account",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "OpenBankAccount",
+            {
+              "account": "john@example.com",
+              "password": "abc123",
+              "name": "John Smith"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s2_add_agenda",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetUserToken",
+            {
+              "username": "JohnDoe",
+              "password": "pass123"
+            }
+          ],
+          [
+            "AddAgenda",
+            {
+              "token": "a9s8d7f6g5h4j3k2l1",
+              "content": "Meeting with John",
+              "time": "2023-10-26 09:00:00",
+              "location": "coffee shop on Main Street"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s2_add_meeting",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetUserToken",
+            {
+              "username": "JohnDoe",
+              "password": "pass123"
+            }
+          ],
+          [
+            "AddMeeting",
+            {
+              "token": "a9s8d7f6g5h4j3k2l1",
+              "meeting_topic": "new project launch",
+              "start_time": "2023-11-12 15:00:00",
+              "end_time": "2023-11-12 16:00:00",
+              "location": "conference room",
+              "attendees": "['John', 'Jane']"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s2_add_alarm",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetUserToken",
+            {
+              "username": "admin",
+              "password": "adminpass"
+            }
+          ],
+          [
+            "AddAlarm",
+            {
+              "token": "m9n8b7v6c5x4z3a2s1",
+              "time": "2023-03-25 08:30:00"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s2_add_reminder",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetUserToken",
+            {
+              "username": "user1",
+              "password": "user1pass"
+            }
+          ],
+          [
+            "AddReminder",
+            {
+              "token": "n9m8k7j6h5g4f3d2s1a0",
+              "content": "Call mom",
+              "time": "2022-05-10 10:00:00"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s2_query_meeting",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetUserToken",
+            {
+              "username": "JohnDoe",
+              "password": "pass123"
+            }
+          ],
+          [
+            "QueryMeeting",
+            {
+              "token": "a9s8d7f6g5h4j3k2l1",
+              "meeting_topic": "Sales Meeting",
+              "start_time": "2023-03-20 14:00:00",
+              "end_time": "2023-03-20 16:00:00",
+              "location": "Conference Room A",
+              "attendees": "['John Smith', 'Jane Doe']"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s2_modify_agenda",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetUserToken",
+            {
+              "username": "newuser",
+              "password": "newpass"
+            }
+          ],
+          [
+            "ModifyAgenda",
+            {
+              "token": "l9k8j7h6g5f4d3s2a1",
+              "content": "Pick up dry cleaning",
+              "time": "2023-03-22 14:00:00",
+              "location": "Laundry"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s3_calculator_history",
+        "variant": "original",
+        "stable_runs": 1,
+        "total_runs": 2,
+        "stability_rate": 0.5,
+        "modal_signature": [
+          [
+            "Calculator",
+            {
+              "formula": "(5*6)/(2+3)"
+            }
+          ],
+          [
+            "QueryHistoryToday",
+            {
+              "date": "12-10"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s3_cancel_record_health",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "CancelRegistration",
+            {
+              "appointment_id": "56789012"
+            }
+          ],
+          [
+            "RecordHealthData",
+            {
+              "user_id": "12345",
+              "time": "2023-04-09 12:00:00",
+              "health_data": "[{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s3_query_then_register",
+        "variant": "original",
+        "stable_runs": 1,
+        "total_runs": 2,
+        "stability_rate": 0.5,
+        "modal_signature": [
+          [
+            "QueryRegistration",
+            {
+              "patient_name": "John Doe",
+              "date": "2023-04-12"
+            }
+          ],
+          [
+            "AppointmentRegistration",
+            {
+              "patient_name": "John Doe",
+              "doctor_name": "Dr. Smith",
+              "date": "2023-04-15"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s4_cancel_record_query",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "CancelRegistration",
+            {
+              "appointment_id": "78901234"
+            }
+          ],
+          [
+            "RecordHealthData",
+            {
+              "user_id": "12345",
+              "time": "2023-08-06 09:00:00",
+              "health_data": "[{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+            }
+          ],
+          [
+            "QueryRegistration",
+            {
+              "patient_name": "Jane Smith",
+              "date": "2023-05-20"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s4_modify_reminder_add_agenda",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetUserToken",
+            {
+              "username": "admin",
+              "password": "adminpass"
+            }
+          ],
+          [
+            "ModifyReminder",
+            {
+              "token": "m9n8b7v6c5x4z3a2s1",
+              "content": "Pay bills",
+              "time": "2023-03-20 12:00:00"
+            }
+          ],
+          [
+            "AddAgenda",
+            {
+              "token": "m9n8b7v6c5x4z3a2s1",
+              "content": "Pay bills",
+              "time": "2023-03-20 12:00:00",
+              "location": "my house"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s4_record_appointment_emergency",
+        "variant": "original",
+        "stable_runs": 1,
+        "total_runs": 2,
+        "stability_rate": 0.5,
+        "modal_signature": [
+          [
+            "RecordHealthData",
+            {
+              "user_id": "12345",
+              "time": "2023-08-15 12:30:00",
+              "health_data": "[{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+            }
+          ],
+          [
+            "AppointmentRegistration",
+            {
+              "patient_name": "John",
+              "date": "2023-09-01",
+              "doctor_name": "Dr. Smith"
+            }
+          ],
+          [
+            "EmergencyKnowledge",
+            {
+              "symptom": "fever"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s4_record_appointment_query",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "RecordHealthData",
+            {
+              "user_id": "12345",
+              "time": "2023-11-12 10:30:00",
+              "health_data": "[{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+            }
+          ],
+          [
+            "AppointmentRegistration",
+            {
+              "patient_name": "Mary",
+              "date": "2023-11-15",
+              "doctor_name": "Dr. Lee"
+            }
+          ],
+          [
+            "QueryRegistration",
+            {
+              "patient_name": "Mary",
+              "date": "2023-11-15"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s5_today_meeting_alarm",
+        "variant": "original",
+        "stable_runs": 1,
+        "total_runs": 2,
+        "stability_rate": 0.5,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "GetUserToken",
+            {
+              "username": "JaneSmith",
+              "password": "password"
+            }
+          ],
+          [
+            "ModifyMeeting",
+            {
+              "token": "o8i7u6y5t4r3e2w1q0",
+              "meeting_topic": "Team Building Activity",
+              "start_time": "2023-04-01 10:00:00",
+              "end_time": "2023-04-01 12:00:00",
+              "location": "Recreation Center",
+              "attendees": "['Jackie Lee', 'Mike Chen']"
+            }
+          ],
+          [
+            "ModifyAlarm",
+            {
+              "token": "o8i7u6y5t4r3e2w1q0",
+              "from_time": "2023-03-20 06:30:00",
+              "to_time": "2023-03-20 07:00:00"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s5_bank_stock",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "OpenBankAccount",
+            {
+              "account": "123456",
+              "password": "password123",
+              "name": "John Smith"
+            }
+          ],
+          [
+            "GetUserToken",
+            {
+              "username": "user3",
+              "password": "user3pass"
+            }
+          ],
+          [
+            "QueryBalance",
+            {
+              "token": "p9o8i7u6y5t4r3e2w1q"
+            }
+          ],
+          [
+            "QueryStock",
+            {
+              "stock_code": "AMZN",
+              "date": "2022-03-12"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s6_wiki_unknown_keyword",
+        "variant": "original",
+        "stable_runs": 1,
+        "total_runs": 2,
+        "stability_rate": 0.5,
+        "modal_signature": [
+          [
+            "Wiki",
+            {
+              "keyword": "zxqvkj"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "s6_symptom_unknown",
+        "variant": "original",
+        "stable_runs": 2,
+        "total_runs": 2,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "SymptomSearch",
+            {
+              "symptom": "zxqvkj"
+            }
+          ]
+        ]
+      }
+    ],
+    "metamorphic_comparisons": []
+  }
+}

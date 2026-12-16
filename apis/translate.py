@@ -1,7 +1,5 @@
 from apis.api import API
 # from api import API
-import googletrans
-from googletrans import Translator
 import os
 
 class Translate(API):
@@ -15,14 +13,46 @@ class Translate(API):
     output_parameters = {
         "translated_text": {"type": "str", "description": "The translated text."},
     }
+
+    LANGUAGE_ALIASES = {
+        "english": "en",
+        "en": "en",
+        "french": "fr",
+        "fr": "fr",
+        "spanish": "es",
+        "es": "es",
+        "urdu": "ur",
+        "ur": "ur",
+    }
+
+    OFFLINE_TRANSLATIONS = {
+        ("hello", "fr"): "Bonjour",
+        ("hello", "es"): "Hola",
+        ("hello, how are you?", "fr"): "Bonjour comment allez-vous?",
+        ("the quick brown fox jumps over the lazy dog.", "es"): "El veloz zorro marrón salta sobre el perro perezoso.",
+        ("drink water and rest", "ur"): "پانی پئیں اور آرام کریں",
+        ("hello world", "ur"): "ہیلو ورلڈ",
+    }
     
     def __init__(self, init_database=None) -> None:
         if init_database != None:
             self.database = init_database
         else:
             self.database = {}
-        self.translator = Translator()
-        self.LANGUAGES = googletrans.LANGUAGES
+        self.translator = None
+        self.LANGUAGES = {}
+        try:
+            import googletrans
+            from googletrans import Translator
+        except ImportError:
+            self._import_error = (
+                "Optional dependency 'googletrans' is not installed. "
+                "Install it manually if you need the Translate API."
+            )
+        else:
+            self._import_error = None
+            self.translator = Translator()
+            self.LANGUAGES = googletrans.LANGUAGES
 
     def call(self, src:str, **kwargs) -> dict:
         """
@@ -40,6 +70,12 @@ class Translate(API):
         proxy = os.environ.get('ALL_PROXY')
         os.environ['ALL_PROXY'] = ''
 
+        def restore_proxy():
+            if proxy is None:
+                os.environ.pop('ALL_PROXY', None)
+            else:
+                os.environ['ALL_PROXY'] = proxy
+
         input_parameters = {
             'src': src,
             **kwargs
@@ -48,14 +84,14 @@ class Translate(API):
             translated_text = self.translate(src, **kwargs)
         except Exception as e:
             exception = str(e)
-            os.environ['ALL_PROXY'] = proxy
+            restore_proxy()
             return {
                 'api_name': self.__class__.__name__,
                 'input': input_parameters,
                 'output': None,
                 'exception': exception,
             }
-        os.environ['ALL_PROXY'] = proxy
+        restore_proxy()
         return {
             'api_name': self.__class__.__name__,
             'input': input_parameters,
@@ -90,6 +126,11 @@ class Translate(API):
         def detect_language(lang):
             if lang == None:
                 return "en"
+            lang = lang.strip().lower()
+            if lang in self.LANGUAGE_ALIASES:
+                return self.LANGUAGE_ALIASES[lang]
+            if not self.LANGUAGES:
+                raise Exception('Language not supported by offline Translate API.')
             if "chinese" in lang:
                 if "traditional" in lang:
                     return "zh-tw"
@@ -106,12 +147,13 @@ class Translate(API):
         if src_lang != None:
             src_lang = detect_language(src_lang)
         tgt_lang = detect_language(tgt_lang)
-        if src_lang == None:
-            translated_text = self.translator.translate(text, dest=tgt_lang).text
-        else:
-            translated_text = self.translator.translate(text, src=src_lang, dest=tgt_lang).text
-        
-        return translated_text
+
+        offline_key = (text.strip().lower(), tgt_lang)
+        if offline_key in self.OFFLINE_TRANSLATIONS:
+            return self.OFFLINE_TRANSLATIONS[offline_key]
+
+        # Offline-only for the reliability study: a live googletrans call would make runs non-reproducible.
+        raise Exception('Translation not available offline for this text.')
     
     def check_api_call_correctness(self, response, groundtruth) -> bool:
         """

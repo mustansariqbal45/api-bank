@@ -1,0 +1,79 @@
+run_logs/final/baseline_trsc: retrying 3
+[58/60] trsc / small_wiki_lookup / original / repeat 2
+  FAIL | 1 calls | 2.356s
+[59/60] trsc / s4_record_appointment_query / original / repeat 1
+  FAIL | 1 calls | 4.185s
+[60/60] trsc / s6_wiki_unknown_keyword / original / repeat 2
+  FAIL | 1 calls | 2.439s
+Completed 60 runs
+Final report: run_logs/final/baseline_trsc/FINAL_REPORT.md
+run_logs/final/dictionary_rerun_trsc: retrying 5
+[16/20] trsc / large_information_bundle / input_reordering / repeat 1
+  FAIL | 1 calls | 4.599s
+[17/20] trsc / large_information_bundle / input_reordering / repeat 2
+  FAIL | 1 calls | 4.011s
+[18/20] trsc / large_information_bundle / input_reordering / repeat 3
+  FAIL | 1 calls | 4.003s
+[19/20] trsc / large_information_bundle / input_reordering / repeat 4
+  FAIL | 1 calls | 4.0s
+[20/20] trsc / large_information_bundle / input_reordering / repeat 5
+  FAIL | 1 calls | 3.972s
+Completed 20 runs
+Final report: run_logs/final/dictionary_rerun_trsc/FINAL_REPORT.md
+run_logs/final/new20_direct: retrying 5
+[196/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 1
+  FAIL | 1 calls | 2.543s
+[197/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 2
+  FAIL | 1 calls | 1.933s
+[198/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 3
+  FAIL | 1 calls | 1.844s
+[199/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 4
+  FAIL | 1 calls | 1.832s
+[200/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 5
+  FAIL | 1 calls | 1.871s
+Completed 200 runs
+Final report: run_logs/final/new20_direct/FINAL_REPORT.md
+run_logs/final/new20_trsc: retrying 20
+[181/200] trsc / s3_calculator_history / active_passive / repeat 1
+  FAIL | 1 calls | 3.236s
+[182/200] trsc / s3_calculator_history / active_passive / repeat 2
+  FAIL | 1 calls | 3.774s
+[183/200] trsc / s3_calculator_history / active_passive / repeat 3
+  FAIL | 1 calls | 2.643s
+[184/200] trsc / s3_calculator_history / active_passive / repeat 4
+  FAIL | 1 calls | 2.674s
+[185/200] trsc / s3_calculator_history / active_passive / repeat 5
+  FAIL | 1 calls | 2.667s
+[186/200] trsc / s3_cancel_record_health / politeness_variation / repeat 1
+  FAIL | 1 calls | 2.815s
+[187/200] trsc / s3_cancel_record_health / politeness_variation / repeat 2
+  FAIL | 1 calls | 2.408s
+[188/200] trsc / s3_cancel_record_health / politeness_variation / repeat 3
+  FAIL | 1 calls | 2.319s
+[189/200] trsc / s3_cancel_record_health / politeness_variation / repeat 4
+  FAIL | 1 calls | 2.271s
+[190/200] trsc / s3_cancel_record_health / politeness_variation / repeat 5
+  FAIL | 1 calls | 2.267s
+[191/200] trsc / s5_bank_stock / politeness_variation / repeat 1
+  FAIL | 1 calls | 4.776s
+[192/200] trsc / s5_bank_stock / politeness_variation / repeat 2
+  FAIL | 1 calls | 4.51s
+[193/200] trsc / s5_bank_stock / politeness_variation / repeat 3
+  FAIL | 1 calls | 4.29s
+[194/200] trsc / s5_bank_stock / politeness_variation / repeat 4
+  FAIL | 1 calls | 4.913s
+[195/200] trsc / s5_bank_stock / politeness_variation / repeat 5
+  FAIL | 1 calls | 4.317s
+[196/200] trsc / s6_symptom_unknown / original / repeat 1
+  FAIL | 1 calls | 5.218s
+[197/200] trsc / s6_symptom_unknown / original / repeat 2
+  FAIL | 1 calls | 4.176s
+[198/200] trsc / s6_symptom_unknown / original / repeat 3
+  FAIL | 1 calls | 4.093s
+[199/200] trsc / s6_symptom_unknown / original / repeat 4
+  FAIL | 1 calls | 4.092s
+[200/200] trsc / s6_symptom_unknown / original / repeat 5
+  FAIL | 1 calls | 3.987s
+Completed 200 runs
+Final report: run_logs/final/new20_trsc/FINAL_REPORT.md
+RETRY DONE

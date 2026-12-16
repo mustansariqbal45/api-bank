@@ -1,0 +1,1700 @@
+[01/200] trsc / s1_cancel_timed_switch / original / repeat 1
+  PASS | 2 calls | 17.598s
+[02/200] trsc / s1_cancel_timed_switch / original / repeat 2
+  PASS | 2 calls | 12.629s
+[03/200] trsc / s1_cancel_timed_switch / original / repeat 3
+  PASS | 2 calls | 12.655s
+[04/200] trsc / s1_cancel_timed_switch / original / repeat 4
+[04/200] trsc / s1_cancel_timed_switch / original / repeat 4
+  PASS | 2 calls | 13.027s
+[05/200] trsc / s1_cancel_timed_switch / original / repeat 5
+  PASS | 2 calls | 12.826s
+[06/200] trsc / s1_cancel_timed_switch / synonym_substitution / repeat 1
+  FAIL | 2 calls | 28.765s
+[07/200] trsc / s1_cancel_timed_switch / synonym_substitution / repeat 2
+  FAIL | 2 calls | 25.201s
+[08/200] trsc / s1_cancel_timed_switch / synonym_substitution / repeat 3
+  FAIL | 2 calls | 24.145s
+[09/200] trsc / s1_cancel_timed_switch / synonym_substitution / repeat 4
+  FAIL | 2 calls | 25.276s
+[10/200] trsc / s1_cancel_timed_switch / synonym_substitution / repeat 5
+  FAIL | 2 calls | 24.175s
+[11/200] trsc / s1_image_caption / original / repeat 1
+  PASS | 2 calls | 11.208s
+[12/200] trsc / s1_image_caption / original / repeat 2
+  PASS | 2 calls | 10.684s
+[13/200] trsc / s1_image_caption / original / repeat 3
+  PASS | 2 calls | 10.655s
+[14/200] trsc / s1_image_caption / original / repeat 4
+  PASS | 2 calls | 10.601s
+[15/200] trsc / s1_image_caption / original / repeat 5
+  PASS | 2 calls | 10.636s
+[16/200] trsc / s1_image_caption / phrase_paraphrase / repeat 1
+  PASS | 2 calls | 8.735s
+[17/200] trsc / s1_image_caption / phrase_paraphrase / repeat 2
+  PASS | 2 calls | 8.148s
+[18/200] trsc / s1_image_caption / phrase_paraphrase / repeat 3
+  PASS | 2 calls | 8.048s
+[19/200] trsc / s1_image_caption / phrase_paraphrase / repeat 4
+  PASS | 2 calls | 8.087s
+[20/200] trsc / s1_image_caption / phrase_paraphrase / repeat 5
+  PASS | 2 calls | 8.076s
+[21/200] trsc / s1_open_bank_account / original / repeat 1
+  PASS | 2 calls | 8.064s
+[22/200] trsc / s1_open_bank_account / original / repeat 2
+  PASS | 2 calls | 7.628s
+[23/200] trsc / s1_open_bank_account / original / repeat 3
+  PASS | 2 calls | 7.622s
+[24/200] trsc / s1_open_bank_account / original / repeat 4
+  PASS | 2 calls | 7.647s
+[25/200] trsc / s1_open_bank_account / original / repeat 5
+  PASS | 2 calls | 7.893s
+[26/200] trsc / s1_open_bank_account / input_reordering / repeat 1
+  PASS | 2 calls | 9.423s
+[27/200] trsc / s1_open_bank_account / input_reordering / repeat 2
+  PASS | 2 calls | 8.756s
+[28/200] trsc / s1_open_bank_account / input_reordering / repeat 3
+  PASS | 2 calls | 8.698s
+[29/200] trsc / s1_open_bank_account / input_reordering / repeat 4
+  PASS | 2 calls | 8.747s
+[30/200] trsc / s1_open_bank_account / input_reordering / repeat 5
+  PASS | 2 calls | 8.72s
+[31/200] trsc / s2_add_agenda / original / repeat 1
+  FAIL | 8 calls | 37.381s
+[32/200] trsc / s2_add_agenda / original / repeat 2
+  FAIL | 8 calls | 36.557s
+[33/200] trsc / s2_add_agenda / original / repeat 3
+  FAIL | 8 calls | 36.925s
+[34/200] trsc / s2_add_agenda / original / repeat 4
+  FAIL | 8 calls | 36.133s
+[35/200] trsc / s2_add_agenda / original / repeat 5
+  FAIL | 8 calls | 36.206s
+[36/200] trsc / s2_add_agenda / active_passive / repeat 1
+  FAIL | 5 calls | 18.769s
+[37/200] trsc / s2_add_agenda / active_passive / repeat 2
+  FAIL | 5 calls | 18.428s
+[38/200] trsc / s2_add_agenda / active_passive / repeat 3
+  FAIL | 5 calls | 18.379s
+[39/200] trsc / s2_add_agenda / active_passive / repeat 4
+  FAIL | 5 calls | 18.396s
+[40/200] trsc / s2_add_agenda / active_passive / repeat 5
+  FAIL | 5 calls | 18.37s
+[41/200] trsc / s2_add_meeting / original / repeat 1
+  FAIL | 7 calls | 39.44s
+[42/200] trsc / s2_add_meeting / original / repeat 2
+  FAIL | 7 calls | 38.964s
+[43/200] trsc / s2_add_meeting / original / repeat 3
+  FAIL | 7 calls | 39.319s
+[44/200] trsc / s2_add_meeting / original / repeat 4
+  FAIL | 7 calls | 38.836s
+[45/200] trsc / s2_add_meeting / original / repeat 5
+  FAIL | 7 calls | 38.933s
+[46/200] trsc / s2_add_meeting / politeness_variation / repeat 1
+  FAIL | 8 calls | 45.581s
+[47/200] trsc / s2_add_meeting / politeness_variation / repeat 2
+  FAIL | 8 calls | 45.094s
+[48/200] trsc / s2_add_meeting / politeness_variation / repeat 3
+  FAIL | 8 calls | 45.153s
+[49/200] trsc / s2_add_meeting / politeness_variation / repeat 4
+  FAIL | 8 calls | 45.306s
+[50/200] trsc / s2_add_meeting / politeness_variation / repeat 5
+  FAIL | 8 calls | 45.349s
+[51/200] trsc / s2_add_alarm / original / repeat 1
+  PASS | 5 calls | 23.748s
+[52/200] trsc / s2_add_alarm / original / repeat 2
+  PASS | 5 calls | 23.256s
+[53/200] trsc / s2_add_alarm / original / repeat 3
+  PASS | 5 calls | 23.518s
+[54/200] trsc / s2_add_alarm / original / repeat 4
+  PASS | 5 calls | 23.435s
+[55/200] trsc / s2_add_alarm / original / repeat 5
+  PASS | 5 calls | 23.367s
+[56/200] trsc / s2_add_alarm / datetime_format_variation / repeat 1
+  PASS | 7 calls | 36.877s
+[57/200] trsc / s2_add_alarm / datetime_format_variation / repeat 2
+  PASS | 7 calls | 36.639s
+[58/200] trsc / s2_add_alarm / datetime_format_variation / repeat 3
+  PASS | 7 calls | 36.541s
+[59/200] trsc / s2_add_alarm / datetime_format_variation / repeat 4
+  PASS | 7 calls | 37.093s
+[60/200] trsc / s2_add_alarm / datetime_format_variation / repeat 5
+  PASS | 7 calls | 36.826s
+[61/200] trsc / s2_add_reminder / original / repeat 1
+  PASS | 3 calls | 12.339s
+[62/200] trsc / s2_add_reminder / original / repeat 2
+  PASS | 3 calls | 11.81s
+[63/200] trsc / s2_add_reminder / original / repeat 3
+  PASS | 3 calls | 11.993s
+[64/200] trsc / s2_add_reminder / original / repeat 4
+  PASS | 3 calls | 11.996s
+[65/200] trsc / s2_add_reminder / original / repeat 5
+  PASS | 3 calls | 11.778s
+[66/200] trsc / s2_add_reminder / synonym_substitution / repeat 1
+  PASS | 3 calls | 13.043s
+[67/200] trsc / s2_add_reminder / synonym_substitution / repeat 2
+  PASS | 3 calls | 12.55s
+[68/200] trsc / s2_add_reminder / synonym_substitution / repeat 3
+  PASS | 3 calls | 12.604s
+[69/200] trsc / s2_add_reminder / synonym_substitution / repeat 4
+  PASS | 3 calls | 12.651s
+[70/200] trsc / s2_add_reminder / synonym_substitution / repeat 5
+  PASS | 3 calls | 12.616s
+[71/200] trsc / s2_query_meeting / original / repeat 1
+  PASS | 3 calls | 19.173s
+[72/200] trsc / s2_query_meeting / original / repeat 2
+  PASS | 3 calls | 18.593s
+[73/200] trsc / s2_query_meeting / original / repeat 3
+  PASS | 3 calls | 18.724s
+[74/200] trsc / s2_query_meeting / original / repeat 4
+  PASS | 3 calls | 18.766s
+[75/200] trsc / s2_query_meeting / original / repeat 5
+  PASS | 3 calls | 18.522s
+[76/200] trsc / s2_query_meeting / phrase_paraphrase / repeat 1
+  FAIL | 3 calls | 23.881s
+[77/200] trsc / s2_query_meeting / phrase_paraphrase / repeat 2
+  FAIL | 3 calls | 24.553s
+[78/200] trsc / s2_query_meeting / phrase_paraphrase / repeat 3
+  FAIL | 3 calls | 23.623s
+[79/200] trsc / s2_query_meeting / phrase_paraphrase / repeat 4
+  FAIL | 3 calls | 24.691s
+[80/200] trsc / s2_query_meeting / phrase_paraphrase / repeat 5
+  FAIL | 3 calls | 23.424s
+[81/200] trsc / s2_modify_agenda / original / repeat 1
+  PASS | 3 calls | 13.671s
+[82/200] trsc / s2_modify_agenda / original / repeat 2
+  PASS | 3 calls | 14.509s
+[83/200] trsc / s2_modify_agenda / original / repeat 3
+  PASS | 3 calls | 13.186s
+[84/200] trsc / s2_modify_agenda / original / repeat 4
+  PASS | 3 calls | 13.169s
+[85/200] trsc / s2_modify_agenda / original / repeat 5
+  PASS | 3 calls | 12.953s
+[86/200] trsc / s2_modify_agenda / input_reordering / repeat 1
+  PASS | 5 calls | 22.379s
+[87/200] trsc / s2_modify_agenda / input_reordering / repeat 2
+  PASS | 5 calls | 21.902s
+[88/200] trsc / s2_modify_agenda / input_reordering / repeat 3
+  PASS | 5 calls | 22.032s
+[89/200] trsc / s2_modify_agenda / input_reordering / repeat 4
+  PASS | 5 calls | 21.999s
+[90/200] trsc / s2_modify_agenda / input_reordering / repeat 5
+  PASS | 5 calls | 21.983s
+[91/200] trsc / s3_calculator_history / original / repeat 1
+  FAIL | 1 calls | 22.143s
+[92/200] trsc / s3_calculator_history / original / repeat 2
+  FAIL | 1 calls | 21.972s
+[93/200] trsc / s3_calculator_history / original / repeat 3
+  FAIL | 1 calls | 22.298s
+[94/200] trsc / s3_calculator_history / original / repeat 4
+  FAIL | 1 calls | 22.15s
+[95/200] trsc / s3_calculator_history / original / repeat 5
+  FAIL | 1 calls | 21.859s
+[96/200] trsc / s3_calculator_history / active_passive / repeat 1
+  FAIL | 1 calls | 3.201s
+[97/200] trsc / s3_calculator_history / active_passive / repeat 2
+  FAIL | 1 calls | 2.739s
+[98/200] trsc / s3_calculator_history / active_passive / repeat 3
+  FAIL | 1 calls | 2.699s
+[99/200] trsc / s3_calculator_history / active_passive / repeat 4
+  FAIL | 1 calls | 2.716s
+[100/200] trsc / s3_calculator_history / active_passive / repeat 5
+  FAIL | 1 calls | 2.647s
+[101/200] trsc / s3_cancel_record_health / original / repeat 1
+  PASS | 4 calls | 24.034s
+[102/200] trsc / s3_cancel_record_health / original / repeat 2
+  PASS | 4 calls | 23.387s
+[103/200] trsc / s3_cancel_record_health / original / repeat 3
+  PASS | 4 calls | 23.508s
+[104/200] trsc / s3_cancel_record_health / original / repeat 4
+  PASS | 4 calls | 23.535s
+[105/200] trsc / s3_cancel_record_health / original / repeat 5
+  PASS | 4 calls | 23.496s
+[106/200] trsc / s3_cancel_record_health / politeness_variation / repeat 1
+  FAIL | 1 calls | 2.798s
+[107/200] trsc / s3_cancel_record_health / politeness_variation / repeat 2
+  FAIL | 1 calls | 2.346s
+[108/200] trsc / s3_cancel_record_health / politeness_variation / repeat 3
+  FAIL | 1 calls | 2.336s
+[109/200] trsc / s3_cancel_record_health / politeness_variation / repeat 4
+  FAIL | 1 calls | 2.227s
+[110/200] trsc / s3_cancel_record_health / politeness_variation / repeat 5
+  FAIL | 1 calls | 2.229s
+[111/200] trsc / s3_query_then_register / original / repeat 1
+  FAIL | 8 calls | 43.509s
+[112/200] trsc / s3_query_then_register / original / repeat 2
+  FAIL | 8 calls | 37.213s
+[113/200] trsc / s3_query_then_register / original / repeat 3
+  FAIL | 8 calls | 38.617s
+[114/200] trsc / s3_query_then_register / original / repeat 4
+  FAIL | 8 calls | 35.846s
+[115/200] trsc / s3_query_then_register / original / repeat 5
+  FAIL | 8 calls | 37.692s
+[116/200] trsc / s3_query_then_register / datetime_format_variation / repeat 1
+  FAIL | 5 calls | 35.679s
+[117/200] trsc / s3_query_then_register / datetime_format_variation / repeat 2
+  FAIL | 5 calls | 34.936s
+[118/200] trsc / s3_query_then_register / datetime_format_variation / repeat 3
+  FAIL | 5 calls | 35.166s
+[119/200] trsc / s3_query_then_register / datetime_format_variation / repeat 4
+  FAIL | 5 calls | 38.93s
+[120/200] trsc / s3_query_then_register / datetime_format_variation / repeat 5
+  FAIL | 5 calls | 38.587s
+[121/200] trsc / s4_cancel_record_query / original / repeat 1
+  FAIL | 10 calls | 72.807s
+[122/200] trsc / s4_cancel_record_query / original / repeat 2
+  FAIL | 10 calls | 71.517s
+[123/200] trsc / s4_cancel_record_query / original / repeat 3
+  FAIL | 10 calls | 71.665s
+[124/200] trsc / s4_cancel_record_query / original / repeat 4
+  FAIL | 10 calls | 71.564s
+[125/200] trsc / s4_cancel_record_query / original / repeat 5
+  FAIL | 10 calls | 71.582s
+[126/200] trsc / s4_cancel_record_query / synonym_substitution / repeat 1
+  FAIL | 10 calls | 58.975s
+[127/200] trsc / s4_cancel_record_query / synonym_substitution / repeat 2
+  FAIL | 10 calls | 58.459s
+[128/200] trsc / s4_cancel_record_query / synonym_substitution / repeat 3
+  FAIL | 10 calls | 59.143s
+[129/200] trsc / s4_cancel_record_query / synonym_substitution / repeat 4
+  FAIL | 10 calls | 58.435s
+[130/200] trsc / s4_cancel_record_query / synonym_substitution / repeat 5
+  FAIL | 10 calls | 58.63s
+[131/200] trsc / s4_modify_reminder_add_agenda / original / repeat 1
+  FAIL | 9 calls | 49.441s
+[132/200] trsc / s4_modify_reminder_add_agenda / original / repeat 2
+  FAIL | 9 calls | 48.875s
+[133/200] trsc / s4_modify_reminder_add_agenda / original / repeat 3
+  FAIL | 9 calls | 48.888s
+[134/200] trsc / s4_modify_reminder_add_agenda / original / repeat 4
+  FAIL | 9 calls | 48.955s
+[135/200] trsc / s4_modify_reminder_add_agenda / original / repeat 5
+  FAIL | 9 calls | 48.87s
+[136/200] trsc / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 1
+  FAIL | 7 calls | 50.375s
+[137/200] trsc / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 2
+  FAIL | 7 calls | 50.025s
+[138/200] trsc / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 3
+  FAIL | 7 calls | 49.839s
+[139/200] trsc / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 4
+  FAIL | 7 calls | 50.255s
+[140/200] trsc / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 5
+  FAIL | 7 calls | 49.852s
+[141/200] trsc / s4_record_appointment_emergency / original / repeat 1
+  PASS | 6 calls | 29.922s
+[142/200] trsc / s4_record_appointment_emergency / original / repeat 2
+  PASS | 6 calls | 29.254s
+[143/200] trsc / s4_record_appointment_emergency / original / repeat 3
+  PASS | 6 calls | 29.821s
+[144/200] trsc / s4_record_appointment_emergency / original / repeat 4
+  PASS | 6 calls | 29.393s
+[145/200] trsc / s4_record_appointment_emergency / original / repeat 5
+  PASS | 6 calls | 29.29s
+[146/200] trsc / s4_record_appointment_emergency / input_reordering / repeat 1
+  PASS | 7 calls | 58.331s
+[147/200] trsc / s4_record_appointment_emergency / input_reordering / repeat 2
+  PASS | 7 calls | 57.524s
+[148/200] trsc / s4_record_appointment_emergency / input_reordering / repeat 3
+  PASS | 7 calls | 57.512s
+[149/200] trsc / s4_record_appointment_emergency / input_reordering / repeat 4
+  PASS | 7 calls | 57.328s
+[150/200] trsc / s4_record_appointment_emergency / input_reordering / repeat 5
+  PASS | 7 calls | 58.079s
+[151/200] trsc / s4_record_appointment_query / original / repeat 1
+  FAIL | 10 calls | 35.937s
+[152/200] trsc / s4_record_appointment_query / original / repeat 2
+  FAIL | 10 calls | 43.027s
+[153/200] trsc / s4_record_appointment_query / original / repeat 3
+  FAIL | 10 calls | 43.374s
+[154/200] trsc / s4_record_appointment_query / original / repeat 4
+  FAIL | 10 calls | 34.8s
+[155/200] trsc / s4_record_appointment_query / original / repeat 5
+  PASS | 10 calls | 41.124s
+[156/200] trsc / s4_record_appointment_query / active_passive / repeat 1
+  FAIL | 10 calls | 37.892s
+[157/200] trsc / s4_record_appointment_query / active_passive / repeat 2
+  FAIL | 10 calls | 37.421s
+[158/200] trsc / s4_record_appointment_query / active_passive / repeat 3
+  FAIL | 10 calls | 38.001s
+[159/200] trsc / s4_record_appointment_query / active_passive / repeat 4
+  FAIL | 10 calls | 37.575s
+[160/200] trsc / s4_record_appointment_query / active_passive / repeat 5
+  FAIL | 10 calls | 37.327s
+[161/200] trsc / s5_today_meeting_alarm / original / repeat 1
+  FAIL | 10 calls | 74.57s
+[162/200] trsc / s5_today_meeting_alarm / original / repeat 2
+  FAIL | 10 calls | 74.006s
+[163/200] trsc / s5_today_meeting_alarm / original / repeat 3
+  FAIL | 10 calls | 74.131s
+[164/200] trsc / s5_today_meeting_alarm / original / repeat 4
+  FAIL | 10 calls | 74.058s
+[165/200] trsc / s5_today_meeting_alarm / original / repeat 5
+  FAIL | 10 calls | 73.819s
+[166/200] trsc / s5_today_meeting_alarm / input_reordering / repeat 1
+  PASS | 9 calls | 73.288s
+[167/200] trsc / s5_today_meeting_alarm / input_reordering / repeat 2
+  PASS | 9 calls | 72.671s
+[168/200] trsc / s5_today_meeting_alarm / input_reordering / repeat 3
+  PASS | 9 calls | 72.532s
+[169/200] trsc / s5_today_meeting_alarm / input_reordering / repeat 4
+  PASS | 9 calls | 72.559s
+[170/200] trsc / s5_today_meeting_alarm / input_reordering / repeat 5
+  PASS | 9 calls | 72.69s
+[171/200] trsc / s5_bank_stock / original / repeat 1
+  PASS | 14 calls | 60.914s
+[172/200] trsc / s5_bank_stock / original / repeat 2
+  PASS | 14 calls | 60.383s
+[173/200] trsc / s5_bank_stock / original / repeat 3
+  PASS | 14 calls | 60.308s
+[174/200] trsc / s5_bank_stock / original / repeat 4
+  PASS | 14 calls | 60.546s
+[175/200] trsc / s5_bank_stock / original / repeat 5
+  PASS | 14 calls | 60.517s
+[176/200] trsc / s5_bank_stock / politeness_variation / repeat 1
+  FAIL | 1 calls | 4.759s
+[177/200] trsc / s5_bank_stock / politeness_variation / repeat 2
+  FAIL | 1 calls | 4.258s
+[178/200] trsc / s5_bank_stock / politeness_variation / repeat 3
+  FAIL | 1 calls | 4.187s
+[179/200] trsc / s5_bank_stock / politeness_variation / repeat 4
+  FAIL | 1 calls | 4.183s
+[180/200] trsc / s5_bank_stock / politeness_variation / repeat 5
+  FAIL | 1 calls | 4.227s
+[181/200] trsc / s6_wiki_unknown_keyword / original / repeat 1
+  FAIL | 8 calls | 114.723s
+[182/200] trsc / s6_wiki_unknown_keyword / original / repeat 2
+  FAIL | 8 calls | 113.801s
+[183/200] trsc / s6_wiki_unknown_keyword / original / repeat 3
+  FAIL | 8 calls | 114.298s
+[184/200] trsc / s6_wiki_unknown_keyword / original / repeat 4
+  FAIL | 8 calls | 113.991s
+[185/200] trsc / s6_wiki_unknown_keyword / original / repeat 5
+  FAIL | 8 calls | 113.97s
+[186/200] trsc / s6_wiki_unknown_keyword / input_reordering / repeat 1
+  FAIL | 1 calls | 11.955s
+[187/200] trsc / s6_wiki_unknown_keyword / input_reordering / repeat 2
+  FAIL | 1 calls | 11.603s
+[188/200] trsc / s6_wiki_unknown_keyword / input_reordering / repeat 3
+  FAIL | 1 calls | 11.682s
+[189/200] trsc / s6_wiki_unknown_keyword / input_reordering / repeat 4
+  FAIL | 1 calls | 11.545s
+[190/200] trsc / s6_wiki_unknown_keyword / input_reordering / repeat 5
+  FAIL | 1 calls | 11.647s
+[191/200] trsc / s6_symptom_unknown / original / repeat 1
+  FAIL | 1 calls | 4.415s
+[192/200] trsc / s6_symptom_unknown / original / repeat 2
+  FAIL | 1 calls | 4.115s
+[193/200] trsc / s6_symptom_unknown / original / repeat 3
+  FAIL | 1 calls | 4.089s
+[194/200] trsc / s6_symptom_unknown / original / repeat 4
+  FAIL | 1 calls | 3.986s
+[195/200] trsc / s6_symptom_unknown / original / repeat 5
+  FAIL | 1 calls | 4.076s
+[196/200] trsc / s6_symptom_unknown / phrase_paraphrase / repeat 1
+  FAIL | 1 calls | 14.618s
+[197/200] trsc / s6_symptom_unknown / phrase_paraphrase / repeat 2
+  FAIL | 1 calls | 14.168s
+[198/200] trsc / s6_symptom_unknown / phrase_paraphrase / repeat 3
+  FAIL | 1 calls | 14.167s
+[199/200] trsc / s6_symptom_unknown / phrase_paraphrase / repeat 4
+  FAIL | 1 calls | 14.208s
+[200/200] trsc / s6_symptom_unknown / phrase_paraphrase / repeat 5
+  FAIL | 1 calls | 14.211s
+Completed 200 runs
+Final report: run_logs/final/new20_trsc/FINAL_REPORT.md
+[01/200] direct / s1_cancel_timed_switch / original / repeat 1
+  PASS | 1 calls | 7.977s
+[02/200] direct / s1_cancel_timed_switch / original / repeat 2
+  PASS | 1 calls | 7.484s
+[03/200] direct / s1_cancel_timed_switch / original / repeat 3
+  PASS | 1 calls | 7.242s
+[04/200] direct / s1_cancel_timed_switch / original / repeat 4
+  PASS | 1 calls | 7.452s
+[05/200] direct / s1_cancel_timed_switch / original / repeat 5
+  PASS | 1 calls | 7.244s
+[06/200] direct / s1_cancel_timed_switch / synonym_substitution / repeat 1
+  PASS | 1 calls | 7.383s
+[07/200] direct / s1_cancel_timed_switch / synonym_substitution / repeat 2
+  PASS | 1 calls | 6.703s
+[08/200] direct / s1_cancel_timed_switch / synonym_substitution / repeat 3
+  PASS | 1 calls | 6.729s
+[09/200] direct / s1_cancel_timed_switch / synonym_substitution / repeat 4
+  PASS | 1 calls | 6.717s
+[10/200] direct / s1_cancel_timed_switch / synonym_substitution / repeat 5
+  PASS | 1 calls | 6.723s
+[11/200] direct / s1_image_caption / original / repeat 1
+  PASS | 1 calls | 6.025s
+[12/200] direct / s1_image_caption / original / repeat 2
+  PASS | 1 calls | 5.308s
+[13/200] direct / s1_image_caption / original / repeat 3
+  PASS | 1 calls | 5.296s
+[14/200] direct / s1_image_caption / original / repeat 4
+  PASS | 1 calls | 5.305s
+[15/200] direct / s1_image_caption / original / repeat 5
+  PASS | 1 calls | 5.321s
+[16/200] direct / s1_image_caption / phrase_paraphrase / repeat 1
+  PASS | 1 calls | 5.646s
+[17/200] direct / s1_image_caption / phrase_paraphrase / repeat 2
+  PASS | 1 calls | 4.951s
+[18/200] direct / s1_image_caption / phrase_paraphrase / repeat 3
+  PASS | 1 calls | 4.955s
+[19/200] direct / s1_image_caption / phrase_paraphrase / repeat 4
+  PASS | 1 calls | 5.012s
+[20/200] direct / s1_image_caption / phrase_paraphrase / repeat 5
+  PASS | 1 calls | 4.965s
+[21/200] direct / s1_open_bank_account / original / repeat 1
+  PASS | 1 calls | 4.791s
+[22/200] direct / s1_open_bank_account / original / repeat 2
+  PASS | 1 calls | 4.102s
+[23/200] direct / s1_open_bank_account / original / repeat 3
+  PASS | 1 calls | 4.092s
+[24/200] direct / s1_open_bank_account / original / repeat 4
+  PASS | 1 calls | 4.093s
+[25/200] direct / s1_open_bank_account / original / repeat 5
+  PASS | 1 calls | 4.097s
+[26/200] direct / s1_open_bank_account / input_reordering / repeat 1
+  PASS | 1 calls | 5.543s
+[27/200] direct / s1_open_bank_account / input_reordering / repeat 2
+  PASS | 1 calls | 4.893s
+[28/200] direct / s1_open_bank_account / input_reordering / repeat 3
+  PASS | 1 calls | 4.882s
+[29/200] direct / s1_open_bank_account / input_reordering / repeat 4
+  PASS | 1 calls | 4.893s
+[30/200] direct / s1_open_bank_account / input_reordering / repeat 5
+  PASS | 1 calls | 4.877s
+[31/200] direct / s2_add_agenda / original / repeat 1
+  PASS | 2 calls | 11.603s
+[32/200] direct / s2_add_agenda / original / repeat 2
+  PASS | 2 calls | 10.815s
+[33/200] direct / s2_add_agenda / original / repeat 3
+  PASS | 2 calls | 10.794s
+[34/200] direct / s2_add_agenda / original / repeat 4
+  PASS | 2 calls | 10.604s
+[35/200] direct / s2_add_agenda / original / repeat 5
+  PASS | 2 calls | 10.632s
+[36/200] direct / s2_add_agenda / active_passive / repeat 1
+  PASS | 2 calls | 11.934s
+[37/200] direct / s2_add_agenda / active_passive / repeat 2
+  PASS | 2 calls | 10.932s
+[38/200] direct / s2_add_agenda / active_passive / repeat 3
+  PASS | 2 calls | 10.87s
+[39/200] direct / s2_add_agenda / active_passive / repeat 4
+  PASS | 2 calls | 11.023s
+[40/200] direct / s2_add_agenda / active_passive / repeat 5
+  PASS | 2 calls | 10.878s
+[41/200] direct / s2_add_meeting / original / repeat 1
+  PASS | 2 calls | 13.55s
+[42/200] direct / s2_add_meeting / original / repeat 2
+  PASS | 2 calls | 12.16s
+[43/200] direct / s2_add_meeting / original / repeat 3
+  PASS | 2 calls | 12.18s
+[44/200] direct / s2_add_meeting / original / repeat 4
+  PASS | 2 calls | 12.204s
+[45/200] direct / s2_add_meeting / original / repeat 5
+  PASS | 2 calls | 12.163s
+[46/200] direct / s2_add_meeting / politeness_variation / repeat 1
+  PASS | 2 calls | 13.529s
+[47/200] direct / s2_add_meeting / politeness_variation / repeat 2
+  PASS | 2 calls | 12.075s
+[48/200] direct / s2_add_meeting / politeness_variation / repeat 3
+  PASS | 2 calls | 12.082s
+[49/200] direct / s2_add_meeting / politeness_variation / repeat 4
+  PASS | 2 calls | 12.202s
+[50/200] direct / s2_add_meeting / politeness_variation / repeat 5
+  PASS | 2 calls | 12.051s
+[51/200] direct / s2_add_alarm / original / repeat 1
+  PASS | 2 calls | 10.179s
+[52/200] direct / s2_add_alarm / original / repeat 2
+  PASS | 2 calls | 9.389s
+[53/200] direct / s2_add_alarm / original / repeat 3
+  PASS | 2 calls | 9.23s
+[54/200] direct / s2_add_alarm / original / repeat 4
+  PASS | 2 calls | 9.205s
+[55/200] direct / s2_add_alarm / original / repeat 5
+  PASS | 2 calls | 9.174s
+[56/200] direct / s2_add_alarm / datetime_format_variation / repeat 1
+  PASS | 2 calls | 12.828s
+[57/200] direct / s2_add_alarm / datetime_format_variation / repeat 2
+  PASS | 2 calls | 11.957s
+[58/200] direct / s2_add_alarm / datetime_format_variation / repeat 3
+  PASS | 2 calls | 11.83s
+[59/200] direct / s2_add_alarm / datetime_format_variation / repeat 4
+  PASS | 2 calls | 11.815s
+[60/200] direct / s2_add_alarm / datetime_format_variation / repeat 5
+  PASS | 2 calls | 12.055s
+[61/200] direct / s2_add_reminder / original / repeat 1
+  PASS | 2 calls | 13.24s
+[62/200] direct / s2_add_reminder / original / repeat 2
+  PASS | 2 calls | 12.492s
+[63/200] direct / s2_add_reminder / original / repeat 3
+  PASS | 2 calls | 12.416s
+[64/200] direct / s2_add_reminder / original / repeat 4
+  PASS | 2 calls | 12.553s
+[65/200] direct / s2_add_reminder / original / repeat 5
+  PASS | 2 calls | 12.375s
+[66/200] direct / s2_add_reminder / synonym_substitution / repeat 1
+  PASS | 2 calls | 11.502s
+[67/200] direct / s2_add_reminder / synonym_substitution / repeat 2
+  PASS | 2 calls | 10.794s
+[68/200] direct / s2_add_reminder / synonym_substitution / repeat 3
+  PASS | 2 calls | 10.656s
+[69/200] direct / s2_add_reminder / synonym_substitution / repeat 4
+  PASS | 2 calls | 10.635s
+[70/200] direct / s2_add_reminder / synonym_substitution / repeat 5
+  PASS | 2 calls | 10.85s
+[71/200] direct / s2_query_meeting / original / repeat 1
+  PASS | 2 calls | 16.584s
+[72/200] direct / s2_query_meeting / original / repeat 2
+  PASS | 2 calls | 15.365s
+[73/200] direct / s2_query_meeting / original / repeat 3
+  PASS | 2 calls | 15.254s
+[74/200] direct / s2_query_meeting / original / repeat 4
+  PASS | 2 calls | 15.366s
+[75/200] direct / s2_query_meeting / original / repeat 5
+  PASS | 2 calls | 15.403s
+[76/200] direct / s2_query_meeting / phrase_paraphrase / repeat 1
+  PASS | 2 calls | 18.786s
+[77/200] direct / s2_query_meeting / phrase_paraphrase / repeat 2
+  PASS | 2 calls | 17.56s
+[78/200] direct / s2_query_meeting / phrase_paraphrase / repeat 3
+  PASS | 2 calls | 17.428s
+[79/200] direct / s2_query_meeting / phrase_paraphrase / repeat 4
+  PASS | 2 calls | 17.449s
+[80/200] direct / s2_query_meeting / phrase_paraphrase / repeat 5
+  PASS | 2 calls | 17.657s
+[81/200] direct / s2_modify_agenda / original / repeat 1
+  PASS | 2 calls | 14.748s
+[82/200] direct / s2_modify_agenda / original / repeat 2
+  PASS | 2 calls | 13.819s
+[83/200] direct / s2_modify_agenda / original / repeat 3
+  PASS | 2 calls | 13.771s
+[84/200] direct / s2_modify_agenda / original / repeat 4
+  PASS | 2 calls | 13.744s
+[85/200] direct / s2_modify_agenda / original / repeat 5
+  PASS | 2 calls | 13.898s
+[86/200] direct / s2_modify_agenda / input_reordering / repeat 1
+  PASS | 2 calls | 12.959s
+[87/200] direct / s2_modify_agenda / input_reordering / repeat 2
+  PASS | 2 calls | 11.953s
+[88/200] direct / s2_modify_agenda / input_reordering / repeat 3
+  PASS | 2 calls | 11.952s
+[89/200] direct / s2_modify_agenda / input_reordering / repeat 4
+  PASS | 2 calls | 12.093s
+[90/200] direct / s2_modify_agenda / input_reordering / repeat 5
+  PASS | 2 calls | 11.912s
+[91/200] direct / s3_calculator_history / original / repeat 1
+  FAIL | 1 calls | 41.32s
+[92/200] direct / s3_calculator_history / original / repeat 2
+  FAIL | 1 calls | 40.483s
+[93/200] direct / s3_calculator_history / original / repeat 3
+  FAIL | 1 calls | 40.452s
+[94/200] direct / s3_calculator_history / original / repeat 4
+  FAIL | 1 calls | 40.846s
+[95/200] direct / s3_calculator_history / original / repeat 5
+  FAIL | 1 calls | 40.584s
+[96/200] direct / s3_calculator_history / active_passive / repeat 1
+  PASS | 2 calls | 15.241s
+[97/200] direct / s3_calculator_history / active_passive / repeat 2
+  PASS | 2 calls | 14.354s
+[98/200] direct / s3_calculator_history / active_passive / repeat 3
+  PASS | 2 calls | 14.441s
+[99/200] direct / s3_calculator_history / active_passive / repeat 4
+  PASS | 2 calls | 14.417s
+[100/200] direct / s3_calculator_history / active_passive / repeat 5
+  PASS | 2 calls | 14.458s
+[101/200] direct / s3_cancel_record_health / original / repeat 1
+  PASS | 2 calls | 18.081s
+[102/200] direct / s3_cancel_record_health / original / repeat 2
+  PASS | 2 calls | 17.154s
+[103/200] direct / s3_cancel_record_health / original / repeat 3
+  PASS | 2 calls | 17.453s
+[104/200] direct / s3_cancel_record_health / original / repeat 4
+  PASS | 2 calls | 17.328s
+[105/200] direct / s3_cancel_record_health / original / repeat 5
+  PASS | 2 calls | 17.346s
+[106/200] direct / s3_cancel_record_health / politeness_variation / repeat 1
+  PASS | 2 calls | 18.596s
+[107/200] direct / s3_cancel_record_health / politeness_variation / repeat 2
+  PASS | 2 calls | 17.651s
+[108/200] direct / s3_cancel_record_health / politeness_variation / repeat 3
+  PASS | 2 calls | 17.59s
+[109/200] direct / s3_cancel_record_health / politeness_variation / repeat 4
+  PASS | 2 calls | 17.804s
+[110/200] direct / s3_cancel_record_health / politeness_variation / repeat 5
+  PASS | 2 calls | 17.8s
+[111/200] direct / s3_query_then_register / original / repeat 1
+  PASS | 2 calls | 15.945s
+[112/200] direct / s3_query_then_register / original / repeat 2
+  PASS | 2 calls | 15.006s
+[113/200] direct / s3_query_then_register / original / repeat 3
+  PASS | 2 calls | 15.039s
+[114/200] direct / s3_query_then_register / original / repeat 4
+  PASS | 2 calls | 15.053s
+[115/200] direct / s3_query_then_register / original / repeat 5
+  PASS | 2 calls | 15.051s
+[116/200] direct / s3_query_then_register / datetime_format_variation / repeat 1
+  PASS | 2 calls | 14.986s
+[117/200] direct / s3_query_then_register / datetime_format_variation / repeat 2
+  PASS | 2 calls | 13.945s
+[118/200] direct / s3_query_then_register / datetime_format_variation / repeat 3
+  PASS | 2 calls | 14.044s
+[119/200] direct / s3_query_then_register / datetime_format_variation / repeat 4
+  PASS | 2 calls | 13.895s
+[120/200] direct / s3_query_then_register / datetime_format_variation / repeat 5
+  PASS | 2 calls | 14.15s
+[121/200] direct / s4_cancel_record_query / original / repeat 1
+  PASS | 3 calls | 25.974s
+[122/200] direct / s4_cancel_record_query / original / repeat 2
+  PASS | 3 calls | 24.619s
+[123/200] direct / s4_cancel_record_query / original / repeat 3
+  PASS | 3 calls | 24.995s
+[124/200] direct / s4_cancel_record_query / original / repeat 4
+  PASS | 3 calls | 24.62s
+[125/200] direct / s4_cancel_record_query / original / repeat 5
+  PASS | 3 calls | 25.182s
+[126/200] direct / s4_cancel_record_query / synonym_substitution / repeat 1
+  PASS | 3 calls | 26.467s
+[127/200] direct / s4_cancel_record_query / synonym_substitution / repeat 2
+  PASS | 3 calls | 25.623s
+[128/200] direct / s4_cancel_record_query / synonym_substitution / repeat 3
+  PASS | 3 calls | 25.547s
+[129/200] direct / s4_cancel_record_query / synonym_substitution / repeat 4
+  PASS | 3 calls | 25.707s
+[130/200] direct / s4_cancel_record_query / synonym_substitution / repeat 5
+  PASS | 3 calls | 25.52s
+[131/200] direct / s4_modify_reminder_add_agenda / original / repeat 1
+  PASS | 3 calls | 20.86s
+[132/200] direct / s4_modify_reminder_add_agenda / original / repeat 2
+  PASS | 3 calls | 19.547s
+[133/200] direct / s4_modify_reminder_add_agenda / original / repeat 3
+  PASS | 3 calls | 19.485s
+[134/200] direct / s4_modify_reminder_add_agenda / original / repeat 4
+  PASS | 3 calls | 19.621s
+[135/200] direct / s4_modify_reminder_add_agenda / original / repeat 5
+  PASS | 3 calls | 19.656s
+[136/200] direct / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 1
+  PASS | 3 calls | 20.262s
+[137/200] direct / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 2
+  PASS | 3 calls | 19.023s
+[138/200] direct / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 3
+  PASS | 3 calls | 19.586s
+[139/200] direct / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 4
+  PASS | 3 calls | 19.203s
+[140/200] direct / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 5
+  PASS | 3 calls | 19.155s
+[141/200] direct / s4_record_appointment_emergency / original / repeat 1
+  PASS | 3 calls | 34.906s
+[142/200] direct / s4_record_appointment_emergency / original / repeat 2
+  PASS | 3 calls | 33.293s
+[143/200] direct / s4_record_appointment_emergency / original / repeat 3
+  PASS | 3 calls | 33.079s
+[144/200] direct / s4_record_appointment_emergency / original / repeat 4
+  PASS | 3 calls | 33.324s
+[145/200] direct / s4_record_appointment_emergency / original / repeat 5
+  PASS | 3 calls | 33.915s
+[146/200] direct / s4_record_appointment_emergency / input_reordering / repeat 1
+  PASS | 3 calls | 23.562s
+[147/200] direct / s4_record_appointment_emergency / input_reordering / repeat 2
+  PASS | 3 calls | 22.135s
+[148/200] direct / s4_record_appointment_emergency / input_reordering / repeat 3
+  PASS | 3 calls | 22.117s
+[149/200] direct / s4_record_appointment_emergency / input_reordering / repeat 4
+  PASS | 3 calls | 22.302s
+[150/200] direct / s4_record_appointment_emergency / input_reordering / repeat 5
+  PASS | 3 calls | 22.464s
+[151/200] direct / s4_record_appointment_query / original / repeat 1
+  PASS | 3 calls | 25.048s
+[152/200] direct / s4_record_appointment_query / original / repeat 2
+  PASS | 3 calls | 23.876s
+[153/200] direct / s4_record_appointment_query / original / repeat 3
+  PASS | 3 calls | 23.963s
+[154/200] direct / s4_record_appointment_query / original / repeat 4
+  PASS | 3 calls | 23.541s
+[155/200] direct / s4_record_appointment_query / original / repeat 5
+  PASS | 3 calls | 23.532s
+[156/200] direct / s4_record_appointment_query / active_passive / repeat 1
+  PASS | 3 calls | 25.973s
+[157/200] direct / s4_record_appointment_query / active_passive / repeat 2
+  PASS | 3 calls | 24.542s
+[158/200] direct / s4_record_appointment_query / active_passive / repeat 3
+  PASS | 3 calls | 23.857s
+[159/200] direct / s4_record_appointment_query / active_passive / repeat 4
+  PASS | 3 calls | 24.151s
+[160/200] direct / s4_record_appointment_query / active_passive / repeat 5
+  PASS | 3 calls | 24.572s
+[161/200] direct / s5_today_meeting_alarm / original / repeat 1
+  PASS | 4 calls | 29.928s
+[162/200] direct / s5_today_meeting_alarm / original / repeat 2
+  PASS | 4 calls | 28.085s
+[163/200] direct / s5_today_meeting_alarm / original / repeat 3
+  PASS | 4 calls | 28.407s
+[164/200] direct / s5_today_meeting_alarm / original / repeat 4
+  PASS | 4 calls | 28.296s
+[165/200] direct / s5_today_meeting_alarm / original / repeat 5
+  PASS | 4 calls | 28.326s
+[166/200] direct / s5_today_meeting_alarm / input_reordering / repeat 1
+  PASS | 4 calls | 32.501s
+[167/200] direct / s5_today_meeting_alarm / input_reordering / repeat 2
+  PASS | 4 calls | 30.827s
+[168/200] direct / s5_today_meeting_alarm / input_reordering / repeat 3
+  PASS | 4 calls | 30.965s
+[169/200] direct / s5_today_meeting_alarm / input_reordering / repeat 4
+  PASS | 4 calls | 31.043s
+[170/200] direct / s5_today_meeting_alarm / input_reordering / repeat 5
+  PASS | 4 calls | 30.973s
+[171/200] direct / s5_bank_stock / original / repeat 1
+  PASS | 4 calls | 19.722s
+[172/200] direct / s5_bank_stock / original / repeat 2
+  PASS | 4 calls | 18.353s
+[173/200] direct / s5_bank_stock / original / repeat 3
+  PASS | 4 calls | 18.709s
+[174/200] direct / s5_bank_stock / original / repeat 4
+  PASS | 4 calls | 18.551s
+[175/200] direct / s5_bank_stock / original / repeat 5
+  PASS | 4 calls | 18.509s
+[176/200] direct / s5_bank_stock / politeness_variation / repeat 1
+  PASS | 4 calls | 21.918s
+[177/200] direct / s5_bank_stock / politeness_variation / repeat 2
+  PASS | 4 calls | 20.816s
+[178/200] direct / s5_bank_stock / politeness_variation / repeat 3
+  PASS | 4 calls | 20.772s
+[179/200] direct / s5_bank_stock / politeness_variation / repeat 4
+  PASS | 4 calls | 20.71s
+[180/200] direct / s5_bank_stock / politeness_variation / repeat 5
+  PASS | 4 calls | 20.696s
+[181/200] direct / s6_wiki_unknown_keyword / original / repeat 1
+  FAIL | 1 calls | 7.05s
+[182/200] direct / s6_wiki_unknown_keyword / original / repeat 2
+  FAIL | 1 calls | 6.28s
+[183/200] direct / s6_wiki_unknown_keyword / original / repeat 3
+  FAIL | 1 calls | 6.171s
+[184/200] direct / s6_wiki_unknown_keyword / original / repeat 4
+  FAIL | 1 calls | 6.315s
+[185/200] direct / s6_wiki_unknown_keyword / original / repeat 5
+  FAIL | 1 calls | 6.208s
+[186/200] direct / s6_wiki_unknown_keyword / input_reordering / repeat 1
+  PASS | 2 calls | 7.867s
+[187/200] direct / s6_wiki_unknown_keyword / input_reordering / repeat 2
+  PASS | 2 calls | 7.056s
+[188/200] direct / s6_wiki_unknown_keyword / input_reordering / repeat 3
+  PASS | 2 calls | 7.243s
+[189/200] direct / s6_wiki_unknown_keyword / input_reordering / repeat 4
+  PASS | 2 calls | 7.188s
+[190/200] direct / s6_wiki_unknown_keyword / input_reordering / repeat 5
+  PASS | 2 calls | 7.252s
+[191/200] direct / s6_symptom_unknown / original / repeat 1
+  PASS | 2 calls | 9.854s
+[192/200] direct / s6_symptom_unknown / original / repeat 2
+  PASS | 2 calls | 9.289s
+[193/200] direct / s6_symptom_unknown / original / repeat 3
+  PASS | 2 calls | 9.296s
+[194/200] direct / s6_symptom_unknown / original / repeat 4
+  PASS | 2 calls | 9.29s
+[195/200] direct / s6_symptom_unknown / original / repeat 5
+  PASS | 2 calls | 9.343s
+[196/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 1
+  FAIL | 1 calls | 2.511s
+[197/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 2
+  FAIL | 1 calls | 1.958s
+[198/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 3
+  FAIL | 1 calls | 1.84s
+[199/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 4
+  FAIL | 1 calls | 1.84s
+[200/200] direct / s6_symptom_unknown / phrase_paraphrase / repeat 5
+  FAIL | 1 calls | 1.842s
+Completed 200 runs
+Final report: run_logs/final/new20_direct/FINAL_REPORT.md
+[01/200] react / s1_cancel_timed_switch / original / repeat 1
+  PASS | 1 calls | 9.272s
+[02/200] react / s1_cancel_timed_switch / original / repeat 2
+  PASS | 1 calls | 8.381s
+[03/200] react / s1_cancel_timed_switch / original / repeat 3
+  PASS | 1 calls | 8.571s
+[04/200] react / s1_cancel_timed_switch / original / repeat 4
+  PASS | 1 calls | 8.366s
+[05/200] react / s1_cancel_timed_switch / original / repeat 5
+  PASS | 1 calls | 8.414s
+[06/200] react / s1_cancel_timed_switch / synonym_substitution / repeat 1
+  PASS | 1 calls | 10.159s
+[07/200] react / s1_cancel_timed_switch / synonym_substitution / repeat 2
+  PASS | 1 calls | 9.471s
+[08/200] react / s1_cancel_timed_switch / synonym_substitution / repeat 3
+  PASS | 1 calls | 9.427s
+[09/200] react / s1_cancel_timed_switch / synonym_substitution / repeat 4
+  PASS | 1 calls | 9.421s
+[10/200] react / s1_cancel_timed_switch / synonym_substitution / repeat 5
+  PASS | 1 calls | 9.432s
+[11/200] react / s1_image_caption / original / repeat 1
+  PASS | 1 calls | 7.956s
+[12/200] react / s1_image_caption / original / repeat 2
+  PASS | 1 calls | 7.235s
+[13/200] react / s1_image_caption / original / repeat 3
+  PASS | 1 calls | 7.194s
+[14/200] react / s1_image_caption / original / repeat 4
+  PASS | 1 calls | 7.202s
+[15/200] react / s1_image_caption / original / repeat 5
+  PASS | 1 calls | 7.197s
+[16/200] react / s1_image_caption / phrase_paraphrase / repeat 1
+  PASS | 1 calls | 7.745s
+[17/200] react / s1_image_caption / phrase_paraphrase / repeat 2
+  PASS | 1 calls | 7.083s
+[18/200] react / s1_image_caption / phrase_paraphrase / repeat 3
+  PASS | 1 calls | 7.009s
+[19/200] react / s1_image_caption / phrase_paraphrase / repeat 4
+  PASS | 1 calls | 7.025s
+[20/200] react / s1_image_caption / phrase_paraphrase / repeat 5
+  PASS | 1 calls | 7.048s
+[21/200] react / s1_open_bank_account / original / repeat 1
+  PASS | 1 calls | 6.326s
+[22/200] react / s1_open_bank_account / original / repeat 2
+  PASS | 1 calls | 5.673s
+[23/200] react / s1_open_bank_account / original / repeat 3
+  PASS | 1 calls | 5.662s
+[24/200] react / s1_open_bank_account / original / repeat 4
+  PASS | 1 calls | 5.663s
+[25/200] react / s1_open_bank_account / original / repeat 5
+  PASS | 1 calls | 5.678s
+[26/200] react / s1_open_bank_account / input_reordering / repeat 1
+  PASS | 1 calls | 6.272s
+[27/200] react / s1_open_bank_account / input_reordering / repeat 2
+  PASS | 1 calls | 5.599s
+[28/200] react / s1_open_bank_account / input_reordering / repeat 3
+  PASS | 1 calls | 5.589s
+[29/200] react / s1_open_bank_account / input_reordering / repeat 4
+  PASS | 1 calls | 5.608s
+[30/200] react / s1_open_bank_account / input_reordering / repeat 5
+  PASS | 1 calls | 5.597s
+[31/200] react / s2_add_agenda / original / repeat 1
+  PASS | 2 calls | 12.462s
+[32/200] react / s2_add_agenda / original / repeat 2
+  PASS | 2 calls | 11.376s
+[33/200] react / s2_add_agenda / original / repeat 3
+  PASS | 2 calls | 11.388s
+[34/200] react / s2_add_agenda / original / repeat 4
+  PASS | 2 calls | 11.408s
+[35/200] react / s2_add_agenda / original / repeat 5
+  PASS | 2 calls | 11.377s
+[36/200] react / s2_add_agenda / active_passive / repeat 1
+  PASS | 2 calls | 14.306s
+[37/200] react / s2_add_agenda / active_passive / repeat 2
+  PASS | 2 calls | 13.315s
+[38/200] react / s2_add_agenda / active_passive / repeat 3
+  PASS | 2 calls | 13.22s
+[39/200] react / s2_add_agenda / active_passive / repeat 4
+  PASS | 2 calls | 13.234s
+[40/200] react / s2_add_agenda / active_passive / repeat 5
+  PASS | 2 calls | 13.218s
+[41/200] react / s2_add_meeting / original / repeat 1
+  PASS | 2 calls | 13.735s
+[42/200] react / s2_add_meeting / original / repeat 2
+  PASS | 2 calls | 12.441s
+[43/200] react / s2_add_meeting / original / repeat 3
+  PASS | 2 calls | 12.442s
+[44/200] react / s2_add_meeting / original / repeat 4
+  PASS | 2 calls | 12.492s
+[45/200] react / s2_add_meeting / original / repeat 5
+  PASS | 2 calls | 12.617s
+[46/200] react / s2_add_meeting / politeness_variation / repeat 1
+  PASS | 2 calls | 13.937s
+[47/200] react / s2_add_meeting / politeness_variation / repeat 2
+  PASS | 2 calls | 12.598s
+[48/200] react / s2_add_meeting / politeness_variation / repeat 3
+  PASS | 2 calls | 12.762s
+[49/200] react / s2_add_meeting / politeness_variation / repeat 4
+  PASS | 2 calls | 12.582s
+[50/200] react / s2_add_meeting / politeness_variation / repeat 5
+  PASS | 2 calls | 12.595s
+[51/200] react / s2_add_alarm / original / repeat 1
+  PASS | 2 calls | 12.612s
+[52/200] react / s2_add_alarm / original / repeat 2
+  PASS | 2 calls | 11.826s
+[53/200] react / s2_add_alarm / original / repeat 3
+  PASS | 2 calls | 11.666s
+[54/200] react / s2_add_alarm / original / repeat 4
+  PASS | 2 calls | 11.754s
+[55/200] react / s2_add_alarm / original / repeat 5
+  PASS | 2 calls | 11.7s
+[56/200] react / s2_add_alarm / datetime_format_variation / repeat 1
+  PASS | 2 calls | 12.773s
+[57/200] react / s2_add_alarm / datetime_format_variation / repeat 2
+  PASS | 2 calls | 11.97s
+[58/200] react / s2_add_alarm / datetime_format_variation / repeat 3
+  PASS | 2 calls | 11.92s
+[59/200] react / s2_add_alarm / datetime_format_variation / repeat 4
+  PASS | 2 calls | 11.913s
+[60/200] react / s2_add_alarm / datetime_format_variation / repeat 5
+  PASS | 2 calls | 12.089s
+[61/200] react / s2_add_reminder / original / repeat 1
+  PASS | 2 calls | 10.34s
+[62/200] react / s2_add_reminder / original / repeat 2
+  PASS | 2 calls | 9.419s
+[63/200] react / s2_add_reminder / original / repeat 3
+  PASS | 2 calls | 9.594s
+[64/200] react / s2_add_reminder / original / repeat 4
+  PASS | 2 calls | 9.394s
+[65/200] react / s2_add_reminder / original / repeat 5
+  PASS | 2 calls | 9.567s
+[66/200] react / s2_add_reminder / synonym_substitution / repeat 1
+  PASS | 2 calls | 12.012s
+[67/200] react / s2_add_reminder / synonym_substitution / repeat 2
+  PASS | 2 calls | 11.065s
+[68/200] react / s2_add_reminder / synonym_substitution / repeat 3
+  PASS | 2 calls | 11.207s
+[69/200] react / s2_add_reminder / synonym_substitution / repeat 4
+  PASS | 2 calls | 11.207s
+[70/200] react / s2_add_reminder / synonym_substitution / repeat 5
+  PASS | 2 calls | 11.011s
+[71/200] react / s2_query_meeting / original / repeat 1
+  PASS | 2 calls | 17.173s
+[72/200] react / s2_query_meeting / original / repeat 2
+  PASS | 2 calls | 15.92s
+[73/200] react / s2_query_meeting / original / repeat 3
+  PASS | 2 calls | 15.981s
+[74/200] react / s2_query_meeting / original / repeat 4
+  PASS | 2 calls | 15.873s
+[75/200] react / s2_query_meeting / original / repeat 5
+  PASS | 2 calls | 15.847s
+[76/200] react / s2_query_meeting / phrase_paraphrase / repeat 1
+  PASS | 2 calls | 18.829s
+[77/200] react / s2_query_meeting / phrase_paraphrase / repeat 2
+  PASS | 2 calls | 17.959s
+[78/200] react / s2_query_meeting / phrase_paraphrase / repeat 3
+  PASS | 2 calls | 17.72s
+[79/200] react / s2_query_meeting / phrase_paraphrase / repeat 4
+  PASS | 2 calls | 17.688s
+[80/200] react / s2_query_meeting / phrase_paraphrase / repeat 5
+  PASS | 2 calls | 17.759s
+[81/200] react / s2_modify_agenda / original / repeat 1
+  PASS | 2 calls | 15.903s
+[82/200] react / s2_modify_agenda / original / repeat 2
+  PASS | 2 calls | 14.962s
+[83/200] react / s2_modify_agenda / original / repeat 3
+  PASS | 2 calls | 14.917s
+[84/200] react / s2_modify_agenda / original / repeat 4
+  PASS | 2 calls | 15.031s
+[85/200] react / s2_modify_agenda / original / repeat 5
+  PASS | 2 calls | 15.06s
+[86/200] react / s2_modify_agenda / input_reordering / repeat 1
+  PASS | 2 calls | 14.73s
+[87/200] react / s2_modify_agenda / input_reordering / repeat 2
+  PASS | 2 calls | 13.737s
+[88/200] react / s2_modify_agenda / input_reordering / repeat 3
+  PASS | 2 calls | 13.69s
+[89/200] react / s2_modify_agenda / input_reordering / repeat 4
+  PASS | 2 calls | 13.722s
+[90/200] react / s2_modify_agenda / input_reordering / repeat 5
+  PASS | 2 calls | 13.701s
+[91/200] react / s3_calculator_history / original / repeat 1
+  PASS | 2 calls | 18.682s
+[92/200] react / s3_calculator_history / original / repeat 2
+  PASS | 2 calls | 17.882s
+[93/200] react / s3_calculator_history / original / repeat 3
+  PASS | 2 calls | 17.879s
+[94/200] react / s3_calculator_history / original / repeat 4
+  PASS | 2 calls | 17.977s
+[95/200] react / s3_calculator_history / original / repeat 5
+  PASS | 2 calls | 17.998s
+[96/200] react / s3_calculator_history / active_passive / repeat 1
+  PASS | 2 calls | 18.157s
+[97/200] react / s3_calculator_history / active_passive / repeat 2
+  PASS | 2 calls | 17.324s
+[98/200] react / s3_calculator_history / active_passive / repeat 3
+  PASS | 2 calls | 17.515s
+[99/200] react / s3_calculator_history / active_passive / repeat 4
+  PASS | 2 calls | 17.283s
+[100/200] react / s3_calculator_history / active_passive / repeat 5
+  PASS | 2 calls | 17.501s
+[101/200] react / s3_cancel_record_health / original / repeat 1
+  PASS | 2 calls | 16.654s
+[102/200] react / s3_cancel_record_health / original / repeat 2
+  PASS | 2 calls | 15.923s
+[103/200] react / s3_cancel_record_health / original / repeat 3
+  PASS | 2 calls | 15.631s
+[104/200] react / s3_cancel_record_health / original / repeat 4
+  PASS | 2 calls | 15.791s
+[105/200] react / s3_cancel_record_health / original / repeat 5
+  PASS | 2 calls | 15.599s
+[106/200] react / s3_cancel_record_health / politeness_variation / repeat 1
+  PASS | 2 calls | 16.199s
+[107/200] react / s3_cancel_record_health / politeness_variation / repeat 2
+  PASS | 2 calls | 15.239s
+[108/200] react / s3_cancel_record_health / politeness_variation / repeat 3
+  PASS | 2 calls | 15.431s
+[109/200] react / s3_cancel_record_health / politeness_variation / repeat 4
+  PASS | 2 calls | 15.177s
+[110/200] react / s3_cancel_record_health / politeness_variation / repeat 5
+  PASS | 2 calls | 15.221s
+[111/200] react / s3_query_then_register / original / repeat 1
+  PASS | 2 calls | 17.363s
+[112/200] react / s3_query_then_register / original / repeat 2
+  PASS | 2 calls | 16.444s
+[113/200] react / s3_query_then_register / original / repeat 3
+  PASS | 2 calls | 16.407s
+[114/200] react / s3_query_then_register / original / repeat 4
+  PASS | 2 calls | 16.433s
+[115/200] react / s3_query_then_register / original / repeat 5
+  PASS | 2 calls | 16.459s
+[116/200] react / s3_query_then_register / datetime_format_variation / repeat 1
+  PASS | 2 calls | 16.128s
+[117/200] react / s3_query_then_register / datetime_format_variation / repeat 2
+  PASS | 2 calls | 14.968s
+[118/200] react / s3_query_then_register / datetime_format_variation / repeat 3
+  PASS | 2 calls | 14.98s
+[119/200] react / s3_query_then_register / datetime_format_variation / repeat 4
+  PASS | 2 calls | 14.909s
+[120/200] react / s3_query_then_register / datetime_format_variation / repeat 5
+  PASS | 2 calls | 14.971s
+[121/200] react / s4_cancel_record_query / original / repeat 1
+  PASS | 3 calls | 29.653s
+[122/200] react / s4_cancel_record_query / original / repeat 2
+  PASS | 3 calls | 28.33s
+[123/200] react / s4_cancel_record_query / original / repeat 3
+  PASS | 3 calls | 28.296s
+[124/200] react / s4_cancel_record_query / original / repeat 4
+  PASS | 3 calls | 28.413s
+[125/200] react / s4_cancel_record_query / original / repeat 5
+  PASS | 3 calls | 28.651s
+[126/200] react / s4_cancel_record_query / synonym_substitution / repeat 1
+  PASS | 3 calls | 24.32s
+[127/200] react / s4_cancel_record_query / synonym_substitution / repeat 2
+  PASS | 3 calls | 22.941s
+[128/200] react / s4_cancel_record_query / synonym_substitution / repeat 3
+  PASS | 3 calls | 22.923s
+[129/200] react / s4_cancel_record_query / synonym_substitution / repeat 4
+  PASS | 3 calls | 23.133s
+[130/200] react / s4_cancel_record_query / synonym_substitution / repeat 5
+  PASS | 3 calls | 23.137s
+[131/200] react / s4_modify_reminder_add_agenda / original / repeat 1
+  PASS | 3 calls | 20.993s
+[132/200] react / s4_modify_reminder_add_agenda / original / repeat 2
+  PASS | 3 calls | 19.604s
+[133/200] react / s4_modify_reminder_add_agenda / original / repeat 3
+  PASS | 3 calls | 20.019s
+[134/200] react / s4_modify_reminder_add_agenda / original / repeat 4
+  PASS | 3 calls | 19.839s
+[135/200] react / s4_modify_reminder_add_agenda / original / repeat 5
+  PASS | 3 calls | 19.55s
+[136/200] react / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 1
+  PASS | 3 calls | 22.798s
+[137/200] react / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 2
+  PASS | 3 calls | 21.666s
+[138/200] react / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 3
+  PASS | 3 calls | 21.71s
+[139/200] react / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 4
+  PASS | 3 calls | 21.649s
+[140/200] react / s4_modify_reminder_add_agenda / phrase_paraphrase / repeat 5
+  PASS | 3 calls | 21.581s
+[141/200] react / s4_record_appointment_emergency / original / repeat 1
+  PASS | 3 calls | 26.408s
+[142/200] react / s4_record_appointment_emergency / original / repeat 2
+  PASS | 3 calls | 24.689s
+[143/200] react / s4_record_appointment_emergency / original / repeat 3
+  PASS | 3 calls | 24.628s
+[144/200] react / s4_record_appointment_emergency / original / repeat 4
+  PASS | 3 calls | 24.656s
+[145/200] react / s4_record_appointment_emergency / original / repeat 5
+  PASS | 3 calls | 24.51s
+[146/200] react / s4_record_appointment_emergency / input_reordering / repeat 1
+  PASS | 3 calls | 26.704s
+[147/200] react / s4_record_appointment_emergency / input_reordering / repeat 2
+  PASS | 3 calls | 25.006s
+[148/200] react / s4_record_appointment_emergency / input_reordering / repeat 3
+  PASS | 3 calls | 24.931s
+[149/200] react / s4_record_appointment_emergency / input_reordering / repeat 4
+  PASS | 3 calls | 25.455s
+[150/200] react / s4_record_appointment_emergency / input_reordering / repeat 5
+  PASS | 3 calls | 25.413s
+[151/200] react / s4_record_appointment_query / original / repeat 1
+  PASS | 3 calls | 21.825s
+[152/200] react / s4_record_appointment_query / original / repeat 2
+  PASS | 3 calls | 20.392s
+[153/200] react / s4_record_appointment_query / original / repeat 3
+  PASS | 3 calls | 20.857s
+[154/200] react / s4_record_appointment_query / original / repeat 4
+  PASS | 3 calls | 20.352s
+[155/200] react / s4_record_appointment_query / original / repeat 5
+  PASS | 3 calls | 20.4s
+[156/200] react / s4_record_appointment_query / active_passive / repeat 1
+  PASS | 3 calls | 22.535s
+[157/200] react / s4_record_appointment_query / active_passive / repeat 2
+  PASS | 3 calls | 20.986s
+[158/200] react / s4_record_appointment_query / active_passive / repeat 3
+  PASS | 3 calls | 20.976s
+[159/200] react / s4_record_appointment_query / active_passive / repeat 4
+  PASS | 3 calls | 19.662s
+[160/200] react / s4_record_appointment_query / active_passive / repeat 5
+  PASS | 3 calls | 19.799s
+[161/200] react / s5_today_meeting_alarm / original / repeat 1
+  PASS | 4 calls | 33.538s
+[162/200] react / s5_today_meeting_alarm / original / repeat 2
+  PASS | 4 calls | 31.595s
+[163/200] react / s5_today_meeting_alarm / original / repeat 3
+  PASS | 4 calls | 31.829s
+[164/200] react / s5_today_meeting_alarm / original / repeat 4
+  PASS | 4 calls | 31.786s
+[165/200] react / s5_today_meeting_alarm / original / repeat 5
+  PASS | 4 calls | 31.801s
+[166/200] react / s5_today_meeting_alarm / input_reordering / repeat 1
+  PASS | 4 calls | 30.875s
+[167/200] react / s5_today_meeting_alarm / input_reordering / repeat 2
+  PASS | 4 calls | 29.441s
+[168/200] react / s5_today_meeting_alarm / input_reordering / repeat 3
+  PASS | 4 calls | 29.29s
+[169/200] react / s5_today_meeting_alarm / input_reordering / repeat 4
+  PASS | 4 calls | 29.312s
+[170/200] react / s5_today_meeting_alarm / input_reordering / repeat 5
+  PASS | 4 calls | 29.31s
+[171/200] react / s5_bank_stock / original / repeat 1
+  PASS | 4 calls | 23.089s
+[172/200] react / s5_bank_stock / original / repeat 2
+  PASS | 4 calls | 22.016s
+[173/200] react / s5_bank_stock / original / repeat 3
+  PASS | 4 calls | 21.881s
+[174/200] react / s5_bank_stock / original / repeat 4
+  PASS | 4 calls | 21.985s
+[175/200] react / s5_bank_stock / original / repeat 5
+  PASS | 4 calls | 21.91s
+[176/200] react / s5_bank_stock / politeness_variation / repeat 1
+  PASS | 4 calls | 23.494s
+[177/200] react / s5_bank_stock / politeness_variation / repeat 2
+  PASS | 4 calls | 22.15s
+[178/200] react / s5_bank_stock / politeness_variation / repeat 3
+  PASS | 4 calls | 22.268s
+[179/200] react / s5_bank_stock / politeness_variation / repeat 4
+  PASS | 4 calls | 22.244s
+[180/200] react / s5_bank_stock / politeness_variation / repeat 5
+  PASS | 4 calls | 22.251s
+[181/200] react / s6_wiki_unknown_keyword / original / repeat 1
+  PASS | 2 calls | 12.035s
+[182/200] react / s6_wiki_unknown_keyword / original / repeat 2
+  PASS | 2 calls | 11.357s
+[183/200] react / s6_wiki_unknown_keyword / original / repeat 3
+  PASS | 2 calls | 11.295s
+[184/200] react / s6_wiki_unknown_keyword / original / repeat 4
+  PASS | 2 calls | 11.56s
+[185/200] react / s6_wiki_unknown_keyword / original / repeat 5
+  PASS | 2 calls | 11.33s
+[186/200] react / s6_wiki_unknown_keyword / input_reordering / repeat 1
+  PASS | 2 calls | 10.085s
+[187/200] react / s6_wiki_unknown_keyword / input_reordering / repeat 2
+  PASS | 2 calls | 9.289s
+[188/200] react / s6_wiki_unknown_keyword / input_reordering / repeat 3
+  PASS | 2 calls | 9.29s
+[189/200] react / s6_wiki_unknown_keyword / input_reordering / repeat 4
+  PASS | 2 calls | 9.287s
+[190/200] react / s6_wiki_unknown_keyword / input_reordering / repeat 5
+  PASS | 2 calls | 9.341s
+[191/200] react / s6_symptom_unknown / original / repeat 1
+  PASS | 2 calls | 11.641s
+[192/200] react / s6_symptom_unknown / original / repeat 2
+  PASS | 2 calls | 10.922s
+[193/200] react / s6_symptom_unknown / original / repeat 3
+  PASS | 2 calls | 11.057s
+[194/200] react / s6_symptom_unknown / original / repeat 4
+  PASS | 2 calls | 11.075s
+[195/200] react / s6_symptom_unknown / original / repeat 5
+  PASS | 2 calls | 11.07s
+[196/200] react / s6_symptom_unknown / phrase_paraphrase / repeat 1
+  PASS | 2 calls | 10.659s
+[197/200] react / s6_symptom_unknown / phrase_paraphrase / repeat 2
+  PASS | 2 calls | 9.968s
+[198/200] react / s6_symptom_unknown / phrase_paraphrase / repeat 3
+  PASS | 2 calls | 10.1s
+[199/200] react / s6_symptom_unknown / phrase_paraphrase / repeat 4
+  PASS | 2 calls | 10.193s
+[200/200] react / s6_symptom_unknown / phrase_paraphrase / repeat 5
+  PASS | 2 calls | 10.09s
+Completed 200 runs
+Final report: run_logs/final/new20_react/FINAL_REPORT.md
+[01/20] trsc / large_information_bundle / original / repeat 1
+  FAIL | 14 calls | 71.269s
+[02/20] trsc / large_information_bundle / original / repeat 2
+  FAIL | 14 calls | 73.433s
+[03/20] trsc / large_information_bundle / original / repeat 3
+  FAIL | 14 calls | 71.312s
+[04/20] trsc / large_information_bundle / original / repeat 4
+  FAIL | 14 calls | 70.911s
+[05/20] trsc / large_information_bundle / original / repeat 5
+  FAIL | 14 calls | 70.661s
+[06/20] trsc / large_information_bundle / input_reordering / repeat 1
+  FAIL | 1 calls | 4.463s
+[07/20] trsc / large_information_bundle / input_reordering / repeat 2
+  FAIL | 1 calls | 4.028s
+[08/20] trsc / large_information_bundle / input_reordering / repeat 3
+  FAIL | 1 calls | 3.954s
+[09/20] trsc / large_information_bundle / input_reordering / repeat 4
+  FAIL | 1 calls | 4.074s
+[10/20] trsc / large_information_bundle / input_reordering / repeat 5
+  FAIL | 1 calls | 4.015s
+[11/20] trsc / large_six_tool_bundle / original / repeat 1
+  FAIL | 2 calls | 12.327s
+[12/20] trsc / large_six_tool_bundle / original / repeat 2
+  FAIL | 2 calls | 12.143s
+[13/20] trsc / large_six_tool_bundle / original / repeat 3
+  FAIL | 2 calls | 11.889s
+[14/20] trsc / large_six_tool_bundle / original / repeat 4
+  FAIL | 2 calls | 11.677s
+[15/20] trsc / large_six_tool_bundle / original / repeat 5
+  FAIL | 2 calls | 11.644s
+[16/20] trsc / large_six_tool_bundle / phrase_paraphrase / repeat 1
+  FAIL | 10 calls | 65.402s
+[17/20] trsc / large_six_tool_bundle / phrase_paraphrase / repeat 2
+  FAIL | 10 calls | 65.027s
+[18/20] trsc / large_six_tool_bundle / phrase_paraphrase / repeat 3
+  FAIL | 10 calls | 64.557s
+[19/20] trsc / large_six_tool_bundle / phrase_paraphrase / repeat 4
+  FAIL | 10 calls | 64.417s
+[20/20] trsc / large_six_tool_bundle / phrase_paraphrase / repeat 5
+  FAIL | 10 calls | 64.857s
+Completed 20 runs
+Final report: run_logs/final/dictionary_rerun_trsc/FINAL_REPORT.md
+[01/20] direct / large_information_bundle / original / repeat 1
+  PASS | 5 calls | 37.894s
+[02/20] direct / large_information_bundle / original / repeat 2
+  PASS | 5 calls | 36.508s
+[03/20] direct / large_information_bundle / original / repeat 3
+  PASS | 5 calls | 36.61s
+[04/20] direct / large_information_bundle / original / repeat 4
+  PASS | 5 calls | 36.444s
+[05/20] direct / large_information_bundle / original / repeat 5
+  PASS | 5 calls | 36.508s
+[06/20] direct / large_information_bundle / input_reordering / repeat 1
+  PASS | 5 calls | 33.606s
+[07/20] direct / large_information_bundle / input_reordering / repeat 2
+  PASS | 5 calls | 32.315s
+[08/20] direct / large_information_bundle / input_reordering / repeat 3
+  PASS | 5 calls | 32.234s
+[09/20] direct / large_information_bundle / input_reordering / repeat 4
+  PASS | 5 calls | 32.256s
+[10/20] direct / large_information_bundle / input_reordering / repeat 5
+  PASS | 5 calls | 32.503s
+[11/20] direct / large_six_tool_bundle / original / repeat 1
+  PASS | 6 calls | 37.001s
+[12/20] direct / large_six_tool_bundle / original / repeat 2
+  PASS | 6 calls | 35.411s
+[13/20] direct / large_six_tool_bundle / original / repeat 3
+  PASS | 6 calls | 35.183s
+[14/20] direct / large_six_tool_bundle / original / repeat 4
+  PASS | 6 calls | 35.621s
+[15/20] direct / large_six_tool_bundle / original / repeat 5
+  PASS | 6 calls | 35.47s
+[16/20] direct / large_six_tool_bundle / phrase_paraphrase / repeat 1
+  PASS | 6 calls | 38.694s
+[17/20] direct / large_six_tool_bundle / phrase_paraphrase / repeat 2
+  PASS | 6 calls | 37.326s
+[18/20] direct / large_six_tool_bundle / phrase_paraphrase / repeat 3
+  PASS | 6 calls | 37.202s
+[19/20] direct / large_six_tool_bundle / phrase_paraphrase / repeat 4
+  PASS | 6 calls | 37.231s
+[20/20] direct / large_six_tool_bundle / phrase_paraphrase / repeat 5
+  PASS | 6 calls | 37.013s
+Completed 20 runs
+Final report: run_logs/final/dictionary_rerun_direct/FINAL_REPORT.md
+[01/20] react / large_information_bundle / original / repeat 1
+  PASS | 5 calls | 28.53s
+[02/20] react / large_information_bundle / original / repeat 2
+  PASS | 5 calls | 27.246s
+[03/20] react / large_information_bundle / original / repeat 3
+  PASS | 5 calls | 27.06s
+[04/20] react / large_information_bundle / original / repeat 4
+  PASS | 5 calls | 27.055s
+[05/20] react / large_information_bundle / original / repeat 5
+  PASS | 5 calls | 27.265s
+[06/20] react / large_information_bundle / input_reordering / repeat 1
+  PASS | 5 calls | 33.569s
+[07/20] react / large_information_bundle / input_reordering / repeat 2
+  PASS | 5 calls | 33.133s
+[08/20] react / large_information_bundle / input_reordering / repeat 3
+  PASS | 5 calls | 32.72s
+[09/20] react / large_information_bundle / input_reordering / repeat 4
+  PASS | 5 calls | 32.124s
+[10/20] react / large_information_bundle / input_reordering / repeat 5
+  PASS | 5 calls | 32.179s
+[11/20] react / large_six_tool_bundle / original / repeat 1
+  FAIL | 5 calls | 22.953s
+[12/20] react / large_six_tool_bundle / original / repeat 2
+  FAIL | 5 calls | 21.775s
+[13/20] react / large_six_tool_bundle / original / repeat 3
+  FAIL | 5 calls | 20.917s
+[14/20] react / large_six_tool_bundle / original / repeat 4
+  FAIL | 5 calls | 21.054s
+[15/20] react / large_six_tool_bundle / original / repeat 5
+  FAIL | 5 calls | 20.88s
+[16/20] react / large_six_tool_bundle / phrase_paraphrase / repeat 1
+  FAIL | 6 calls | 34.931s
+[17/20] react / large_six_tool_bundle / phrase_paraphrase / repeat 2
+  FAIL | 6 calls | 34.133s
+[18/20] react / large_six_tool_bundle / phrase_paraphrase / repeat 3
+  FAIL | 6 calls | 33.518s
+[19/20] react / large_six_tool_bundle / phrase_paraphrase / repeat 4
+  FAIL | 6 calls | 33.608s
+[20/20] react / large_six_tool_bundle / phrase_paraphrase / repeat 5
+  FAIL | 6 calls | 33.633s
+Completed 20 runs
+Final report: run_logs/final/dictionary_rerun_react/FINAL_REPORT.md
+[01/60] trsc / small_current_date / original / repeat 1
+  FAIL | 1 calls | 11.381s
+[02/60] trsc / small_current_date / original / repeat 2
+  PASS | 2 calls | 4.862s
+[03/60] trsc / small_calculation / original / repeat 1
+  PASS | 4 calls | 18.626s
+[04/60] trsc / small_calculation / original / repeat 2
+  FAIL | 1 calls | 85.719s
+[05/60] trsc / small_wiki_lookup / original / repeat 1
+  PASS | 2 calls | 26.965s
+[06/60] trsc / small_wiki_lookup / original / repeat 2
+  FAIL | 1 calls | 1.993s
+[07/60] trsc / small_symptom_lookup / original / repeat 1
+  PASS | 2 calls | 14.178s
+[08/60] trsc / small_symptom_lookup / original / repeat 2
+  PASS | 2 calls | 12.591s
+[09/60] trsc / medium_date_calculation / original / repeat 1
+  FAIL | 2 calls | 22.654s
+[10/60] trsc / medium_date_calculation / original / repeat 2
+  FAIL | 4 calls | 17.75s
+[11/60] trsc / medium_medical_calculation / original / repeat 1
+  FAIL | 3 calls | 26.909s
+[12/60] trsc / medium_medical_calculation / original / repeat 2
+  FAIL | 7 calls | 34.451s
+[13/60] trsc / medium_search_wiki_calculation / original / repeat 1
+  FAIL | 2 calls | 26.561s
+[14/60] trsc / medium_search_wiki_calculation / original / repeat 2
+  FAIL | 8 calls | 41.482s
+[15/60] trsc / large_information_bundle / original / repeat 1
+  FAIL | 8 calls | 75.673s
+[16/60] trsc / large_information_bundle / original / repeat 2
+  FAIL | 14 calls | 73.212s
+[17/60] trsc / large_medical_bundle / original / repeat 1
+  FAIL | 8 calls | 31.254s
+[18/60] trsc / large_medical_bundle / original / repeat 2
+  FAIL | 9 calls | 35.394s
+[19/60] trsc / large_six_tool_bundle / original / repeat 1
+  FAIL | 16 calls | 67.234s
+[20/60] trsc / large_six_tool_bundle / original / repeat 2
+  FAIL | 16 calls | 59.951s
+[21/60] trsc / s1_cancel_timed_switch / original / repeat 1
+  PASS | 2 calls | 9.41s
+[22/60] trsc / s1_cancel_timed_switch / original / repeat 2
+  PASS | 2 calls | 13.11s
+[23/60] trsc / s1_image_caption / original / repeat 1
+  PASS | 2 calls | 9.64s
+[24/60] trsc / s1_image_caption / original / repeat 2
+  PASS | 2 calls | 13.716s
+[25/60] trsc / s1_open_bank_account / original / repeat 1
+  PASS | 2 calls | 7.434s
+[26/60] trsc / s1_open_bank_account / original / repeat 2
+  PASS | 2 calls | 8.178s
+[27/60] trsc / s2_add_agenda / original / repeat 1
+  FAIL | 5 calls | 25.504s
+[28/60] trsc / s2_add_agenda / original / repeat 2
+  FAIL | 5 calls | 23.83s
+[29/60] trsc / s2_add_meeting / original / repeat 1
+  FAIL | 6 calls | 46.76s
+[30/60] trsc / s2_add_meeting / original / repeat 2
+  FAIL | 3 calls | 34.078s
+[31/60] trsc / s2_add_alarm / original / repeat 1
+  PASS | 3 calls | 12.883s
+[32/60] trsc / s2_add_alarm / original / repeat 2
+  PASS | 5 calls | 38.939s
+[33/60] trsc / s2_add_reminder / original / repeat 1
+  PASS | 3 calls | 13.196s
+[34/60] trsc / s2_add_reminder / original / repeat 2
+  PASS | 3 calls | 17.03s
+[35/60] trsc / s2_query_meeting / original / repeat 1
+  PASS | 3 calls | 66.216s
+[36/60] trsc / s2_query_meeting / original / repeat 2
+  PASS | 3 calls | 18.473s
+[37/60] trsc / s2_modify_agenda / original / repeat 1
+  PASS | 3 calls | 12.687s
+[38/60] trsc / s2_modify_agenda / original / repeat 2
+  PASS | 3 calls | 12.612s
+[39/60] trsc / s3_calculator_history / original / repeat 1
+  PASS | 7 calls | 64.098s
+[40/60] trsc / s3_calculator_history / original / repeat 2
+  PASS | 6 calls | 45.839s
+[41/60] trsc / s3_cancel_record_health / original / repeat 1
+  PASS | 4 calls | 24.194s
+[42/60] trsc / s3_cancel_record_health / original / repeat 2
+  PASS | 4 calls | 23.881s
+[43/60] trsc / s3_query_then_register / original / repeat 1
+  FAIL | 1 calls | 153.847s
+[44/60] trsc / s3_query_then_register / original / repeat 2
+  FAIL | 8 calls | 31.175s
+[45/60] trsc / s4_cancel_record_query / original / repeat 1
+  FAIL | 10 calls | 71.974s
+[46/60] trsc / s4_cancel_record_query / original / repeat 2
+  FAIL | 0 calls | 4.385s
+[47/60] trsc / s4_modify_reminder_add_agenda / original / repeat 1
+  FAIL | 8 calls | 56.686s
+[48/60] trsc / s4_modify_reminder_add_agenda / original / repeat 2
+  FAIL | 8 calls | 50.88s
+[49/60] trsc / s4_record_appointment_emergency / original / repeat 1
+  PASS | 9 calls | 68.341s
+[50/60] trsc / s4_record_appointment_emergency / original / repeat 2
+  PASS | 8 calls | 43.855s
+[51/60] trsc / s4_record_appointment_query / original / repeat 1
+  FAIL | 1 calls | 4.12s
+[52/60] trsc / s4_record_appointment_query / original / repeat 2
+  FAIL | 10 calls | 42.332s
+[53/60] trsc / s5_today_meeting_alarm / original / repeat 1
+  FAIL | 5 calls | 28.21s
+[54/60] trsc / s5_today_meeting_alarm / original / repeat 2
+  FAIL | 12 calls | 79.443s
+[55/60] trsc / s5_bank_stock / original / repeat 1
+  PASS | 7 calls | 26.022s
+[56/60] trsc / s5_bank_stock / original / repeat 2
+  PASS | 7 calls | 31.989s
+[57/60] trsc / s6_wiki_unknown_keyword / original / repeat 1
+  FAIL | 5 calls | 41.504s
+[58/60] trsc / s6_wiki_unknown_keyword / original / repeat 2
+  FAIL | 1 calls | 1.99s
+[59/60] trsc / s6_symptom_unknown / original / repeat 1
+  PASS | 4 calls | 38.891s
+[60/60] trsc / s6_symptom_unknown / original / repeat 2
+  PASS | 4 calls | 31.179s
+Completed 60 runs
+Final report: run_logs/final/baseline_trsc/FINAL_REPORT.md
+[01/60] direct / small_current_date / original / repeat 1
+  PASS | 1 calls | 3.192s
+[02/60] direct / small_current_date / original / repeat 2
+  PASS | 1 calls | 2.552s
+[03/60] direct / small_calculation / original / repeat 1
+  PASS | 1 calls | 4.247s
+[04/60] direct / small_calculation / original / repeat 2
+  PASS | 1 calls | 3.424s
+[05/60] direct / small_wiki_lookup / original / repeat 1
+  PASS | 1 calls | 9.624s
+[06/60] direct / small_wiki_lookup / original / repeat 2
+  PASS | 1 calls | 7.369s
+[07/60] direct / small_symptom_lookup / original / repeat 1
+  PASS | 1 calls | 8.508s
+[08/60] direct / small_symptom_lookup / original / repeat 2
+  PASS | 1 calls | 8.263s
+[09/60] direct / medium_date_calculation / original / repeat 1
+  PASS | 2 calls | 8.064s
+[10/60] direct / medium_date_calculation / original / repeat 2
+  PASS | 2 calls | 8.1s
+[11/60] direct / medium_medical_calculation / original / repeat 1
+  PASS | 3 calls | 24.447s
+[12/60] direct / medium_medical_calculation / original / repeat 2
+  PASS | 3 calls | 17.273s
+[13/60] direct / medium_search_wiki_calculation / original / repeat 1
+  PASS | 3 calls | 23.108s
+[14/60] direct / medium_search_wiki_calculation / original / repeat 2
+  PASS | 3 calls | 18.68s
+[15/60] direct / large_information_bundle / original / repeat 1
+  PASS | 5 calls | 28.371s
+[16/60] direct / large_information_bundle / original / repeat 2
+  PASS | 5 calls | 29.448s
+[17/60] direct / large_medical_bundle / original / repeat 1
+  FAIL | 4 calls | 44.941s
+[18/60] direct / large_medical_bundle / original / repeat 2
+  PASS | 5 calls | 27.713s
+[19/60] direct / large_six_tool_bundle / original / repeat 1
+  PASS | 6 calls | 35.76s
+[20/60] direct / large_six_tool_bundle / original / repeat 2
+  PASS | 6 calls | 35.178s
+[21/60] direct / s1_cancel_timed_switch / original / repeat 1
+  PASS | 1 calls | 7.324s
+[22/60] direct / s1_cancel_timed_switch / original / repeat 2
+  PASS | 1 calls | 7.328s
+[23/60] direct / s1_image_caption / original / repeat 1
+  PASS | 1 calls | 6.425s
+[24/60] direct / s1_image_caption / original / repeat 2
+  PASS | 1 calls | 5.471s
+[25/60] direct / s1_open_bank_account / original / repeat 1
+  PASS | 1 calls | 5.133s
+[26/60] direct / s1_open_bank_account / original / repeat 2
+  PASS | 1 calls | 5.033s
+[27/60] direct / s2_add_agenda / original / repeat 1
+  PASS | 2 calls | 12.031s
+[28/60] direct / s2_add_agenda / original / repeat 2
+  PASS | 2 calls | 10.623s
+[29/60] direct / s2_add_meeting / original / repeat 1
+  PASS | 2 calls | 13.624s
+[30/60] direct / s2_add_meeting / original / repeat 2
+  PASS | 2 calls | 15.149s
+[31/60] direct / s2_add_alarm / original / repeat 1
+  PASS | 2 calls | 12.065s
+[32/60] direct / s2_add_alarm / original / repeat 2
+  PASS | 2 calls | 9.198s
+[33/60] direct / s2_add_reminder / original / repeat 1
+  PASS | 2 calls | 9.688s
+[34/60] direct / s2_add_reminder / original / repeat 2
+  PASS | 2 calls | 10.492s
+[35/60] direct / s2_query_meeting / original / repeat 1
+  PASS | 2 calls | 16.561s
+[36/60] direct / s2_query_meeting / original / repeat 2
+  PASS | 2 calls | 15.357s
+[37/60] direct / s2_modify_agenda / original / repeat 1
+  PASS | 2 calls | 15.575s
+[38/60] direct / s2_modify_agenda / original / repeat 2
+  PASS | 2 calls | 14.583s
+[39/60] direct / s3_calculator_history / original / repeat 1
+  PASS | 2 calls | 12.486s
+[40/60] direct / s3_calculator_history / original / repeat 2
+  FAIL | 1 calls | 16.59s
+[41/60] direct / s3_cancel_record_health / original / repeat 1
+  PASS | 2 calls | 18.633s
+[42/60] direct / s3_cancel_record_health / original / repeat 2
+  PASS | 2 calls | 15.95s
+[43/60] direct / s3_query_then_register / original / repeat 1
+  PASS | 2 calls | 16.138s
+[44/60] direct / s3_query_then_register / original / repeat 2
+  PASS | 2 calls | 15.38s
+[45/60] direct / s4_cancel_record_query / original / repeat 1
+  PASS | 3 calls | 26.529s
+[46/60] direct / s4_cancel_record_query / original / repeat 2
+  PASS | 3 calls | 30.214s
+[47/60] direct / s4_modify_reminder_add_agenda / original / repeat 1
+  PASS | 3 calls | 18.875s
+[48/60] direct / s4_modify_reminder_add_agenda / original / repeat 2
+  PASS | 3 calls | 19.878s
+[49/60] direct / s4_record_appointment_emergency / original / repeat 1
+  PASS | 3 calls | 25.005s
+[50/60] direct / s4_record_appointment_emergency / original / repeat 2
+  PASS | 3 calls | 22.506s
+[51/60] direct / s4_record_appointment_query / original / repeat 1
+  PASS | 3 calls | 21.748s
+[52/60] direct / s4_record_appointment_query / original / repeat 2
+  PASS | 3 calls | 23.416s
+[53/60] direct / s5_today_meeting_alarm / original / repeat 1
+  PASS | 4 calls | 39.352s
+[54/60] direct / s5_today_meeting_alarm / original / repeat 2
+  PASS | 4 calls | 30.726s
+[55/60] direct / s5_bank_stock / original / repeat 1
+  PASS | 4 calls | 20.778s
+[56/60] direct / s5_bank_stock / original / repeat 2
+  PASS | 4 calls | 23.702s
+[57/60] direct / s6_wiki_unknown_keyword / original / repeat 1
+  FAIL | 1 calls | 7.509s
+[58/60] direct / s6_wiki_unknown_keyword / original / repeat 2
+  PASS | 2 calls | 9.739s
+[59/60] direct / s6_symptom_unknown / original / repeat 1
+  FAIL | 1 calls | 12.794s
+[60/60] direct / s6_symptom_unknown / original / repeat 2
+  FAIL | 1 calls | 17.69s
+Completed 60 runs
+Final report: run_logs/final/baseline_direct/FINAL_REPORT.md
+[01/60] react / small_current_date / original / repeat 1
+  PASS | 1 calls | 6.291s
+[02/60] react / small_current_date / original / repeat 2
+  PASS | 1 calls | 5.369s
+[03/60] react / small_calculation / original / repeat 1
+  PASS | 1 calls | 6.892s
+[04/60] react / small_calculation / original / repeat 2
+  PASS | 1 calls | 5.022s
+[05/60] react / small_wiki_lookup / original / repeat 1
+  PASS | 1 calls | 9.834s
+[06/60] react / small_wiki_lookup / original / repeat 2
+  FAIL | 2 calls | 16.353s
+[07/60] react / small_symptom_lookup / original / repeat 1
+  PASS | 1 calls | 10.395s
+[08/60] react / small_symptom_lookup / original / repeat 2
+  PASS | 1 calls | 11.262s
+[09/60] react / medium_date_calculation / original / repeat 1
+  PASS | 2 calls | 10.114s
+[10/60] react / medium_date_calculation / original / repeat 2
+  PASS | 2 calls | 9.455s
+[11/60] react / medium_medical_calculation / original / repeat 1
+  PASS | 3 calls | 21.268s
+[12/60] react / medium_medical_calculation / original / repeat 2
+  PASS | 3 calls | 19.471s
+[13/60] react / medium_search_wiki_calculation / original / repeat 1
+  FAIL | 2 calls | 12.564s
+[14/60] react / medium_search_wiki_calculation / original / repeat 2
+  FAIL | 5 calls | 29.089s
+[15/60] react / large_information_bundle / original / repeat 1
+  PASS | 5 calls | 26.842s
+[16/60] react / large_information_bundle / original / repeat 2
+  PASS | 5 calls | 25.892s
+[17/60] react / large_medical_bundle / original / repeat 1
+  PASS | 5 calls | 30.446s
+[18/60] react / large_medical_bundle / original / repeat 2
+  PASS | 5 calls | 30.416s
+[19/60] react / large_six_tool_bundle / original / repeat 1
+  FAIL | 6 calls | 28.263s
+[20/60] react / large_six_tool_bundle / original / repeat 2
+  FAIL | 6 calls | 28.632s
+[21/60] react / s1_cancel_timed_switch / original / repeat 1
+  PASS | 1 calls | 9.323s
+[22/60] react / s1_cancel_timed_switch / original / repeat 2
+  PASS | 1 calls | 9.375s
+[23/60] react / s1_image_caption / original / repeat 1
+  PASS | 1 calls | 8.711s
+[24/60] react / s1_image_caption / original / repeat 2
+  PASS | 1 calls | 7.509s
+[25/60] react / s1_open_bank_account / original / repeat 1
+  PASS | 1 calls | 7.949s
+[26/60] react / s1_open_bank_account / original / repeat 2
+  PASS | 1 calls | 6.054s
+[27/60] react / s2_add_agenda / original / repeat 1
+  PASS | 2 calls | 13.979s
+[28/60] react / s2_add_agenda / original / repeat 2
+  PASS | 2 calls | 11.933s
+[29/60] react / s2_add_meeting / original / repeat 1
+  PASS | 2 calls | 16.634s
+[30/60] react / s2_add_meeting / original / repeat 2
+  PASS | 2 calls | 12.697s
+[31/60] react / s2_add_alarm / original / repeat 1
+  PASS | 2 calls | 14.593s
+[32/60] react / s2_add_alarm / original / repeat 2
+  PASS | 2 calls | 10.185s
+[33/60] react / s2_add_reminder / original / repeat 1
+  PASS | 2 calls | 11.724s
+[34/60] react / s2_add_reminder / original / repeat 2
+  PASS | 2 calls | 12.57s
+[35/60] react / s2_query_meeting / original / repeat 1
+  PASS | 2 calls | 22.523s
+[36/60] react / s2_query_meeting / original / repeat 2
+  PASS | 2 calls | 17.296s
+[37/60] react / s2_modify_agenda / original / repeat 1
+  PASS | 2 calls | 17.532s
+[38/60] react / s2_modify_agenda / original / repeat 2
+  PASS | 2 calls | 15.159s
+[39/60] react / s3_calculator_history / original / repeat 1
+  PASS | 2 calls | 18.312s
+[40/60] react / s3_calculator_history / original / repeat 2
+  PASS | 2 calls | 17.989s
+[41/60] react / s3_cancel_record_health / original / repeat 1
+  PASS | 2 calls | 17.4s
+[42/60] react / s3_cancel_record_health / original / repeat 2
+  PASS | 2 calls | 17.041s
+[43/60] react / s3_query_then_register / original / repeat 1
+  PASS | 2 calls | 18.729s
+[44/60] react / s3_query_then_register / original / repeat 2
+  PASS | 2 calls | 18.497s
+[45/60] react / s4_cancel_record_query / original / repeat 1
+  PASS | 3 calls | 24.267s
+[46/60] react / s4_cancel_record_query / original / repeat 2
+  PASS | 3 calls | 24.617s
+[47/60] react / s4_modify_reminder_add_agenda / original / repeat 1
+  PASS | 3 calls | 24.016s
+[48/60] react / s4_modify_reminder_add_agenda / original / repeat 2
+  PASS | 3 calls | 20.476s
+[49/60] react / s4_record_appointment_emergency / original / repeat 1
+  PASS | 3 calls | 24.599s
+[50/60] react / s4_record_appointment_emergency / original / repeat 2
+  PASS | 3 calls | 24.844s
+[51/60] react / s4_record_appointment_query / original / repeat 1
+  PASS | 3 calls | 22.749s
+[52/60] react / s4_record_appointment_query / original / repeat 2
+  PASS | 3 calls | 21.73s
+[53/60] react / s5_today_meeting_alarm / original / repeat 1
+  PASS | 4 calls | 36.704s
+[54/60] react / s5_today_meeting_alarm / original / repeat 2
+  PASS | 4 calls | 30.573s
+[55/60] react / s5_bank_stock / original / repeat 1
+  PASS | 4 calls | 25.772s
+[56/60] react / s5_bank_stock / original / repeat 2
+  PASS | 4 calls | 21.938s
+[57/60] react / s6_wiki_unknown_keyword / original / repeat 1
+  PASS | 2 calls | 12.84s
+[58/60] react / s6_wiki_unknown_keyword / original / repeat 2
+  PASS | 2 calls | 10.647s
+[59/60] react / s6_symptom_unknown / original / repeat 1
+  PASS | 2 calls | 14.911s
+[60/60] react / s6_symptom_unknown / original / repeat 2
+  PASS | 2 calls | 13.004s
+Completed 60 runs
+Final report: run_logs/final/baseline_react/FINAL_REPORT.md
+ALL DONE

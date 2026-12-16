@@ -1,0 +1,525 @@
+[
+  {
+    "run_id": "2c08ed3b-14a4-4840-8d3f-85db01d45305",
+    "task_id": "small_wiki_lookup",
+    "variant": "original",
+    "prompt": "Look up `artificial intelligence` in the Wikipedia-style source and summarize it.",
+    "model": "qwen3.5:latest",
+    "architecture": "trsc",
+    "temperature": 0.7,
+    "decoding": {
+      "temperature": 0.7,
+      "top_p": 1,
+      "seed": 43
+    },
+    "prompt_id": "small_wiki_lookup:original",
+    "task_meta": {
+      "stratum": "pilot_small",
+      "complexity": "small",
+      "origin": "pilot",
+      "rewrite_type": "synonym_substitution",
+      "step_budget": 6,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "ToolSearcher"
+      ]
+    },
+    "started_at": "2026-11-11T03:13:44.819899+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T03:13:46.813066+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 1.993,
+        "content": "[ToolSearcher(keywords='wikipedia lookup artificial intelligence')]",
+        "raw_response": {
+          "id": "chatcmpl-301",
+          "object": "chat.completion",
+          "created": 1794366826,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[ToolSearcher(keywords='wikipedia lookup artificial intelligence')]",
+                "reasoning": "The user wants me to look up \"artificial intelligence\" in a Wikipedia-style source and summarize it. I should first search for tools that can help me find this information.\n\nLet me start by searching for tools related to looking up Wikipedia or encyclopedia sources."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 176,
+            "prompt_tokens_details": {
+              "cached_tokens": 172
+            },
+            "completion_tokens": 68,
+            "total_tokens": 244
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T03:13:46.823088+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "wikipedia lookup artificial intelligence"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "wikipedia lookup artificial intelligence"
+          },
+          "output": {
+            "name": "Wiki",
+            "description": "This API for searching a keyword in Wikipedia.",
+            "input_parameters": {
+              "keyword": {
+                "type": "str",
+                "description": "The keyword to search."
+              }
+            },
+            "output_parameters": {
+              "results": {
+                "type": "dict",
+                "description": "The list of results. Format be like {\"url\": \"xxx\", \"summary\": \"xxx\", \"content\": \"xxx\"}"
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[ToolSearcher(keywords='wikipedia lookup artificial intelligence')]",
+        "api_call": "[ToolSearcher(keywords='wikipedia lookup artificial intelligence')]",
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "wikipedia lookup artificial intelligence"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "wikipedia lookup artificial intelligence"
+          },
+          "output": {
+            "name": "Wiki",
+            "description": "This API for searching a keyword in Wikipedia.",
+            "input_parameters": {
+              "keyword": {
+                "type": "str",
+                "description": "The keyword to search."
+              }
+            },
+            "output_parameters": {
+              "results": {
+                "type": "dict",
+                "description": "The list of results. Format be like {\"url\": \"xxx\", \"summary\": \"xxx\", \"content\": \"xxx\"}"
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T03:18:46.830534+00:00",
+    "wall_clock_seconds": 302.009,
+    "duration_seconds": 1.993,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "Wiki"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "Wiki"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [],
+      "trajectory_signature": []
+    },
+    "repeat": 2
+  },
+  {
+    "run_id": "8d1f0613-1355-403f-ab99-cb9d06bb8e32",
+    "task_id": "s4_record_appointment_query",
+    "variant": "original",
+    "prompt": "Record health data for user ID 12345 at 2023-11-12 10:30:00: blood pressure 120/80 and heart rate 80. Register an appointment for Mary with Dr. Lee on 2023-11-15, and then check Mary's appointment on 2023-11-15. Do not ask me any follow-up questions.",
+    "model": "qwen3.5:latest",
+    "architecture": "trsc",
+    "temperature": 0.7,
+    "decoding": {
+      "temperature": 0.7,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "s4_record_appointment_query:original",
+    "task_meta": {
+      "stratum": "S4_three_calls",
+      "complexity": "medium",
+      "origin": "new",
+      "rewrite_type": "active_passive",
+      "step_budget": 10,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "ToolSearcher"
+      ]
+    },
+    "started_at": "2026-11-11T03:44:51.403689+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T03:44:55.523718+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 4.12,
+        "content": "[ToolSearcher(keywords='health data record blood pressure heart rate')]",
+        "raw_response": {
+          "id": "chatcmpl-896",
+          "object": "chat.completion",
+          "created": 1794368695,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[ToolSearcher(keywords='health data record blood pressure heart rate')]",
+                "reasoning": "The user wants me to:\n1. Record health data for user ID 12345 at timestamp 2023-11-12 10:30:00 with blood pressure 120/80 and heart rate 80\n2. Register an appointment for Mary with Dr. Lee on 2023-11-15\n3. Check Mary's appointment on 2023-11-15\n\nI need to first discover the available tools to perform these actions. Let me search for relevant tools."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 260,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 142,
+            "total_tokens": 402
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T03:44:55.531842+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "health data record blood pressure heart rate"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "health data record blood pressure heart rate"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[ToolSearcher(keywords='health data record blood pressure heart rate')]",
+        "api_call": "[ToolSearcher(keywords='health data record blood pressure heart rate')]",
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "health data record blood pressure heart rate"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "health data record blood pressure heart rate"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T03:49:55.539669+00:00",
+    "wall_clock_seconds": 304.135,
+    "duration_seconds": 4.12,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "RecordHealthData, AppointmentRegistration, QueryRegistration"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "RecordHealthData, AppointmentRegistration, QueryRegistration"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [],
+      "trajectory_signature": []
+    },
+    "repeat": 1
+  },
+  {
+    "run_id": "f90b019e-0ac2-47c8-a172-304d5e7b1272",
+    "task_id": "s6_wiki_unknown_keyword",
+    "variant": "original",
+    "prompt": "Look up `zxqvkj` in the Wikipedia-style source and calculate `12*12`. Do not ask me any follow-up questions.",
+    "model": "qwen3.5:latest",
+    "architecture": "trsc",
+    "temperature": 0.7,
+    "decoding": {
+      "temperature": 0.7,
+      "top_p": 1,
+      "seed": 43
+    },
+    "prompt_id": "s6_wiki_unknown_keyword:original",
+    "task_meta": {
+      "stratum": "S6_designed_error_path",
+      "complexity": "medium",
+      "origin": "new",
+      "rewrite_type": "input_reordering",
+      "step_budget": 8,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "ToolSearcher"
+      ]
+    },
+    "started_at": "2026-11-11T03:54:05.487991+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T03:54:07.477951+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 1.99,
+        "content": "[ToolSearcher(keywords='zxqvkj wikipedia')]",
+        "raw_response": {
+          "id": "chatcmpl-875",
+          "object": "chat.completion",
+          "created": 1794369247,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[ToolSearcher(keywords='zxqvkj wikipedia')]",
+                "reasoning": "The user wants me to:\n1. Look up `zxqvkj` in a Wikipedia-style source (likely using a search tool)\n2. Calculate `12*12`\n\nI need to use tools to accomplish these tasks. Let me start by searching for the first task."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 191,
+            "prompt_tokens_details": {
+              "cached_tokens": 187
+            },
+            "completion_tokens": 78,
+            "total_tokens": 269
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T03:54:07.483290+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "zxqvkj wikipedia"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "zxqvkj wikipedia"
+          },
+          "output": {
+            "name": "Wiki",
+            "description": "This API for searching a keyword in Wikipedia.",
+            "input_parameters": {
+              "keyword": {
+                "type": "str",
+                "description": "The keyword to search."
+              }
+            },
+            "output_parameters": {
+              "results": {
+                "type": "dict",
+                "description": "The list of results. Format be like {\"url\": \"xxx\", \"summary\": \"xxx\", \"content\": \"xxx\"}"
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[ToolSearcher(keywords='zxqvkj wikipedia')]",
+        "api_call": "[ToolSearcher(keywords='zxqvkj wikipedia')]",
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "zxqvkj wikipedia"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "zxqvkj wikipedia"
+          },
+          "output": {
+            "name": "Wiki",
+            "description": "This API for searching a keyword in Wikipedia.",
+            "input_parameters": {
+              "keyword": {
+                "type": "str",
+                "description": "The keyword to search."
+              }
+            },
+            "output_parameters": {
+              "results": {
+                "type": "dict",
+                "description": "The list of results. Format be like {\"url\": \"xxx\", \"summary\": \"xxx\", \"content\": \"xxx\"}"
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T03:59:07.489435+00:00",
+    "wall_clock_seconds": 302.001,
+    "duration_seconds": 1.99,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "Wiki, Calculator"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "Wiki, Calculator"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [],
+      "trajectory_signature": []
+    },
+    "repeat": 2
+  }
+]

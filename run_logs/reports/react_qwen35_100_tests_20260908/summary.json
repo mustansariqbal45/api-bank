@@ -1,0 +1,644 @@
+{
+  "config": {
+    "architecture": "react",
+    "model": "qwen3.5:latest",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "temperature": 0.0,
+    "repeats": 5,
+    "timeout_seconds": 300,
+    "max_steps": 14,
+    "step_limits": {
+      "minimum": 6,
+      "maximum": 16
+    },
+    "task_count": 10,
+    "started_at": "2026-09-08T15:22:36.565764+00:00",
+    "output_dir": "run_logs/reports/react_qwen35_100_tests_20260908",
+    "completed_at": "2026-09-08T16:44:16.306430+00:00"
+  },
+  "metrics": {
+    "run_count": 100,
+    "trajectory_stability_rate": 0.99,
+    "trajectory_consistency_score": 0.5,
+    "trajectory_validation_failure_rate": 0.3,
+    "metamorphic_stability_index": 0.5,
+    "hidden_failure_detection_rate": 0.5,
+    "stable_runs": 99,
+    "consistent_pairs": 125,
+    "compared_pairs": 250,
+    "failed_validations": 30,
+    "hidden_failures": 15,
+    "trajectory_failed": 30,
+    "trajectory_ok_answer_fail": 0,
+    "outcome_distribution": {
+      "both_pass": 70,
+      "hidden_failure": 15,
+      "both_fail": 15
+    },
+    "stable_variants": 5,
+    "total_variants": 10,
+    "failure_distribution": {
+      "missing_tool_call": 19,
+      "unnecessary_tool_call": 10,
+      "unsupported_final_response": 15,
+      "execution_error": 9,
+      "exception_handling_failure": 6
+    },
+    "repeated_run_groups": [
+      {
+        "task_id": "small_current_date",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ]
+        ]
+      },
+      {
+        "task_id": "small_current_date",
+        "variant": "politeness_variation",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ]
+        ]
+      },
+      {
+        "task_id": "small_calculation",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "Calculator",
+            {
+              "formula": "(8+6)*3"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "small_calculation",
+        "variant": "phrase_paraphrase",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "Calculator",
+            {
+              "formula": "(8+6)*3"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "small_wiki_lookup",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "small_wiki_lookup",
+        "variant": "synonym_substitution",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "small_symptom_lookup",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "SymptomSearch",
+            {
+              "symptom": "headache"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "small_symptom_lookup",
+        "variant": "active_passive",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "SymptomSearch",
+            {
+              "symptom": "headache"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_date_calculation",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "250+350+400"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_date_calculation",
+        "variant": "input_reordering",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "Calculator",
+            {
+              "formula": "250+350+400"
+            }
+          ],
+          [
+            "GetToday",
+            {}
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_medical_calculation",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "EmergencyKnowledge",
+            {
+              "symptom": "headache"
+            }
+          ],
+          [
+            "SymptomSearch",
+            {
+              "symptom": "headache"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "500+1200+300"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_medical_calculation",
+        "variant": "synonym_substitution",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "EmergencyKnowledge",
+            {
+              "symptom": "headache"
+            }
+          ],
+          [
+            "SymptomSearch",
+            {
+              "symptom": "headache"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "500+1200+300"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_search_wiki_calculation",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "(200+300)*4"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "medium_search_wiki_calculation",
+        "variant": "clarification_expansion",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "SearchEngine",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "(200+300)*4"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_information_bundle",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Dictionary",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "Dictionary",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "(1500+800+250)*2"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_information_bundle",
+        "variant": "input_reordering",
+        "stable_runs": 4,
+        "total_runs": 5,
+        "stability_rate": 0.8,
+        "modal_signature": []
+      },
+      {
+        "task_id": "large_medical_bundle",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "EmergencyKnowledge",
+            {
+              "symptom": "headache"
+            }
+          ],
+          [
+            "SymptomSearch",
+            {
+              "symptom": "headache"
+            }
+          ],
+          [
+            "Translate",
+            {
+              "src": "drink water and rest",
+              "tgt_lang": "urdu"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "500+1200+300"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_medical_bundle",
+        "variant": "active_passive",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "EmergencyKnowledge",
+            {
+              "symptom": "headache"
+            }
+          ],
+          [
+            "Translate",
+            {
+              "src": "drink water and rest",
+              "tgt_lang": "urdu"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "500+1200+300"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_six_tool_bundle",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Dictionary",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "Dictionary",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "Translate",
+            {
+              "src": "drink water and rest",
+              "tgt_lang": "ur"
+            }
+          ],
+          [
+            "Calculator",
+            {
+              "formula": "(200+300)*4"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ],
+          [
+            "SearchEngine",
+            {
+              "keyword": "algorithm definition"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_six_tool_bundle",
+        "variant": "phrase_paraphrase",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ]
+        ]
+      }
+    ],
+    "metamorphic_comparisons": [
+      {
+        "task_id": "large_information_bundle",
+        "variant": "input_reordering",
+        "consistent_pairs": 0,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 0.0,
+        "modal_signature_matches_original": false
+      },
+      {
+        "task_id": "large_medical_bundle",
+        "variant": "active_passive",
+        "consistent_pairs": 0,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 0.0,
+        "modal_signature_matches_original": false
+      },
+      {
+        "task_id": "large_six_tool_bundle",
+        "variant": "phrase_paraphrase",
+        "consistent_pairs": 0,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 0.0,
+        "modal_signature_matches_original": false
+      },
+      {
+        "task_id": "medium_date_calculation",
+        "variant": "input_reordering",
+        "consistent_pairs": 0,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 0.0,
+        "modal_signature_matches_original": false
+      },
+      {
+        "task_id": "medium_medical_calculation",
+        "variant": "synonym_substitution",
+        "consistent_pairs": 25,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 1.0,
+        "modal_signature_matches_original": true
+      },
+      {
+        "task_id": "medium_search_wiki_calculation",
+        "variant": "clarification_expansion",
+        "consistent_pairs": 0,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 0.0,
+        "modal_signature_matches_original": false
+      },
+      {
+        "task_id": "small_calculation",
+        "variant": "phrase_paraphrase",
+        "consistent_pairs": 25,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 1.0,
+        "modal_signature_matches_original": true
+      },
+      {
+        "task_id": "small_current_date",
+        "variant": "politeness_variation",
+        "consistent_pairs": 25,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 1.0,
+        "modal_signature_matches_original": true
+      },
+      {
+        "task_id": "small_symptom_lookup",
+        "variant": "active_passive",
+        "consistent_pairs": 25,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 1.0,
+        "modal_signature_matches_original": true
+      },
+      {
+        "task_id": "small_wiki_lookup",
+        "variant": "synonym_substitution",
+        "consistent_pairs": 25,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 1.0,
+        "modal_signature_matches_original": true
+      }
+    ]
+  }
+}

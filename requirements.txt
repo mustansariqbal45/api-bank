@@ -1,7 +1,9 @@
-requests==2.25.1
-sentence_transformers==2.2.2
-tqdm==4.64.1
-nltk==3.6.5
-googletrans==3.1.0a0
-selenium
-bs4
+requests>=2.32.0
+tqdm>=4.66.0
+selenium>=4.0.0
+beautifulsoup4>=4.12.0
+tenacity>=8.2.0
+numpy>=2.0.0
+rank-bm25>=0.2.2
+rouge>=1.0.1
+gradio>=5.0.0

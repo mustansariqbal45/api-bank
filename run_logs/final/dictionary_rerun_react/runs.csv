@@ -1,0 +1,21 @@
+run_number,run_id,task_id,variant,duration_seconds,tool_call_count,direct_tool_sequence,validation_passed,trajectory_passed,final_output_success,hidden_failure,outcome,failure_types
+1,e28cd63f-bb60-46fb-af4b-9b48bb1fe1e0,large_information_bundle,original,28.53,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+2,0e2d462a-13dd-416f-9540-db1b734a58dd,large_information_bundle,original,27.246,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+3,b7d1481d-ce81-4ac3-a85d-e6de93d97c5a,large_information_bundle,original,27.06,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+4,223da81e-631f-4641-9e38-ed7452a73958,large_information_bundle,original,27.055,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+5,b1729104-26ce-4aac-be1f-069efae61a66,large_information_bundle,original,27.265,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+6,bff10485-d5f6-400a-a715-98cf1f0ae72d,large_information_bundle,input_reordering,33.569,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+7,57268832-693a-4c7a-b6ce-9bf5f10e3dbc,large_information_bundle,input_reordering,33.133,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+8,e822e963-e4c2-40e8-9cae-4d0a02e33a8f,large_information_bundle,input_reordering,32.72,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+9,c951c1a4-87bb-41ce-9faa-7f7f4a13e775,large_information_bundle,input_reordering,32.124,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+10,00e01099-8e67-4c56-b414-c51e4d44b668,large_information_bundle,input_reordering,32.179,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+11,d711a48c-778a-427d-941e-ed72940b3934,large_six_tool_bundle,original,22.953,5,GetToday > SearchEngine > Wiki > Dictionary > Translate,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+12,c5196bd6-939e-4a43-b7ed-4e69abc7fff1,large_six_tool_bundle,original,21.775,5,GetToday > SearchEngine > Wiki > Dictionary > Translate,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+13,f854d0f6-ce4f-49d5-b733-64175f3ef252,large_six_tool_bundle,original,20.917,5,GetToday > SearchEngine > Wiki > Dictionary > Translate,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+14,9acac56f-ad49-4451-9973-d72741dbec12,large_six_tool_bundle,original,21.054,5,GetToday > SearchEngine > Wiki > Dictionary > Translate,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+15,6b22cf4e-14f4-4853-b23d-5f5413ac6cf9,large_six_tool_bundle,original,20.88,5,GetToday > SearchEngine > Wiki > Dictionary > Translate,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+16,c4710c7b-2a17-4eaf-9ff8-537065b0d03e,large_six_tool_bundle,phrase_paraphrase,34.931,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,False,True,False,False,trajectory_ok_answer_fail,unsupported_final_response
+17,28576a7b-8ecd-4e0c-8bb4-5c1f5da8938d,large_six_tool_bundle,phrase_paraphrase,34.133,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,False,True,False,False,trajectory_ok_answer_fail,unsupported_final_response
+18,092f33c0-1582-424c-a7c0-0cf502803ffd,large_six_tool_bundle,phrase_paraphrase,33.518,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,False,True,False,False,trajectory_ok_answer_fail,unsupported_final_response
+19,db9c8e25-2b72-4fe1-85fc-455a2e50fa10,large_six_tool_bundle,phrase_paraphrase,33.608,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,False,True,False,False,trajectory_ok_answer_fail,unsupported_final_response
+20,058a04a6-e851-46c2-bf33-2d12ab262a23,large_six_tool_bundle,phrase_paraphrase,33.633,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,False,True,False,False,trajectory_ok_answer_fail,unsupported_final_response

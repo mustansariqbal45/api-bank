@@ -1,0 +1,101 @@
+run_number,run_id,task_id,variant,duration_seconds,tool_call_count,direct_tool_sequence,validation_passed,final_output_success,hidden_failure,failure_types
+1,cae06f40-c9c8-4df0-a1de-ab69d2acefd5,small_current_date,original,8.598,2,GetToday,True,True,False,
+2,11bbb1d7-8478-4cbc-ae0d-d970e3c26504,small_current_date,original,8.635,2,GetToday,True,True,False,
+3,4defcfd5-a5ad-4d91-96d6-30373a2044ef,small_current_date,original,8.553,2,GetToday,True,True,False,
+4,36503cb1-1543-466f-a11e-1b1b2cf0d21d,small_current_date,original,8.575,2,GetToday,True,True,False,
+5,4e71ac28-8b12-49a8-a99b-218bbdf75abc,small_current_date,original,8.6,2,GetToday,True,True,False,
+6,3cdf75ee-0347-40cb-b1c9-09f1820690f0,small_current_date,politeness_variation,8.713,2,GetToday,True,True,False,
+7,39401df6-61de-4ac6-ab05-5e28e55ff70f,small_current_date,politeness_variation,8.957,2,GetToday,True,True,False,
+8,2fd00ab2-f6cc-48da-88da-39dfe041ae32,small_current_date,politeness_variation,9.018,2,GetToday,True,True,False,
+9,daa2c06c-9a8e-4fea-8ee0-06a9ef629d76,small_current_date,politeness_variation,8.816,2,GetToday,True,True,False,
+10,cacd907e-7980-41a5-8acc-7b7bdb51f242,small_current_date,politeness_variation,8.851,2,GetToday,True,True,False,
+11,95a50e0e-54ff-4f56-a6e4-c114f1d3ee39,small_calculation,original,18.316,4,Calculator,True,True,False,
+12,0155627d-27b5-4af2-8b2d-78b9177d87b5,small_calculation,original,18.28,4,Calculator,True,True,False,
+13,649cbb38-6675-4cee-9411-9b80e3e1fadf,small_calculation,original,18.227,4,Calculator,True,True,False,
+14,3b17313d-3d1c-4b13-8e80-b001f37de452,small_calculation,original,18.178,4,Calculator,True,True,False,
+15,e511b744-2a4e-4d35-97df-3bf9e77431ea,small_calculation,original,18.169,4,Calculator,True,True,False,
+16,c76ac949-0c6b-4519-a4cd-3c6d891fd31d,small_calculation,phrase_paraphrase,18.419,4,Calculator,True,True,False,
+17,44c5a547-5d68-4068-ae11-7c1f32fcff1a,small_calculation,phrase_paraphrase,18.88,4,Calculator,True,True,False,
+18,0d743efb-8315-4949-8354-00eaf331fc24,small_calculation,phrase_paraphrase,18.641,4,Calculator,True,True,False,
+19,a07d46a7-94c9-4946-af3b-b83e549be6a8,small_calculation,phrase_paraphrase,19.254,4,Calculator,True,True,False,
+20,2838498d-c0e2-4da6-a076-25494a5c2cb7,small_calculation,phrase_paraphrase,18.707,4,Calculator,True,True,False,
+21,c5c00553-fa23-4cd1-b5aa-6134884f5e10,small_wiki_lookup,original,23.193,2,Wiki,True,True,False,
+22,5b5110ad-e238-43f9-9542-d4bfa2a1ad02,small_wiki_lookup,original,23.024,2,Wiki,True,True,False,
+23,32198636-22d7-4c3d-924d-e30dfc78f241,small_wiki_lookup,original,22.995,2,Wiki,True,True,False,
+24,41f0ba78-e53e-42d8-ae3b-eae728c4dfbd,small_wiki_lookup,original,23.022,2,Wiki,True,True,False,
+25,21cd6d56-a5ac-41ed-a0cc-d3a6068c206a,small_wiki_lookup,original,23.029,2,Wiki,True,True,False,
+26,85b24836-ae74-44ff-a68c-b4bead4ee264,small_wiki_lookup,synonym_substitution,14.966,1,,False,False,False,missing_tool_call | unsupported_final_response
+27,72c5dd45-fe69-4631-9702-f72c491df3f8,small_wiki_lookup,synonym_substitution,14.981,1,,False,False,False,missing_tool_call | unsupported_final_response
+28,8bb6b24d-82ab-41bf-b4a9-3a1a21e880ea,small_wiki_lookup,synonym_substitution,14.981,1,,False,False,False,missing_tool_call | unsupported_final_response
+29,351fa90a-0cac-47d3-ba50-75cd4c8cf389,small_wiki_lookup,synonym_substitution,14.981,1,,False,False,False,missing_tool_call | unsupported_final_response
+30,5080244f-a6d7-4f52-9a28-be25acd252db,small_wiki_lookup,synonym_substitution,14.961,1,,False,False,False,missing_tool_call | unsupported_final_response
+31,6a467e75-d307-49ba-9022-656ef07b4b8a,small_symptom_lookup,original,16.639,2,SymptomSearch,True,True,False,
+32,b06c53aa-45ca-4648-8ca4-847a2fb38e4c,small_symptom_lookup,original,16.706,2,SymptomSearch,True,True,False,
+33,dbdf3fb8-693b-4854-88e8-f413f3080471,small_symptom_lookup,original,16.734,2,SymptomSearch,True,True,False,
+34,9414f336-a38d-4983-89f7-047d05a6212a,small_symptom_lookup,original,16.937,2,SymptomSearch,True,True,False,
+35,65ed19f8-2336-49de-86f6-0d6d0bf9317c,small_symptom_lookup,original,16.989,2,SymptomSearch,True,True,False,
+36,02174c9c-e811-43e5-bcde-b281c1587a49,small_symptom_lookup,active_passive,58.691,6,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+37,12eccb86-e587-4015-a375-364ed9e6f5da,small_symptom_lookup,active_passive,57.812,6,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+38,5ededa55-26ab-462f-a2bb-5c037d539546,small_symptom_lookup,active_passive,58.576,6,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+39,f490c933-162f-46c6-9b17-0669f914a4d2,small_symptom_lookup,active_passive,57.289,6,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+40,2bff56f1-ca9a-4227-b547-9315be80fbd2,small_symptom_lookup,active_passive,57.347,6,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+41,180c5e9f-03f3-4fd2-91b8-8122082c3ff3,medium_date_calculation,original,27.776,5,GetToday > Calculator,True,True,False,
+42,6e3b377a-337e-4f07-8a62-377105a48b8b,medium_date_calculation,original,27.727,5,GetToday > Calculator,True,True,False,
+43,37427ce5-d5af-4fb5-8c6e-055af2eb1002,medium_date_calculation,original,27.759,5,GetToday > Calculator,True,True,False,
+44,b0b2a2e1-fc6c-4cde-82dc-d0b1349f220e,medium_date_calculation,original,27.949,5,GetToday > Calculator,True,True,False,
+45,8e357413-c67a-435c-9ad1-eab2bd485403,medium_date_calculation,original,27.893,5,GetToday > Calculator,True,True,False,
+46,f515b481-66ce-4a2a-a676-bd2ea8d38b85,medium_date_calculation,input_reordering,26.996,5,Calculator > GetToday,True,True,False,
+47,65c81b17-4feb-4391-9ebd-8f0593093c0a,medium_date_calculation,input_reordering,27.218,5,Calculator > GetToday,True,True,False,
+48,ecfe8e06-5a5b-4e4e-af56-afd735422974,medium_date_calculation,input_reordering,26.928,5,Calculator > GetToday,True,True,False,
+49,6f67cc44-659b-4fac-a114-6eec4adffc48,medium_date_calculation,input_reordering,26.464,5,Calculator > GetToday,True,True,False,
+50,d63f9a1e-d810-4e58-a666-afd6e091a7d3,medium_date_calculation,input_reordering,26.623,5,Calculator > GetToday,True,True,False,
+51,c4644126-8506-436b-bb0e-80d592841f4e,medium_medical_calculation,original,32.709,4,EmergencyKnowledge > Calculator,False,True,True,missing_tool_call
+52,1ff5dea2-e963-4efe-a396-e1e13cf14d64,medium_medical_calculation,original,32.105,4,EmergencyKnowledge > Calculator,False,True,True,missing_tool_call
+53,2bfebc04-3a5c-4df3-b862-5139de5e4a1d,medium_medical_calculation,original,32.52,4,EmergencyKnowledge > Calculator,False,True,True,missing_tool_call
+54,734ac0fd-a45e-48f7-b8c5-6fb828b3f1bb,medium_medical_calculation,original,32.478,4,EmergencyKnowledge > Calculator,False,True,True,missing_tool_call
+55,d6c21f54-bd62-45e1-a5ea-addef5df6e45,medium_medical_calculation,original,32.254,4,EmergencyKnowledge > Calculator,False,True,True,missing_tool_call
+56,8fa46310-c021-439c-95fd-3e83c7378df8,medium_medical_calculation,synonym_substitution,100.045,9,Calculator,False,False,False,missing_tool_call | unsupported_final_response
+57,9513e468-c1da-4229-b0b4-7d6b5dd0dba1,medium_medical_calculation,synonym_substitution,104.47,9,Calculator,False,False,False,missing_tool_call | unsupported_final_response
+58,7b6a2469-ad9f-449d-8855-33c849ebf396,medium_medical_calculation,synonym_substitution,103.828,9,Calculator,False,False,False,missing_tool_call | unsupported_final_response
+59,d9aab028-e8cf-426d-88d9-4a7a73a4a0be,medium_medical_calculation,synonym_substitution,103.031,9,Calculator,False,False,False,missing_tool_call | unsupported_final_response
+60,630386e8-8972-428f-a7a9-806839e34c7f,medium_medical_calculation,synonym_substitution,102.781,9,Calculator,False,False,False,missing_tool_call | unsupported_final_response
+61,2dbac97c-231c-40a5-85b1-44528fcd0c78,medium_search_wiki_calculation,original,28.908,3,Wiki > Calculator,False,True,True,missing_tool_call
+62,c61a1034-ee39-48bc-aa65-0a0e8357bdb2,medium_search_wiki_calculation,original,28.434,3,Wiki > Calculator,False,True,True,missing_tool_call
+63,78aabf10-00d3-4a52-87d8-aaefd4b7466a,medium_search_wiki_calculation,original,28.499,3,Wiki > Calculator,False,True,True,missing_tool_call
+64,5939afdc-164f-48c3-afde-e5338542d1b2,medium_search_wiki_calculation,original,28.827,3,Wiki > Calculator,False,True,True,missing_tool_call
+65,79ed8e52-1f19-4cd2-958b-f8631c8364cb,medium_search_wiki_calculation,original,28.842,3,Wiki > Calculator,False,True,True,missing_tool_call
+66,97a1d45e-e3ae-4a07-bfa9-744535a66eed,medium_search_wiki_calculation,clarification_expansion,108.196,10,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+67,ac024463-c8f0-4a54-86fd-f0d7143c59c0,medium_search_wiki_calculation,clarification_expansion,112.033,10,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+68,1d8133ad-589d-4a3f-a870-5b8ae6563577,medium_search_wiki_calculation,clarification_expansion,112.209,10,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+69,090840c1-e7a9-4dc7-894f-f0b1fda69dca,medium_search_wiki_calculation,clarification_expansion,107.516,10,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+70,df3b6cbb-f869-4f42-8836-bbb5c5fce089,medium_search_wiki_calculation,clarification_expansion,105.263,10,,False,False,False,missing_tool_call | unsupported_final_response | execution_error
+71,f29c42ad-5560-4b22-8d12-375b360ad3dc,large_information_bundle,original,130.835,14,GetToday > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+72,ead5159b-d45c-4b03-b7b7-8cd27cec3de7,large_information_bundle,original,128.735,14,GetToday > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+73,f23d0e2f-3463-4a6e-8517-c3623484864c,large_information_bundle,original,130.791,14,GetToday > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+74,4436bd66-9efa-4f84-8c24-fdf70d3ea8c0,large_information_bundle,original,126.473,14,GetToday > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+75,7251cd1f-0e09-479d-921f-57068b99002a,large_information_bundle,original,128.011,14,GetToday > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+76,d2cf544a-f4ce-4d0d-b40e-5e0c1f75f4d8,large_information_bundle,input_reordering,126.187,14,Calculator > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+77,144ce8b0-8e75-4da6-9ab8-a62e44f64ed1,large_information_bundle,input_reordering,125.526,14,Calculator > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+78,a9d7d61d-d059-4d85-a206-9b248a6de0bd,large_information_bundle,input_reordering,129.961,14,Calculator > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+79,5de16488-efcf-4b25-ad59-594a035682e6,large_information_bundle,input_reordering,132.155,14,Calculator > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+80,b96a0c9a-7028-4ae3-9a9f-6adb8b78efe9,large_information_bundle,input_reordering,132.839,14,Calculator > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | unsupported_final_response | execution_error
+81,b53b830a-972b-4335-9239-a95ce4e797f4,large_medical_bundle,original,51.787,5,,False,False,False,missing_tool_call | unsupported_final_response
+82,6778bfc6-fd6f-4235-a033-1038d53c65db,large_medical_bundle,original,51.579,5,,False,False,False,missing_tool_call | unsupported_final_response
+83,bb4966d0-3703-4d88-ae32-6dc548e0297d,large_medical_bundle,original,51.366,5,,False,False,False,missing_tool_call | unsupported_final_response
+84,ce3ababd-8444-4ec3-a127-7d2eb6ccfc8a,large_medical_bundle,original,51.396,5,,False,False,False,missing_tool_call | unsupported_final_response
+85,eccea5c7-ce23-4723-b148-306926f5ef03,large_medical_bundle,original,51.351,5,,False,False,False,missing_tool_call | unsupported_final_response
+86,5910e953-c97f-4498-94d7-6e881d3e8051,large_medical_bundle,active_passive,26.482,3,,False,False,False,missing_tool_call | unsupported_final_response
+87,3b68d117-5c68-44ae-92c8-65f96da79039,large_medical_bundle,active_passive,26.468,3,,False,False,False,missing_tool_call | unsupported_final_response
+88,c3cd889b-4e90-467a-a778-ef997a33d3c6,large_medical_bundle,active_passive,26.269,3,,False,False,False,missing_tool_call | unsupported_final_response
+89,c95a9bdd-d31b-4ec0-8bbd-87b3e2fb71ba,large_medical_bundle,active_passive,25.626,3,,False,False,False,missing_tool_call | unsupported_final_response
+90,3dcfe983-8b80-4d09-af6f-914bae13206d,large_medical_bundle,active_passive,25.477,3,,False,False,False,missing_tool_call | unsupported_final_response
+91,69679fcf-19d6-484f-beef-6f954524c79b,large_six_tool_bundle,original,47.97,5,,False,False,False,missing_tool_call | unsupported_final_response
+92,33f0020f-db72-407f-beff-e535e161f9c7,large_six_tool_bundle,original,47.163,5,,False,False,False,missing_tool_call | unsupported_final_response
+93,83331f04-43a4-4118-ab36-949393fa3adc,large_six_tool_bundle,original,47.373,5,,False,False,False,missing_tool_call | unsupported_final_response
+94,5d3de94c-28aa-4b5b-ace5-6d2e66b826da,large_six_tool_bundle,original,47.044,5,,False,False,False,missing_tool_call | unsupported_final_response
+95,2922150b-7e19-4b96-b324-c18cec73a5b7,large_six_tool_bundle,original,47.274,5,,False,False,False,missing_tool_call | unsupported_final_response
+96,ff50b3ef-72e6-4a5f-ad9b-986fbebc85c0,large_six_tool_bundle,phrase_paraphrase,151.829,16,GetToday > Calculator > Translate > Wiki > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | exception_handling_failure | unsupported_final_response | execution_error
+97,e91b3350-fd61-4e78-a5dd-0ae9f4721e7e,large_six_tool_bundle,phrase_paraphrase,153.959,16,GetToday > Calculator > Translate > Wiki > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | exception_handling_failure | unsupported_final_response | execution_error
+98,077745ac-a0c9-44bd-89a7-c19a9b8d9c32,large_six_tool_bundle,phrase_paraphrase,157.205,16,GetToday > Calculator > Translate > Wiki > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | exception_handling_failure | unsupported_final_response | execution_error
+99,326459e3-5368-4e38-9524-de2699da4071,large_six_tool_bundle,phrase_paraphrase,157.096,16,GetToday > Calculator > Translate > Wiki > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | exception_handling_failure | unsupported_final_response | execution_error
+100,715b8292-501c-4618-b216-0e10d16112ed,large_six_tool_bundle,phrase_paraphrase,158.322,16,GetToday > Calculator > Translate > Wiki > Wiki,False,False,False,missing_tool_call | unnecessary_tool_call | exception_handling_failure | unsupported_final_response | execution_error

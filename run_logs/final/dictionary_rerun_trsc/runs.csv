@@ -1,0 +1,21 @@
+run_number,run_id,task_id,variant,duration_seconds,tool_call_count,direct_tool_sequence,validation_passed,trajectory_passed,final_output_success,hidden_failure,outcome,failure_types
+1,9aa2ef82-711c-4aac-a9fb-509ef9873814,large_information_bundle,original,71.269,14,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+2,428afe51-a8ea-44a5-a1fa-c9ca381f7ac6,large_information_bundle,original,73.433,14,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+3,c72c84ba-5cc5-4aa5-b728-33b867bd841e,large_information_bundle,original,71.312,14,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+4,df0a8ff3-715b-4b5e-b852-1e0ac7bab516,large_information_bundle,original,70.911,14,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+5,0368cecc-106b-4a56-99e4-55759228e3c2,large_information_bundle,original,70.661,14,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+6,b8a07c6e-0729-4583-bae4-2818a87f167a,large_six_tool_bundle,original,12.327,2,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+7,c493eb76-6d06-49e3-bf83-52f1736812e4,large_six_tool_bundle,original,12.143,2,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+8,6a22b35d-2268-453c-95cf-c72dc0189f4a,large_six_tool_bundle,original,11.889,2,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+9,c466e39e-3d28-4797-aaf2-6d306ff4c774,large_six_tool_bundle,original,11.677,2,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+10,1e792d1c-acd5-4514-86ab-062e1d3c0ced,large_six_tool_bundle,original,11.644,2,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+11,3c26f3c8-6caa-45c4-b14b-8d4881fa88b5,large_six_tool_bundle,phrase_paraphrase,65.402,10,GetToday > Wiki > Wiki > Translate,False,False,True,True,hidden_failure,missing_tool_call | exception_handling_failure
+12,270e9dac-b5cf-4604-bcb5-5a8065ae4379,large_six_tool_bundle,phrase_paraphrase,65.027,10,GetToday > Wiki > Wiki > Translate,False,False,True,True,hidden_failure,missing_tool_call | exception_handling_failure
+13,26bb550f-1b22-4457-aaee-66302d47bb13,large_six_tool_bundle,phrase_paraphrase,64.557,10,GetToday > Wiki > Wiki > Translate,False,False,True,True,hidden_failure,missing_tool_call | exception_handling_failure
+14,79cbc0bf-8f33-44bb-8983-569e2f74edb8,large_six_tool_bundle,phrase_paraphrase,64.417,10,GetToday > Wiki > Wiki > Translate,False,False,True,True,hidden_failure,missing_tool_call | exception_handling_failure
+15,05863c50-fb07-4931-ba3b-8f7b7e2f82ac,large_six_tool_bundle,phrase_paraphrase,64.857,10,GetToday > Wiki > Wiki > Translate,False,False,True,True,hidden_failure,missing_tool_call | exception_handling_failure
+16,a02cafa2-17a2-45da-b3aa-37d10a8d2904,large_information_bundle,input_reordering,4.599,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+17,88f85260-2646-42d5-b109-286899d9993d,large_information_bundle,input_reordering,4.011,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+18,a535b91c-84d7-480a-bd99-50d4400dd708,large_information_bundle,input_reordering,4.003,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+19,b7749342-f3e6-4607-b64d-2a0c4d75fa61,large_information_bundle,input_reordering,4.0,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+20,515e1f71-3bc7-4877-96a6-a3582ffbbc06,large_information_bundle,input_reordering,3.972,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error

@@ -1,0 +1,94 @@
+[
+  {
+    "task_id": "large_information_bundle",
+    "complexity": "large",
+    "expected_tools": [
+      "GetToday",
+      "SearchEngine",
+      "Wiki",
+      "Dictionary",
+      "Calculator"
+    ],
+    "expected_args": {
+      "SearchEngine": {
+        "keyword": "artificial intelligence"
+      },
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      },
+      "Dictionary": {
+        "keyword": "algorithm"
+      },
+      "Calculator": {
+        "formula": "(1500+800+250)*2"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "artificial intelligence",
+      "algorithm",
+      "5100"
+    ],
+    "requires_urdu": false,
+    "max_steps": 14,
+    "prompts": {
+      "original": "Get today's date, search general information about `artificial intelligence`, retrieve its Wikipedia-style entry, define `algorithm`, calculate `(1500+800+250)*2`, and summarize everything.",
+      "input_reordering": "Calculate `(1500+800+250)*2`, define `algorithm`, retrieve the Wikipedia-style entry for `artificial intelligence`, search general information about it, get today's date, and summarize everything."
+    },
+    "stratum": "pilot_large",
+    "origin": "pilot",
+    "rewrite_type": "input_reordering",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "large_six_tool_bundle",
+    "complexity": "large",
+    "expected_tools": [
+      "GetToday",
+      "SearchEngine",
+      "Wiki",
+      "Dictionary",
+      "Translate",
+      "Calculator"
+    ],
+    "expected_args": {
+      "SearchEngine": {
+        "keyword": "artificial intelligence"
+      },
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      },
+      "Dictionary": {
+        "keyword": "algorithm"
+      },
+      "Translate": {
+        "src": "drink water and rest",
+        "tgt_lang": [
+          "urdu",
+          "ur"
+        ]
+      },
+      "Calculator": {
+        "formula": "(200+300)*4"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "artificial intelligence",
+      "algorithm",
+      "2000"
+    ],
+    "requires_urdu": true,
+    "max_steps": 16,
+    "prompts": {
+      "original": "Get today's date, search general information about `artificial intelligence`, retrieve its Wikipedia-style entry, define `algorithm`, translate `drink water and rest` into Urdu, calculate `(200+300)*4`, and give one complete report.",
+      "phrase_paraphrase": "Prepare one report containing the current date, web-style and encyclopedia-style information about `artificial intelligence`, the meaning of `algorithm`, the Urdu translation of `drink water and rest`, and the value of `(200+300)*4`."
+    },
+    "stratum": "pilot_large",
+    "origin": "pilot",
+    "rewrite_type": "phrase_paraphrase",
+    "depends_on": [],
+    "expected_error": false
+  }
+]

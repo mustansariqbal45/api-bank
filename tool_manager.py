@@ -1,3 +1,4 @@
+import ast
 from apis.tool_search import ToolSearcher
 from apis import API
 import os
@@ -133,6 +134,15 @@ class ToolManager:
                 raise Exception('invalid parameter type.')
         return processed_parameters
     
+    @staticmethod
+    def _parse_list(value):
+        if not isinstance(value, str):
+            return value
+        try:
+            return ast.literal_eval(value.strip())
+        except (ValueError, SyntaxError):
+            return value  # leave malformed text to the tool, which reports its own format error
+
     def api_call(self, tool_name: str, **kwargs): 
         """
         Calls the API with the given name and parameters.
@@ -157,12 +167,9 @@ class ToolManager:
                 processed_parameters[input_key] = float(input_value)
             elif required_type == 'str':
                 processed_parameters[input_key] = input_value
-            elif required_type == 'list(str)':
-                # input_value = input_value.replace('\'', '"')
-                processed_parameters[input_key] = input_value
-            elif required_type == 'list':
-                # input_value = input_value.replace('\'', '"')
-                processed_parameters[input_key] = input_value
+            elif required_type in ('list(str)', 'list'):
+                # Agents emit list arguments as text, e.g. "[{'name': 'heart_rate', 'value': '80'}]"; tools need real lists.
+                processed_parameters[input_key] = self._parse_list(input_value)
             elif required_type == 'bool':
                 processed_parameters[input_key] = input_value == 'True'
             else:
@@ -197,8 +204,12 @@ class ToolManager:
                 command = input('Please enter the command for the tool you want to use: \n')
                 if command == 'exit':
                     break
-                api_name, param_dict = parse_api_call(command)
-                print(self.api_call(api_name, **param_dict))
+                try:
+                    api_name, param_dict = parse_api_call(command)
+                    print(self.api_call(api_name, **param_dict))
+                except Exception as e:
+                    print(str(e))
+                    print("Example: [Calculator(formula='(5+3)*6')]")
 
     def list_all_apis(self):
         """

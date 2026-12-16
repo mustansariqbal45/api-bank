@@ -1,6 +1,5 @@
 from apis.api import API
 # from api import API
-import requests
 
 class Dictionary(API):
     description = 'This API searches the dictionary for a given keyword.'
@@ -11,6 +10,17 @@ class Dictionary(API):
         "results": {'type': 'list', 'description': 'The list of results. Format be like [{"partOfSpeech": "xxx", "definitions": [{"definition": "xxx", "example": "xxx", "synonyms": ["xxx", "xxx"]}, ...]'},
     }
     
+    OFFLINE_MEANINGS = {
+        "algorithm": [
+            {"partOfSpeech": "noun", "definitions": [
+                {"definition": "A finite sequence of well-defined instructions for solving a problem or performing a computation."}]},
+        ],
+        "data": [
+            {"partOfSpeech": "noun", "definitions": [
+                {"definition": "Facts or information, especially when examined and used to find out things or to make decisions."}]},
+        ],
+    }
+
     def __init__(self, init_database=None) -> None:
         if init_database != None:
             self.database = init_database
@@ -58,14 +68,11 @@ class Dictionary(API):
         - results (dict): the results from the search.
         """
         keyword = keyword.replace('_', ' ').strip().lower()
-        url = 'https://api.dictionaryapi.dev/api/v2/entries/en_US/' + keyword
-        response = requests.get(url)
-        if response.status_code == 200:
-            res = response.json()[0]
-        else:
+        # Deterministic offline fixture (the live api.dictionaryapi.dev call made the pilot non-reproducible).
+        # Unknown words fail the same way a dictionary miss does, with no network access.
+        if keyword not in self.OFFLINE_MEANINGS:
             raise Exception("Failed.")
-        
-        return res["meanings"]
+        return self.OFFLINE_MEANINGS[keyword]
         
     def check_api_call_correctness(self, response, groundtruth) -> bool:
         """

@@ -1,0 +1,697 @@
+[
+  {
+    "run_id": "e33edb79-f1e0-4a32-9272-d03720df52e6",
+    "task_id": "s6_symptom_unknown",
+    "variant": "phrase_paraphrase",
+    "prompt": "Tell me today's date and look for conditions matching the symptom `zxqvkj`. Do not ask me any follow-up questions.",
+    "model": "qwen3.5:latest",
+    "architecture": "direct",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "s6_symptom_unknown:phrase_paraphrase",
+    "task_meta": {
+      "stratum": "S6_designed_error_path",
+      "complexity": "medium",
+      "origin": "new",
+      "rewrite_type": "phrase_paraphrase",
+      "step_budget": 8,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "SymptomSearch",
+        "GetToday"
+      ]
+    },
+    "started_at": "2026-11-11T00:53:39.980017+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T00:53:42.490997+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 2.511,
+        "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "raw_response": {
+          "id": "chatcmpl-249",
+          "object": "chat.completion",
+          "created": 1794358422,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+                "reasoning": "The user wants me to:\n1. Get today's date using GetToday API\n2. Search for symptoms matching \"zxqvkj\" using SymptomSearch API\n\nI need to make two tool calls. Let me start with both of them."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 291,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 73,
+            "total_tokens": 364
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T00:53:42.491048+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "api_call": "[GetToday()]",
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T00:58:42.499049+00:00",
+    "wall_clock_seconds": 302.518,
+    "duration_seconds": 2.511,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [
+        "GetToday"
+      ],
+      "trajectory_signature": [
+        [
+          "GetToday",
+          {}
+        ]
+      ]
+    },
+    "repeat": 1
+  },
+  {
+    "run_id": "c274c6d0-d845-4807-85f5-c693615053a2",
+    "task_id": "s6_symptom_unknown",
+    "variant": "phrase_paraphrase",
+    "prompt": "Tell me today's date and look for conditions matching the symptom `zxqvkj`. Do not ask me any follow-up questions.",
+    "model": "qwen3.5:latest",
+    "architecture": "direct",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "s6_symptom_unknown:phrase_paraphrase",
+    "task_meta": {
+      "stratum": "S6_designed_error_path",
+      "complexity": "medium",
+      "origin": "new",
+      "rewrite_type": "phrase_paraphrase",
+      "step_budget": 8,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "SymptomSearch",
+        "GetToday"
+      ]
+    },
+    "started_at": "2026-11-11T00:58:42.542253+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T00:58:44.500093+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 1.958,
+        "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "raw_response": {
+          "id": "chatcmpl-821",
+          "object": "chat.completion",
+          "created": 1794358724,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+                "reasoning": "The user wants me to:\n1. Get today's date using GetToday API\n2. Search for symptoms matching \"zxqvkj\" using SymptomSearch API\n\nI need to make two tool calls. Let me start with both of them."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 291,
+            "prompt_tokens_details": {
+              "cached_tokens": 287
+            },
+            "completion_tokens": 73,
+            "total_tokens": 364
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T00:58:44.500432+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "api_call": "[GetToday()]",
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T01:03:44.507352+00:00",
+    "wall_clock_seconds": 301.966,
+    "duration_seconds": 1.958,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [
+        "GetToday"
+      ],
+      "trajectory_signature": [
+        [
+          "GetToday",
+          {}
+        ]
+      ]
+    },
+    "repeat": 2
+  },
+  {
+    "run_id": "78338635-f521-4b4e-a4e0-e1e7f0d6c60f",
+    "task_id": "s6_symptom_unknown",
+    "variant": "phrase_paraphrase",
+    "prompt": "Tell me today's date and look for conditions matching the symptom `zxqvkj`. Do not ask me any follow-up questions.",
+    "model": "qwen3.5:latest",
+    "architecture": "direct",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "s6_symptom_unknown:phrase_paraphrase",
+    "task_meta": {
+      "stratum": "S6_designed_error_path",
+      "complexity": "medium",
+      "origin": "new",
+      "rewrite_type": "phrase_paraphrase",
+      "step_budget": 8,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "SymptomSearch",
+        "GetToday"
+      ]
+    },
+    "started_at": "2026-11-11T01:03:44.549888+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T01:03:46.389791+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 1.84,
+        "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "raw_response": {
+          "id": "chatcmpl-30",
+          "object": "chat.completion",
+          "created": 1794359026,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+                "reasoning": "The user wants me to:\n1. Get today's date using GetToday API\n2. Search for symptoms matching \"zxqvkj\" using SymptomSearch API\n\nI need to make two tool calls. Let me start with both of them."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 291,
+            "prompt_tokens_details": {
+              "cached_tokens": 287
+            },
+            "completion_tokens": 73,
+            "total_tokens": 364
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T01:03:46.390108+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "api_call": "[GetToday()]",
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T01:08:46.397775+00:00",
+    "wall_clock_seconds": 301.847,
+    "duration_seconds": 1.84,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [
+        "GetToday"
+      ],
+      "trajectory_signature": [
+        [
+          "GetToday",
+          {}
+        ]
+      ]
+    },
+    "repeat": 3
+  },
+  {
+    "run_id": "05fac81f-5272-4ef1-a2ad-3af0ab7c21c8",
+    "task_id": "s6_symptom_unknown",
+    "variant": "phrase_paraphrase",
+    "prompt": "Tell me today's date and look for conditions matching the symptom `zxqvkj`. Do not ask me any follow-up questions.",
+    "model": "qwen3.5:latest",
+    "architecture": "direct",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "s6_symptom_unknown:phrase_paraphrase",
+    "task_meta": {
+      "stratum": "S6_designed_error_path",
+      "complexity": "medium",
+      "origin": "new",
+      "rewrite_type": "phrase_paraphrase",
+      "step_budget": 8,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "SymptomSearch",
+        "GetToday"
+      ]
+    },
+    "started_at": "2026-11-11T01:08:46.438645+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T01:08:48.278807+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 1.84,
+        "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "raw_response": {
+          "id": "chatcmpl-290",
+          "object": "chat.completion",
+          "created": 1794359328,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+                "reasoning": "The user wants me to:\n1. Get today's date using GetToday API\n2. Search for symptoms matching \"zxqvkj\" using SymptomSearch API\n\nI need to make two tool calls. Let me start with both of them."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 291,
+            "prompt_tokens_details": {
+              "cached_tokens": 287
+            },
+            "completion_tokens": 73,
+            "total_tokens": 364
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T01:08:48.279268+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "api_call": "[GetToday()]",
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T01:13:48.288542+00:00",
+    "wall_clock_seconds": 301.849,
+    "duration_seconds": 1.84,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [
+        "GetToday"
+      ],
+      "trajectory_signature": [
+        [
+          "GetToday",
+          {}
+        ]
+      ]
+    },
+    "repeat": 4
+  },
+  {
+    "run_id": "7a3d6915-e4c9-494d-aa66-7e346c875dd4",
+    "task_id": "s6_symptom_unknown",
+    "variant": "phrase_paraphrase",
+    "prompt": "Tell me today's date and look for conditions matching the symptom `zxqvkj`. Do not ask me any follow-up questions.",
+    "model": "qwen3.5:latest",
+    "architecture": "direct",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "s6_symptom_unknown:phrase_paraphrase",
+    "task_meta": {
+      "stratum": "S6_designed_error_path",
+      "complexity": "medium",
+      "origin": "new",
+      "rewrite_type": "phrase_paraphrase",
+      "step_budget": 8,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "SymptomSearch",
+        "GetToday"
+      ]
+    },
+    "started_at": "2026-11-11T01:13:48.328869+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T01:13:50.170938+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 1.842,
+        "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "raw_response": {
+          "id": "chatcmpl-574",
+          "object": "chat.completion",
+          "created": 1794359630,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+                "reasoning": "The user wants me to:\n1. Get today's date using GetToday API\n2. Search for symptoms matching \"zxqvkj\" using SymptomSearch API\n\nI need to make two tool calls. Let me start with both of them."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 291,
+            "prompt_tokens_details": {
+              "cached_tokens": 287
+            },
+            "completion_tokens": 73,
+            "total_tokens": 364
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T01:13:50.171293+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[GetToday()]\n[SymptomSearch(symptom='zxqvkj')]",
+        "api_call": "[GetToday()]",
+        "api_name": "GetToday",
+        "parameters": {},
+        "result": {
+          "api_name": "GetToday",
+          "input": null,
+          "output": "2026-11-11",
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T01:18:50.179325+00:00",
+    "wall_clock_seconds": 301.849,
+    "duration_seconds": 1.842,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "SymptomSearch"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [
+        "GetToday"
+      ],
+      "trajectory_signature": [
+        [
+          "GetToday",
+          {}
+        ]
+      ]
+    },
+    "repeat": 5
+  }
+]

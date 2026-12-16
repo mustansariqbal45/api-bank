@@ -15,6 +15,11 @@ def get_api_call(model_output):
 def parse_api_call(text):
     pattern = r"\[(\w+)\((.*)\)\]"
     match = re.search(pattern, text, re.MULTILINE)
+    if not match:
+        raise ValueError(
+            "Invalid command format. Use syntax like "
+            "[Calculator(formula='(5+3)*6')]"
+        )
 
     api_name = match.group(1)
     params = match.group(2)
@@ -36,4 +41,3 @@ def parse_api_call(text):
         elif m.group(5):
             param_dict[m.group(5)] = m.group(6)
     return api_name, param_dict
-

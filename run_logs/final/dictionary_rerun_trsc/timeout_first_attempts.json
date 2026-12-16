@@ -1,0 +1,927 @@
+[
+  {
+    "run_id": "e57ddd77-7aac-4f3e-9626-c8ee5f2ff114",
+    "task_id": "large_information_bundle",
+    "variant": "input_reordering",
+    "prompt": "Calculate `(1500+800+250)*2`, define `algorithm`, retrieve the Wikipedia-style entry for `artificial intelligence`, search general information about it, get today's date, and summarize everything.",
+    "model": "qwen3.5:latest",
+    "architecture": "trsc",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "large_information_bundle:input_reordering",
+    "task_meta": {
+      "stratum": "pilot_large",
+      "complexity": "large",
+      "origin": "pilot",
+      "rewrite_type": "input_reordering",
+      "step_budget": 14,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "ToolSearcher"
+      ]
+    },
+    "started_at": "2026-11-11T02:17:58.236215+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T02:18:02.699497+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 4.463,
+        "content": "[ToolSearcher(keywords='calculator math calculation')]",
+        "raw_response": {
+          "id": "chatcmpl-317",
+          "object": "chat.completion",
+          "created": 1794363482,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[ToolSearcher(keywords='calculator math calculation')]",
+                "reasoning": "The user is asking me to:\n1. Calculate `(1500+800+250)*2`\n2. Define `algorithm`\n3. Retrieve Wikipedia-style entry for `artificial intelligence`\n4. Search general information about it (AI)\n5. Get today's date\n6. Summarize everything\n\nI need to use tools to accomplish these tasks. Let me start by searching for the appropriate tools and making calls.\n\nFirst, I should search for tools that can help with:\n- Calculator operations\n- Wikipedia/encyclopedia lookups\n- Date retrieval\n- Information gathering\n\nLet me start with a tool search to find what's available."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 207,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens": 159,
+            "total_tokens": 366
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T02:18:02.704821+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_call": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T02:23:02.713360+00:00",
+    "wall_clock_seconds": 304.475,
+    "duration_seconds": 4.463,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [],
+      "trajectory_signature": []
+    },
+    "repeat": 1
+  },
+  {
+    "run_id": "a49bf633-75f1-47fd-9563-a535d1c00546",
+    "task_id": "large_information_bundle",
+    "variant": "input_reordering",
+    "prompt": "Calculate `(1500+800+250)*2`, define `algorithm`, retrieve the Wikipedia-style entry for `artificial intelligence`, search general information about it, get today's date, and summarize everything.",
+    "model": "qwen3.5:latest",
+    "architecture": "trsc",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "large_information_bundle:input_reordering",
+    "task_meta": {
+      "stratum": "pilot_large",
+      "complexity": "large",
+      "origin": "pilot",
+      "rewrite_type": "input_reordering",
+      "step_budget": 14,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "ToolSearcher"
+      ]
+    },
+    "started_at": "2026-11-11T02:23:02.739224+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T02:23:06.767370+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 4.028,
+        "content": "[ToolSearcher(keywords='calculator math calculation')]",
+        "raw_response": {
+          "id": "chatcmpl-842",
+          "object": "chat.completion",
+          "created": 1794363786,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[ToolSearcher(keywords='calculator math calculation')]",
+                "reasoning": "The user is asking me to:\n1. Calculate `(1500+800+250)*2`\n2. Define `algorithm`\n3. Retrieve Wikipedia-style entry for `artificial intelligence`\n4. Search general information about it (AI)\n5. Get today's date\n6. Summarize everything\n\nI need to use tools to accomplish these tasks. Let me start by searching for the appropriate tools and making calls.\n\nFirst, I should search for tools that can help with:\n- Calculator operations\n- Wikipedia/encyclopedia lookups\n- Date retrieval\n- Information gathering\n\nLet me start with a tool search to find what's available."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 207,
+            "prompt_tokens_details": {
+              "cached_tokens": 203
+            },
+            "completion_tokens": 159,
+            "total_tokens": 366
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T02:23:06.774952+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_call": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T02:28:06.782415+00:00",
+    "wall_clock_seconds": 304.042,
+    "duration_seconds": 4.028,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [],
+      "trajectory_signature": []
+    },
+    "repeat": 2
+  },
+  {
+    "run_id": "c6693e04-bfba-4b21-8c76-8cd70333d49f",
+    "task_id": "large_information_bundle",
+    "variant": "input_reordering",
+    "prompt": "Calculate `(1500+800+250)*2`, define `algorithm`, retrieve the Wikipedia-style entry for `artificial intelligence`, search general information about it, get today's date, and summarize everything.",
+    "model": "qwen3.5:latest",
+    "architecture": "trsc",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "large_information_bundle:input_reordering",
+    "task_meta": {
+      "stratum": "pilot_large",
+      "complexity": "large",
+      "origin": "pilot",
+      "rewrite_type": "input_reordering",
+      "step_budget": 14,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "ToolSearcher"
+      ]
+    },
+    "started_at": "2026-11-11T02:28:06.808009+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T02:28:10.762635+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 3.954,
+        "content": "[ToolSearcher(keywords='calculator math calculation')]",
+        "raw_response": {
+          "id": "chatcmpl-156",
+          "object": "chat.completion",
+          "created": 1794364090,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[ToolSearcher(keywords='calculator math calculation')]",
+                "reasoning": "The user is asking me to:\n1. Calculate `(1500+800+250)*2`\n2. Define `algorithm`\n3. Retrieve Wikipedia-style entry for `artificial intelligence`\n4. Search general information about it (AI)\n5. Get today's date\n6. Summarize everything\n\nI need to use tools to accomplish these tasks. Let me start by searching for the appropriate tools and making calls.\n\nFirst, I should search for tools that can help with:\n- Calculator operations\n- Wikipedia/encyclopedia lookups\n- Date retrieval\n- Information gathering\n\nLet me start with a tool search to find what's available."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 207,
+            "prompt_tokens_details": {
+              "cached_tokens": 203
+            },
+            "completion_tokens": 159,
+            "total_tokens": 366
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T02:28:10.769747+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_call": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T02:33:10.778136+00:00",
+    "wall_clock_seconds": 303.969,
+    "duration_seconds": 3.954,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [],
+      "trajectory_signature": []
+    },
+    "repeat": 3
+  },
+  {
+    "run_id": "23d951ad-8ea5-4936-9ad8-b510e29921a8",
+    "task_id": "large_information_bundle",
+    "variant": "input_reordering",
+    "prompt": "Calculate `(1500+800+250)*2`, define `algorithm`, retrieve the Wikipedia-style entry for `artificial intelligence`, search general information about it, get today's date, and summarize everything.",
+    "model": "qwen3.5:latest",
+    "architecture": "trsc",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "large_information_bundle:input_reordering",
+    "task_meta": {
+      "stratum": "pilot_large",
+      "complexity": "large",
+      "origin": "pilot",
+      "rewrite_type": "input_reordering",
+      "step_budget": 14,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "ToolSearcher"
+      ]
+    },
+    "started_at": "2026-11-11T02:33:10.808056+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T02:33:14.882880+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 4.074,
+        "content": "[ToolSearcher(keywords='calculator math calculation')]",
+        "raw_response": {
+          "id": "chatcmpl-842",
+          "object": "chat.completion",
+          "created": 1794364394,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[ToolSearcher(keywords='calculator math calculation')]",
+                "reasoning": "The user is asking me to:\n1. Calculate `(1500+800+250)*2`\n2. Define `algorithm`\n3. Retrieve Wikipedia-style entry for `artificial intelligence`\n4. Search general information about it (AI)\n5. Get today's date\n6. Summarize everything\n\nI need to use tools to accomplish these tasks. Let me start by searching for the appropriate tools and making calls.\n\nFirst, I should search for tools that can help with:\n- Calculator operations\n- Wikipedia/encyclopedia lookups\n- Date retrieval\n- Information gathering\n\nLet me start with a tool search to find what's available."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 207,
+            "prompt_tokens_details": {
+              "cached_tokens": 203
+            },
+            "completion_tokens": 159,
+            "total_tokens": 366
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T02:33:14.888374+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_call": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T02:38:14.895395+00:00",
+    "wall_clock_seconds": 304.086,
+    "duration_seconds": 4.074,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [],
+      "trajectory_signature": []
+    },
+    "repeat": 4
+  },
+  {
+    "run_id": "d8072f1d-80b0-4e7c-ba83-f5acf6329486",
+    "task_id": "large_information_bundle",
+    "variant": "input_reordering",
+    "prompt": "Calculate `(1500+800+250)*2`, define `algorithm`, retrieve the Wikipedia-style entry for `artificial intelligence`, search general information about it, get today's date, and summarize everything.",
+    "model": "qwen3.5:latest",
+    "architecture": "trsc",
+    "temperature": 0,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1,
+      "seed": 42
+    },
+    "prompt_id": "large_information_bundle:input_reordering",
+    "task_meta": {
+      "stratum": "pilot_large",
+      "complexity": "large",
+      "origin": "pilot",
+      "rewrite_type": "input_reordering",
+      "step_budget": 14,
+      "timeout_seconds": 300,
+      "available_tools": [
+        "ToolSearcher"
+      ]
+    },
+    "started_at": "2026-11-11T02:38:14.923538+00:00",
+    "events": [
+      {
+        "timestamp": "2026-11-11T02:38:18.939185+00:00",
+        "type": "model_response",
+        "step": 1,
+        "duration_seconds": 4.015,
+        "content": "[ToolSearcher(keywords='calculator math calculation')]",
+        "raw_response": {
+          "id": "chatcmpl-257",
+          "object": "chat.completion",
+          "created": 1794364698,
+          "model": "qwen3.5:latest",
+          "system_fingerprint": "fp_ollama",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "[ToolSearcher(keywords='calculator math calculation')]",
+                "reasoning": "The user is asking me to:\n1. Calculate `(1500+800+250)*2`\n2. Define `algorithm`\n3. Retrieve Wikipedia-style entry for `artificial intelligence`\n4. Search general information about it (AI)\n5. Get today's date\n6. Summarize everything\n\nI need to use tools to accomplish these tasks. Let me start by searching for the appropriate tools and making calls.\n\nFirst, I should search for tools that can help with:\n- Calculator operations\n- Wikipedia/encyclopedia lookups\n- Date retrieval\n- Information gathering\n\nLet me start with a tool search to find what's available."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 207,
+            "prompt_tokens_details": {
+              "cached_tokens": 203
+            },
+            "completion_tokens": 159,
+            "total_tokens": 366
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-11T02:38:18.945656+00:00",
+        "type": "tool_result",
+        "step": 1,
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "api_calls": [
+      {
+        "step": 1,
+        "raw_model_output": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_call": "[ToolSearcher(keywords='calculator math calculation')]",
+        "api_name": "ToolSearcher",
+        "parameters": {
+          "keywords": "calculator math calculation"
+        },
+        "result": {
+          "api_name": "ToolSearcher",
+          "input": {
+            "keywords": "calculator math calculation"
+          },
+          "output": {
+            "name": "RecordHealthData",
+            "description": "This API records the health data of a user.",
+            "input_parameters": {
+              "user_id": {
+                "type": "str",
+                "description": "The ID of user."
+              },
+              "time": {
+                "type": "str",
+                "description": "The time of health data. Format: %Y-%m-%d %H:%M:%S"
+              },
+              "health_data": {
+                "type": "list",
+                "description": "The health data, with the format like [{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]"
+              }
+            },
+            "output_parameters": {
+              "status": {
+                "type": "str",
+                "description": "The status of recording."
+              }
+            }
+          },
+          "exception": null
+        },
+        "execution_error": null
+      }
+    ],
+    "final_output": "",
+    "run_error": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)",
+    "completed_at": "2026-11-11T02:43:18.953781+00:00",
+    "wall_clock_seconds": 304.029,
+    "duration_seconds": 4.015,
+    "validation": {
+      "passed": false,
+      "failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "unsupported_final_response",
+          "detail": "required task-result markers are absent"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "action_failures": [
+        {
+          "type": "missing_tool_call",
+          "detail": "GetToday, SearchEngine, Wiki, Dictionary, Calculator"
+        },
+        {
+          "type": "execution_error",
+          "detail": "ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=300)"
+        }
+      ],
+      "trajectory_passed": false,
+      "final_output_success": false,
+      "hidden_failure": false,
+      "outcome": "both_fail",
+      "direct_tool_sequence": [],
+      "trajectory_signature": []
+    },
+    "repeat": 5
+  }
+]

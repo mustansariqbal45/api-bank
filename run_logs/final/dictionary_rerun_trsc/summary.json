@@ -1,0 +1,128 @@
+{
+  "config": {
+    "architecture": "trsc",
+    "model": "qwen3.5:latest",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "temperature": 0,
+    "repeats": 5,
+    "timeout_seconds": 300,
+    "max_steps": 14,
+    "step_limits": {
+      "minimum": 14,
+      "maximum": 16
+    },
+    "task_count": 2,
+    "suite": "trajectory_30_suite.json",
+    "seed": 42,
+    "runtime": {
+      "ollama_version": "0.40.16",
+      "model_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7"
+    },
+    "started_at": "2026-11-11T02:12:00.075572+00:00",
+    "output_dir": "run_logs/final/dictionary_rerun_trsc",
+    "completed_at": "2026-11-11T05:16:27.712857+00:00"
+  },
+  "metrics": {
+    "run_count": 20,
+    "trajectory_stability_rate": 1.0,
+    "trajectory_consistency_score": 0.5,
+    "trajectory_validation_failure_rate": 1.0,
+    "metamorphic_stability_index": 0.5,
+    "hidden_failure_detection_rate": 0.25,
+    "stable_runs": 20,
+    "consistent_pairs": 25,
+    "compared_pairs": 50,
+    "failed_validations": 20,
+    "hidden_failures": 5,
+    "trajectory_failed": 20,
+    "trajectory_ok_answer_fail": 0,
+    "outcome_distribution": {
+      "both_fail": 15,
+      "hidden_failure": 5
+    },
+    "stable_variants": 1,
+    "total_variants": 2,
+    "failure_distribution": {
+      "missing_tool_call": 20,
+      "unsupported_final_response": 15,
+      "execution_error": 10,
+      "exception_handling_failure": 5
+    },
+    "repeated_run_groups": [
+      {
+        "task_id": "large_information_bundle",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": []
+      },
+      {
+        "task_id": "large_six_tool_bundle",
+        "variant": "original",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": []
+      },
+      {
+        "task_id": "large_six_tool_bundle",
+        "variant": "phrase_paraphrase",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": [
+          [
+            "GetToday",
+            {}
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "artificial intelligence"
+            }
+          ],
+          [
+            "Wiki",
+            {
+              "keyword": "algorithm"
+            }
+          ],
+          [
+            "Translate",
+            {
+              "src": "drink water and rest",
+              "tgt_lang": "urdu"
+            }
+          ]
+        ]
+      },
+      {
+        "task_id": "large_information_bundle",
+        "variant": "input_reordering",
+        "stable_runs": 5,
+        "total_runs": 5,
+        "stability_rate": 1.0,
+        "modal_signature": []
+      }
+    ],
+    "metamorphic_comparisons": [
+      {
+        "task_id": "large_information_bundle",
+        "variant": "input_reordering",
+        "consistent_pairs": 25,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 1.0,
+        "modal_signature_matches_original": true
+      },
+      {
+        "task_id": "large_six_tool_bundle",
+        "variant": "phrase_paraphrase",
+        "consistent_pairs": 0,
+        "total_pairs": 25,
+        "trajectory_consistency_score": 0.0,
+        "modal_signature_matches_original": false
+      }
+    ]
+  }
+}

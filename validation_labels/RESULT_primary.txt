@@ -1,0 +1,6 @@
+labelled cells: 182, runs covered: 900, tasks: 30
+Trajectory check T: TP=214 FN=15 FP=15 TN=656 | sensitivity=0.934 [0.895,0.960] specificity=0.978 [0.963,0.986] PPV=0.934 NPV=0.978 kappa=0.912  (run-level, descriptive)
+Answer-only check A: TP=149 FN=80 FP=5 TN=666 | sensitivity=0.651 [0.587,0.709] specificity=0.993 [0.983,0.997] PPV=0.968 NPV=0.893 kappa=0.721  (run-level, descriptive)
+Strict sequence match S: TP=214 FN=15 FP=85 TN=586 | sensitivity=0.934 [0.895,0.960] specificity=0.873 [0.846,0.896] PPV=0.716 NPV=0.975 kappa=0.734  (run-level, descriptive)
+Hidden failures (T flags, A accepts): 80 runs in 16 cells; reviewer judged genuine failure: 65/80 = 0.812 [0.713,0.883]
+H1 task-level sensitivity difference (T-A) over 23 tasks with G=1: +0.258 [95% CI +0.120, +0.410], exact sign-flip p=0.0040, tasks T>A: 9, T<A: 0

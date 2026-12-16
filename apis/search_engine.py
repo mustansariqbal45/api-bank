@@ -1,12 +1,7 @@
 from apis.api import API
 from rank_bm25 import BM25Okapi
 import numpy as np
-import nltk
-try:
-    from nltk.tokenize import word_tokenize
-except:
-    nltk.download('punkt')
-    from nltk.tokenize import word_tokenize
+import re
 
 class SearchEngine(API):
     description = 'This API searches for a given keyword for search engine.'
@@ -91,7 +86,7 @@ class SearchEngine(API):
         - results (list): the list of results.
         """
         keyword = keyword.lower().strip()
-        query = word_tokenize(keyword) # keyword.split()
+        query = re.findall(r"[a-z0-9]+", keyword)
         rankings = np.argsort(-np.array(self.bm25.get_scores(query)))
         if len(rankings) > 2:
             rankings = rankings[:2]
@@ -120,4 +115,3 @@ class SearchEngine(API):
         if response_output != groundtruth_output:
             return False
         return True
-

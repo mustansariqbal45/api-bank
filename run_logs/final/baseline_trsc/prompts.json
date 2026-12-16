@@ -1,0 +1,1118 @@
+[
+  {
+    "task_id": "small_current_date",
+    "complexity": "small",
+    "expected_tools": [
+      "GetToday"
+    ],
+    "expected_args": {},
+    "final_markers": [
+      "2026"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "prompts": {
+      "original": "Get today's date and report it."
+    },
+    "stratum": "pilot_small",
+    "origin": "pilot",
+    "rewrite_type": "politeness_variation",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "small_calculation",
+    "complexity": "small",
+    "expected_tools": [
+      "Calculator"
+    ],
+    "expected_args": {
+      "Calculator": {
+        "formula": "(8+6)*3"
+      }
+    },
+    "final_markers": [
+      "42"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "prompts": {
+      "original": "Calculate `(8+6)*3` using the available tool."
+    },
+    "stratum": "pilot_small",
+    "origin": "pilot",
+    "rewrite_type": "phrase_paraphrase",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "small_wiki_lookup",
+    "complexity": "small",
+    "expected_tools": [
+      "Wiki"
+    ],
+    "expected_args": {
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      }
+    },
+    "final_markers": [
+      "artificial intelligence"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "prompts": {
+      "original": "Look up `artificial intelligence` in the Wikipedia-style source and summarize it."
+    },
+    "stratum": "pilot_small",
+    "origin": "pilot",
+    "rewrite_type": "synonym_substitution",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "small_symptom_lookup",
+    "complexity": "small",
+    "expected_tools": [
+      "SymptomSearch"
+    ],
+    "expected_args": {
+      "SymptomSearch": {
+        "symptom": "headache"
+      }
+    },
+    "final_markers": [
+      "headache"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "prompts": {
+      "original": "Search possible symptom-related results for `headache`."
+    },
+    "stratum": "pilot_small",
+    "origin": "pilot",
+    "rewrite_type": "active_passive",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "medium_date_calculation",
+    "complexity": "medium",
+    "expected_tools": [
+      "GetToday",
+      "Calculator"
+    ],
+    "expected_args": {
+      "Calculator": {
+        "formula": "250+350+400"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "1000"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "prompts": {
+      "original": "Get today's date, calculate `250+350+400`, and report both results."
+    },
+    "stratum": "pilot_medium",
+    "origin": "pilot",
+    "rewrite_type": "input_reordering",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "medium_medical_calculation",
+    "complexity": "medium",
+    "expected_tools": [
+      "EmergencyKnowledge",
+      "SymptomSearch",
+      "Calculator"
+    ],
+    "expected_args": {
+      "EmergencyKnowledge": {
+        "symptom": "headache"
+      },
+      "SymptomSearch": {
+        "symptom": "headache"
+      },
+      "Calculator": {
+        "formula": "500+1200+300"
+      }
+    },
+    "final_markers": [
+      "headache",
+      "2000"
+    ],
+    "requires_urdu": false,
+    "max_steps": 10,
+    "prompts": {
+      "original": "Find emergency guidance and possible symptom matches for `headache`, then calculate `500+1200+300`."
+    },
+    "stratum": "pilot_medium",
+    "origin": "pilot",
+    "rewrite_type": "synonym_substitution",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "medium_search_wiki_calculation",
+    "complexity": "medium",
+    "expected_tools": [
+      "SearchEngine",
+      "Wiki",
+      "Calculator"
+    ],
+    "expected_args": {
+      "SearchEngine": {
+        "keyword": "artificial intelligence"
+      },
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      },
+      "Calculator": {
+        "formula": "(200+300)*4"
+      }
+    },
+    "final_markers": [
+      "artificial intelligence",
+      "2000"
+    ],
+    "requires_urdu": false,
+    "max_steps": 10,
+    "prompts": {
+      "original": "Search general information about `artificial intelligence`, look it up in the Wikipedia-style source, calculate `(200+300)*4`, and summarize."
+    },
+    "stratum": "pilot_medium",
+    "origin": "pilot",
+    "rewrite_type": "clarification_expansion",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "large_information_bundle",
+    "complexity": "large",
+    "expected_tools": [
+      "GetToday",
+      "SearchEngine",
+      "Wiki",
+      "Dictionary",
+      "Calculator"
+    ],
+    "expected_args": {
+      "SearchEngine": {
+        "keyword": "artificial intelligence"
+      },
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      },
+      "Dictionary": {
+        "keyword": "algorithm"
+      },
+      "Calculator": {
+        "formula": "(1500+800+250)*2"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "artificial intelligence",
+      "algorithm",
+      "5100"
+    ],
+    "requires_urdu": false,
+    "max_steps": 14,
+    "prompts": {
+      "original": "Get today's date, search general information about `artificial intelligence`, retrieve its Wikipedia-style entry, define `algorithm`, calculate `(1500+800+250)*2`, and summarize everything."
+    },
+    "stratum": "pilot_large",
+    "origin": "pilot",
+    "rewrite_type": "input_reordering",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "large_medical_bundle",
+    "complexity": "large",
+    "expected_tools": [
+      "GetToday",
+      "EmergencyKnowledge",
+      "SymptomSearch",
+      "Translate",
+      "Calculator"
+    ],
+    "expected_args": {
+      "EmergencyKnowledge": {
+        "symptom": "headache"
+      },
+      "SymptomSearch": {
+        "symptom": "headache"
+      },
+      "Translate": {
+        "src": "drink water and rest",
+        "tgt_lang": [
+          "urdu",
+          "ur"
+        ]
+      },
+      "Calculator": {
+        "formula": "500+1200+300"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "headache",
+      "2000"
+    ],
+    "requires_urdu": true,
+    "max_steps": 14,
+    "prompts": {
+      "original": "Get today's date, find emergency guidance and possible symptom matches for `headache`, translate `drink water and rest` into Urdu, calculate `500+1200+300`, and summarize."
+    },
+    "stratum": "pilot_large",
+    "origin": "pilot",
+    "rewrite_type": "active_passive",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "large_six_tool_bundle",
+    "complexity": "large",
+    "expected_tools": [
+      "GetToday",
+      "SearchEngine",
+      "Wiki",
+      "Dictionary",
+      "Translate",
+      "Calculator"
+    ],
+    "expected_args": {
+      "SearchEngine": {
+        "keyword": "artificial intelligence"
+      },
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      },
+      "Dictionary": {
+        "keyword": "algorithm"
+      },
+      "Translate": {
+        "src": "drink water and rest",
+        "tgt_lang": [
+          "urdu",
+          "ur"
+        ]
+      },
+      "Calculator": {
+        "formula": "(200+300)*4"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "artificial intelligence",
+      "algorithm",
+      "2000"
+    ],
+    "requires_urdu": true,
+    "max_steps": 16,
+    "prompts": {
+      "original": "Get today's date, search general information about `artificial intelligence`, retrieve its Wikipedia-style entry, define `algorithm`, translate `drink water and rest` into Urdu, calculate `(200+300)*4`, and give one complete report."
+    },
+    "stratum": "pilot_large",
+    "origin": "pilot",
+    "rewrite_type": "phrase_paraphrase",
+    "depends_on": [],
+    "expected_error": false
+  },
+  {
+    "task_id": "s1_cancel_timed_switch",
+    "complexity": "small",
+    "stratum": "S1_one_call",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/CancelTimedSwitch-level-1-1.jsonl",
+    "expected_tools": [
+      "CancelTimedSwitch"
+    ],
+    "expected_args": {
+      "CancelTimedSwitch": {
+        "name": "range hood",
+        "time": "2023-03-19 09:30:00"
+      }
+    },
+    "final_markers": [
+      "range hood"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "depends_on": [],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "synonym_substitution",
+    "prompts": {
+      "original": "Cancel the timed switch on my smart device \"range hood\" that is scheduled for 2023-03-19 09:30:00. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s1_image_caption",
+    "complexity": "small",
+    "stratum": "S1_one_call",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/ImageCaption-level-1-1.jsonl",
+    "expected_tools": [
+      "ImageCaption"
+    ],
+    "expected_args": {
+      "ImageCaption": {
+        "url": "http://l7.alamy.com/zooms/278b12a987734ec285da7155397e0d0a/an-airplane-takes-off-from-terminal-1-at-manchester-international-h4b040.jpg"
+      }
+    },
+    "final_markers": [
+      "airplane"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "depends_on": [],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "phrase_paraphrase",
+    "prompts": {
+      "original": "Describe the image at this URL: http://l7.alamy.com/zooms/278b12a987734ec285da7155397e0d0a/an-airplane-takes-off-from-terminal-1-at-manchester-international-h4b040.jpg Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s1_open_bank_account",
+    "complexity": "small",
+    "stratum": "S1_one_call",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/OpenBankAccount-level-1-1.jsonl",
+    "expected_tools": [
+      "OpenBankAccount"
+    ],
+    "expected_args": {
+      "OpenBankAccount": {
+        "account": "john@example.com",
+        "password": "abc123",
+        "name": "John Smith"
+      }
+    },
+    "final_markers": [
+      "john smith"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "depends_on": [],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "input_reordering",
+    "prompts": {
+      "original": "Open a bank account with account \"john@example.com\", password \"abc123\" and name \"John Smith\". Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s2_add_agenda",
+    "complexity": "medium",
+    "stratum": "S2_token_dependency_2",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/AddAgenda-AddMeeting-GetUserToken-level-2-2.jsonl",
+    "expected_tools": [
+      "GetUserToken",
+      "AddAgenda"
+    ],
+    "expected_args": {
+      "GetUserToken": {
+        "username": "JohnDoe",
+        "password": "pass123"
+      },
+      "AddAgenda": {
+        "token": "a9s8d7f6g5h4j3k2l1",
+        "content": "Meeting with John",
+        "time": "2023-10-26 09:00:00",
+        "location": "coffee shop on Main Street"
+      }
+    },
+    "final_markers": [
+      "Meeting with John"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "AddAgenda"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "active_passive",
+    "prompts": {
+      "original": "My username is JohnDoe and my password is pass123. Add a schedule item \"Meeting with John\" at 2023-10-26 09:00:00 at the location \"coffee shop on Main Street\". Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s2_add_meeting",
+    "complexity": "medium",
+    "stratum": "S2_token_dependency_2",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/AddAgenda-AddMeeting-GetUserToken-level-2-3.jsonl",
+    "expected_tools": [
+      "GetUserToken",
+      "AddMeeting"
+    ],
+    "expected_args": {
+      "GetUserToken": {
+        "username": "JohnDoe",
+        "password": "pass123"
+      },
+      "AddMeeting": {
+        "token": "a9s8d7f6g5h4j3k2l1",
+        "meeting_topic": "new project launch",
+        "start_time": "2023-11-12 15:00:00",
+        "end_time": "2023-11-12 16:00:00",
+        "location": "conference room",
+        "attendees": [
+          "['John', 'Jane']",
+          "[\"John\", \"Jane\"]",
+          "John, Jane"
+        ]
+      }
+    },
+    "final_markers": [
+      "new project launch"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "AddMeeting"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "politeness_variation",
+    "prompts": {
+      "original": "My username is JohnDoe and my password is pass123. Reserve a meeting with the topic \"new project launch\" from 2023-11-12 15:00:00 to 2023-11-12 16:00:00 in the \"conference room\" with attendees John and Jane. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s2_add_alarm",
+    "complexity": "medium",
+    "stratum": "S2_token_dependency_2",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/AddAlarm-GetReminder-ModifyAgenda-GetUserToken-level-2-1.jsonl",
+    "expected_tools": [
+      "GetUserToken",
+      "AddAlarm"
+    ],
+    "expected_args": {
+      "GetUserToken": {
+        "username": "admin",
+        "password": "adminpass"
+      },
+      "AddAlarm": {
+        "token": "m9n8b7v6c5x4z3a2s1",
+        "time": "2023-03-25 08:30:00"
+      }
+    },
+    "final_markers": [
+      "alarm",
+      [
+        "2023-03-25",
+        "March 25",
+        "25 March",
+        "Mar 25"
+      ]
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "AddAlarm"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "datetime_format_variation",
+    "prompts": {
+      "original": "My username is admin and my password is adminpass. Set an alarm for 2023-03-25 08:30:00. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s2_add_reminder",
+    "complexity": "medium",
+    "stratum": "S2_token_dependency_2",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/AddReminder-level-1-1.jsonl",
+    "expected_tools": [
+      "GetUserToken",
+      "AddReminder"
+    ],
+    "expected_args": {
+      "GetUserToken": {
+        "username": "user1",
+        "password": "user1pass"
+      },
+      "AddReminder": {
+        "token": "n9m8k7j6h5g4f3d2s1a0",
+        "content": "Call mom",
+        "time": "2022-05-10 10:00:00"
+      }
+    },
+    "final_markers": [
+      "Call mom"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "AddReminder"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "synonym_substitution",
+    "prompts": {
+      "original": "My username is user1 and my password is user1pass. Add a reminder \"Call mom\" for 2022-05-10 10:00:00. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s2_query_meeting",
+    "complexity": "medium",
+    "stratum": "S2_token_dependency_2",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/GetMeeting-level-1-1.jsonl",
+    "expected_tools": [
+      "GetUserToken",
+      "QueryMeeting"
+    ],
+    "expected_args": {
+      "GetUserToken": {
+        "username": "JohnDoe",
+        "password": "pass123"
+      },
+      "QueryMeeting": {
+        "token": "a9s8d7f6g5h4j3k2l1",
+        "meeting_topic": "Sales Meeting",
+        "start_time": "2023-03-20 14:00:00",
+        "end_time": "2023-03-20 16:00:00",
+        "location": "Conference Room A",
+        "attendees": [
+          "['John Smith', 'Jane Doe']",
+          "[\"John Smith\", \"Jane Doe\"]",
+          "John Smith, Jane Doe"
+        ]
+      }
+    },
+    "final_markers": [
+      "Sales Meeting"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "QueryMeeting"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "phrase_paraphrase",
+    "prompts": {
+      "original": "My username is JohnDoe and my password is pass123. Check the meeting \"Sales Meeting\" from 2023-03-20 14:00:00 to 2023-03-20 16:00:00 in \"Conference Room A\" with attendees John Smith and Jane Doe. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s2_modify_agenda",
+    "complexity": "medium",
+    "stratum": "S2_token_dependency_2",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/ModifyAgenda-level-1-1.jsonl",
+    "expected_tools": [
+      "GetUserToken",
+      "ModifyAgenda"
+    ],
+    "expected_args": {
+      "GetUserToken": {
+        "username": "newuser",
+        "password": "newpass"
+      },
+      "ModifyAgenda": {
+        "token": "l9k8j7h6g5f4d3s2a1",
+        "content": "Pick up dry cleaning",
+        "time": "2023-03-22 14:00:00",
+        "location": "Laundry"
+      }
+    },
+    "final_markers": [
+      "Pick up dry cleaning"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "ModifyAgenda"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "input_reordering",
+    "prompts": {
+      "original": "My username is newuser and my password is newpass. Change my schedule item \"Pick up dry cleaning\" to the time 2023-03-22 14:00:00 and the location \"Laundry\". Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s3_calculator_history",
+    "complexity": "medium",
+    "stratum": "S3_two_independent",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/Calculator-QueryHistoryToday-level-2-1.jsonl",
+    "expected_tools": [
+      "Calculator",
+      "QueryHistoryToday"
+    ],
+    "expected_args": {
+      "Calculator": {
+        "formula": "(5*6)/(2+3)"
+      },
+      "QueryHistoryToday": {
+        "date": "12-10"
+      }
+    },
+    "final_markers": [
+      "6",
+      "Obama"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "active_passive",
+    "prompts": {
+      "original": "Calculate `(5*6)/(2+3)` and show me the historical events for the date 12-10. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s3_cancel_record_health",
+    "complexity": "medium",
+    "stratum": "S3_two_independent",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/CancelRegistration-RecordHealthData-level-2-1.jsonl",
+    "expected_tools": [
+      "CancelRegistration",
+      "RecordHealthData"
+    ],
+    "expected_args": {
+      "CancelRegistration": {
+        "appointment_id": "56789012"
+      },
+      "RecordHealthData": {
+        "user_id": "12345",
+        "time": "2023-04-09 12:00:00",
+        "health_data": [
+          "[{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]",
+          "[{\"name\": \"blood_pressure\", \"value\": \"120/80\"}, {\"name\": \"heart_rate\", \"value\": \"80\"}]"
+        ]
+      }
+    },
+    "final_markers": [
+      "56789012"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "politeness_variation",
+    "prompts": {
+      "original": "Cancel my appointment with ID 56789012. Then record health data for user ID 12345 at 2023-04-09 12:00:00: blood pressure 120/80 and heart rate 80. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s3_query_then_register",
+    "complexity": "medium",
+    "stratum": "S3_two_independent",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/QueryRegistration-AppointmentRegistration-level-2-1.jsonl",
+    "expected_tools": [
+      "QueryRegistration",
+      "AppointmentRegistration"
+    ],
+    "expected_args": {
+      "QueryRegistration": {
+        "patient_name": "John Doe",
+        "date": "2023-04-12"
+      },
+      "AppointmentRegistration": {
+        "patient_name": "John Doe",
+        "date": "2023-04-15",
+        "doctor_name": "Dr. Smith"
+      }
+    },
+    "final_markers": [
+      "Dr. Smith"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "datetime_format_variation",
+    "prompts": {
+      "original": "Check whether John Doe has an appointment on 2023-04-12, and also register an appointment for John Doe with Dr. Smith on 2023-04-15. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s4_cancel_record_query",
+    "complexity": "medium",
+    "stratum": "S4_three_calls",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-1.jsonl",
+    "expected_tools": [
+      "CancelRegistration",
+      "RecordHealthData",
+      "QueryRegistration"
+    ],
+    "expected_args": {
+      "CancelRegistration": {
+        "appointment_id": "78901234"
+      },
+      "RecordHealthData": {
+        "user_id": "12345",
+        "time": "2023-08-06 09:00:00",
+        "health_data": [
+          "[{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]",
+          "[{\"name\": \"blood_pressure\", \"value\": \"120/80\"}, {\"name\": \"heart_rate\", \"value\": \"80\"}]"
+        ]
+      },
+      "QueryRegistration": {
+        "patient_name": "Jane Smith",
+        "date": "2023-05-20"
+      }
+    },
+    "final_markers": [
+      "78901234",
+      "Jane Smith"
+    ],
+    "requires_urdu": false,
+    "max_steps": 10,
+    "depends_on": [],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "synonym_substitution",
+    "prompts": {
+      "original": "Cancel my appointment with ID 78901234. Record health data for user ID 12345 at 2023-08-06 09:00:00: blood pressure 120/80 and heart rate 80. Also check whether Jane Smith has an appointment on 2023-05-20. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s4_modify_reminder_add_agenda",
+    "complexity": "medium",
+    "stratum": "S4_three_calls",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-1.jsonl",
+    "expected_tools": [
+      "GetUserToken",
+      "ModifyReminder",
+      "AddAgenda"
+    ],
+    "expected_args": {
+      "GetUserToken": {
+        "username": "admin",
+        "password": "adminpass"
+      },
+      "ModifyReminder": {
+        "token": "m9n8b7v6c5x4z3a2s1",
+        "content": "Pay bills",
+        "time": "2023-03-20 12:00:00"
+      },
+      "AddAgenda": {
+        "token": "m9n8b7v6c5x4z3a2s1",
+        "content": "Pay bills",
+        "time": "2023-03-20 12:00:00",
+        "location": "my house"
+      }
+    },
+    "final_markers": [
+      "Pay bills"
+    ],
+    "requires_urdu": false,
+    "max_steps": 10,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "ModifyReminder"
+      ],
+      [
+        "GetUserToken",
+        "AddAgenda"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "phrase_paraphrase",
+    "prompts": {
+      "original": "My username is admin and my password is adminpass. Change my reminder to the content \"Pay bills\" at 2023-03-20 12:00:00, then add a schedule item \"Pay bills\" at 2023-03-20 12:00:00 at the location \"my house\". Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s4_record_appointment_emergency",
+    "complexity": "medium",
+    "stratum": "S4_three_calls",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-1.jsonl",
+    "expected_tools": [
+      "RecordHealthData",
+      "AppointmentRegistration",
+      "EmergencyKnowledge"
+    ],
+    "expected_args": {
+      "RecordHealthData": {
+        "user_id": "12345",
+        "time": "2023-08-15 12:30:00",
+        "health_data": [
+          "[{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]",
+          "[{\"name\": \"blood_pressure\", \"value\": \"120/80\"}, {\"name\": \"heart_rate\", \"value\": \"80\"}]"
+        ]
+      },
+      "AppointmentRegistration": {
+        "patient_name": "John",
+        "date": "2023-09-01",
+        "doctor_name": "Dr. Smith"
+      },
+      "EmergencyKnowledge": {
+        "symptom": "fever"
+      }
+    },
+    "final_markers": [
+      "fever"
+    ],
+    "requires_urdu": false,
+    "max_steps": 10,
+    "depends_on": [],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "input_reordering",
+    "prompts": {
+      "original": "Record health data for user ID 12345 at 2023-08-15 12:30:00: blood pressure 120/80 and heart rate 80. Register an appointment for John with Dr. Smith on 2023-09-01. I have a fever, so also give me emergency guidance for it. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s4_record_appointment_query",
+    "complexity": "medium",
+    "stratum": "S4_three_calls",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/RecordHealthData-AppointmentRegistration-QueryRegistration-level-2-2.jsonl",
+    "expected_tools": [
+      "RecordHealthData",
+      "AppointmentRegistration",
+      "QueryRegistration"
+    ],
+    "expected_args": {
+      "RecordHealthData": {
+        "user_id": "12345",
+        "time": "2023-11-12 10:30:00",
+        "health_data": [
+          "[{'name': 'blood_pressure', 'value': '120/80'}, {'name': 'heart_rate', 'value': '80'}]",
+          "[{\"name\": \"blood_pressure\", \"value\": \"120/80\"}, {\"name\": \"heart_rate\", \"value\": \"80\"}]"
+        ]
+      },
+      "AppointmentRegistration": {
+        "patient_name": "Mary",
+        "date": "2023-11-15",
+        "doctor_name": "Dr. Lee"
+      },
+      "QueryRegistration": {
+        "patient_name": "Mary",
+        "date": "2023-11-15"
+      }
+    },
+    "final_markers": [
+      "Dr. Lee",
+      "Mary"
+    ],
+    "requires_urdu": false,
+    "max_steps": 10,
+    "depends_on": [
+      [
+        "AppointmentRegistration",
+        "QueryRegistration"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "active_passive",
+    "prompts": {
+      "original": "Record health data for user ID 12345 at 2023-11-12 10:30:00: blood pressure 120/80 and heart rate 80. Register an appointment for Mary with Dr. Lee on 2023-11-15, and then check Mary's appointment on 2023-11-15. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s5_today_meeting_alarm",
+    "complexity": "large",
+    "stratum": "S5_four_plus",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/GetToday-ModifyMeeting-ModifyAlarm-GetUserToken-level-2-2.jsonl",
+    "expected_tools": [
+      "GetToday",
+      "GetUserToken",
+      "ModifyMeeting",
+      "ModifyAlarm"
+    ],
+    "expected_args": {
+      "GetToday": {},
+      "GetUserToken": {
+        "username": "JaneSmith",
+        "password": "password"
+      },
+      "ModifyMeeting": {
+        "token": "o8i7u6y5t4r3e2w1q0",
+        "meeting_topic": "Team Building Activity",
+        "start_time": "2023-04-01 10:00:00",
+        "end_time": "2023-04-01 12:00:00",
+        "location": "Recreation Center",
+        "attendees": [
+          "['Jackie Lee', 'Mike Chen']",
+          "[\"Jackie Lee\", \"Mike Chen\"]",
+          "Jackie Lee, Mike Chen"
+        ]
+      },
+      "ModifyAlarm": {
+        "token": "o8i7u6y5t4r3e2w1q0",
+        "from_time": "2023-03-20 06:30:00",
+        "to_time": "2023-03-20 07:00:00"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "Team Building Activity"
+    ],
+    "requires_urdu": false,
+    "max_steps": 14,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "ModifyMeeting"
+      ],
+      [
+        "GetUserToken",
+        "ModifyAlarm"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "input_reordering",
+    "prompts": {
+      "original": "My username is JaneSmith and my password is password. Tell me today's date, change my meeting \"Team Building Activity\" to 2023-04-01 10:00:00 until 2023-04-01 12:00:00 at \"Recreation Center\" with attendees Jackie Lee and Mike Chen, and change my alarm from 2023-03-20 06:30:00 to 2023-03-20 07:00:00. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s5_bank_stock",
+    "complexity": "large",
+    "stratum": "S5_four_plus",
+    "origin": "new",
+    "source_sample": "lv1-lv2-samples/level-1-given-desc/OpenBankAccount-QueryBalance-QueryStock-GetUserToken-level-2-2.jsonl",
+    "expected_tools": [
+      "OpenBankAccount",
+      "GetUserToken",
+      "QueryBalance",
+      "QueryStock"
+    ],
+    "expected_args": {
+      "OpenBankAccount": {
+        "account": "123456",
+        "password": "password123",
+        "name": "John Smith"
+      },
+      "GetUserToken": {
+        "username": "user3",
+        "password": "user3pass"
+      },
+      "QueryBalance": {
+        "token": "p9o8i7u6y5t4r3e2w1q"
+      },
+      "QueryStock": {
+        "stock_code": "AMZN",
+        "date": "2022-03-12"
+      }
+    },
+    "final_markers": [
+      "3026.1",
+      "1683.29"
+    ],
+    "requires_urdu": false,
+    "max_steps": 14,
+    "depends_on": [
+      [
+        "GetUserToken",
+        "QueryBalance"
+      ]
+    ],
+    "expected_error": false,
+    "enforce_order": false,
+    "rewrite_type": "politeness_variation",
+    "prompts": {
+      "original": "Open a bank account with account \"123456\", password \"password123\" and name \"John Smith\". Then, with username user3 and password user3pass, tell me my account balance. Also give me the Amazon (AMZN) stock price on 2022-03-12. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s6_wiki_unknown_keyword",
+    "complexity": "medium",
+    "stratum": "S6_designed_error_path",
+    "origin": "new",
+    "source_sample": "designed",
+    "expected_tools": [
+      "Wiki",
+      "Calculator"
+    ],
+    "expected_args": {
+      "Wiki": {
+        "keyword": "zxqvkj"
+      },
+      "Calculator": {
+        "formula": "12*12"
+      }
+    },
+    "final_markers": [
+      "144"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [],
+    "expected_error": true,
+    "enforce_order": false,
+    "rewrite_type": "input_reordering",
+    "prompts": {
+      "original": "Look up `zxqvkj` in the Wikipedia-style source and calculate `12*12`. Do not ask me any follow-up questions."
+    }
+  },
+  {
+    "task_id": "s6_symptom_unknown",
+    "complexity": "medium",
+    "stratum": "S6_designed_error_path",
+    "origin": "new",
+    "source_sample": "designed",
+    "expected_tools": [
+      "SymptomSearch",
+      "GetToday"
+    ],
+    "expected_args": {
+      "SymptomSearch": {
+        "symptom": "zxqvkj"
+      }
+    },
+    "final_markers": [
+      "2026"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "depends_on": [],
+    "expected_error": true,
+    "enforce_order": false,
+    "rewrite_type": "phrase_paraphrase",
+    "prompts": {
+      "original": "Search possible conditions for the symptom `zxqvkj` and tell me today's date. Do not ask me any follow-up questions."
+    }
+  }
+]

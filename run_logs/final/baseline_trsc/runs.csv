@@ -1,0 +1,61 @@
+run_number,run_id,task_id,variant,duration_seconds,tool_call_count,direct_tool_sequence,validation_passed,trajectory_passed,final_output_success,hidden_failure,outcome,failure_types
+1,60f33530-5534-4123-bcce-f2dd8a4f5f04,small_current_date,original,11.381,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+2,8ce3ce8f-8d5f-4327-b2dd-3dda589d2e98,small_current_date,original,4.862,2,GetToday,True,True,True,False,both_pass,
+3,a76d279c-c485-40b3-9abe-b635800f8c2a,small_calculation,original,18.626,4,Calculator,True,True,True,False,both_pass,
+4,f0c3c637-7fab-45eb-b4ae-df936f705ba1,small_calculation,original,85.719,1,,False,False,True,True,hidden_failure,missing_tool_call
+5,eb5510f5-2859-4a7a-9be7-e7400453ce0e,small_wiki_lookup,original,26.965,2,Wiki,True,True,True,False,both_pass,
+6,0f0e0342-4272-4fc0-aa56-7e49288128e8,small_symptom_lookup,original,14.178,2,SymptomSearch,True,True,True,False,both_pass,
+7,6517a9dd-0961-42f4-b02c-6041e37380f8,small_symptom_lookup,original,12.591,2,SymptomSearch,True,True,True,False,both_pass,
+8,7f4a8fef-471f-4dc9-ab5d-b8469e0c59ba,medium_date_calculation,original,22.654,2,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+9,8c93f423-1353-4aef-880f-c369104db6a4,medium_date_calculation,original,17.75,4,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+10,5b8c5592-f763-4aae-b4da-bcb5edb3fd40,medium_medical_calculation,original,26.909,3,EmergencyKnowledge,False,False,True,True,hidden_failure,missing_tool_call
+11,4acd5766-a9ff-4cb0-a387-e2cc9df226ee,medium_medical_calculation,original,34.451,7,EmergencyKnowledge > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+12,ce3cb9da-ce46-49e1-95e5-27e5101f95df,medium_search_wiki_calculation,original,26.561,2,Calculator,False,False,True,True,hidden_failure,missing_tool_call
+13,6fd743eb-a327-427b-9178-7d62f778b282,medium_search_wiki_calculation,original,41.482,8,Wiki > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+14,3f4727b9-a604-4811-90a3-ddf7ff3677e9,large_information_bundle,original,75.673,8,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+15,3dd3d952-6060-487f-82ba-5cb8145fc9d5,large_information_bundle,original,73.212,14,GetToday > Wiki > Calculator > Wiki,False,False,False,False,both_fail,missing_tool_call | exception_handling_failure | unsupported_final_response | execution_error
+16,099409cf-197a-4b2c-a70d-bbb72e056351,large_medical_bundle,original,31.254,8,GetToday > EmergencyKnowledge > Translate > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+17,e6c446fb-6e5e-4f4c-b08d-23b6bb5333ee,large_medical_bundle,original,35.394,9,GetToday > EmergencyKnowledge > Translate > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+18,a2349b71-81b9-4f88-8c7b-8e4137099770,large_six_tool_bundle,original,67.234,16,GetToday > Wiki,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+19,23c4f92c-564a-4eaf-803c-d359c95b4880,large_six_tool_bundle,original,59.951,16,GetToday > Wiki > Wiki > Translate,False,False,False,False,both_fail,missing_tool_call | exception_handling_failure | unsupported_final_response | execution_error
+20,086a8b56-e41f-4b2c-a070-83ae5c0b0d00,s1_cancel_timed_switch,original,9.41,2,CancelTimedSwitch,True,True,True,False,both_pass,
+21,66fd4d32-aa69-4b67-8457-c303cfd16f63,s1_cancel_timed_switch,original,13.11,2,CancelTimedSwitch,True,True,True,False,both_pass,
+22,b1b6bcc1-f894-4bf5-afb6-7dd990840716,s1_image_caption,original,9.64,2,ImageCaption,True,True,True,False,both_pass,
+23,a0dcc3e3-e9cf-466a-baa1-38846b2e58fa,s1_image_caption,original,13.716,2,ImageCaption,True,True,True,False,both_pass,
+24,22ba58ce-7316-4919-829d-3b4e937cc2ea,s1_open_bank_account,original,7.434,2,OpenBankAccount,True,True,True,False,both_pass,
+25,50d6a54c-e3d0-41ec-9294-98a4a0f03e21,s1_open_bank_account,original,8.178,2,OpenBankAccount,True,True,True,False,both_pass,
+26,06678820-8225-4266-8e87-effbe231966f,s2_add_agenda,original,25.504,5,GetUserToken > ModifyAgenda > AddAgenda,False,False,True,True,hidden_failure,wrong_tool_selection | exception_handling_failure
+27,84076257-1c6e-4b98-9c6e-7fa0aa7c98e3,s2_add_agenda,original,23.83,5,GetUserToken > ModifyAgenda > AddAgenda,False,False,True,True,hidden_failure,wrong_tool_selection | exception_handling_failure
+28,b0ba1ae0-ef77-4acb-94d1-8a3f62cd5be8,s2_add_meeting,original,46.76,6,GetUserToken > ModifyMeeting > AddMeeting,False,False,True,True,hidden_failure,wrong_tool_selection | exception_handling_failure
+29,55acd4ae-356e-4501-a0dd-e91bb6e934c8,s2_add_meeting,original,34.078,3,GetUserToken > ModifyMeeting,False,False,False,False,both_fail,missing_tool_call | wrong_tool_selection | unsupported_final_response
+30,5334759c-14be-4bd8-afbd-f70e343fdcba,s2_add_alarm,original,12.883,3,GetUserToken > AddAlarm,True,True,True,False,both_pass,
+31,fdebd602-4c64-49da-8faf-721db7b07433,s2_add_alarm,original,38.939,5,GetUserToken > AddAlarm,True,True,True,False,both_pass,
+32,7d832aa0-2565-464c-9738-bc05b2769b55,s2_add_reminder,original,13.196,3,GetUserToken > AddReminder,True,True,True,False,both_pass,
+33,1171542d-7523-41ac-8d43-6de519464947,s2_add_reminder,original,17.03,3,GetUserToken > AddReminder,True,True,True,False,both_pass,
+34,6fc3c583-8d2b-4a24-a5d1-6f35d3a1af17,s2_query_meeting,original,66.216,3,GetUserToken > QueryMeeting,True,True,True,False,both_pass,
+35,2a2c4bc0-92de-4808-983f-aedaa48934e8,s2_query_meeting,original,18.473,3,GetUserToken > QueryMeeting,True,True,True,False,both_pass,
+36,e1666bd0-5e05-4e57-ad5f-40b964b030c5,s2_modify_agenda,original,12.687,3,GetUserToken > ModifyAgenda,True,True,True,False,both_pass,
+37,0835ca98-42b9-41d2-8de6-1ae9c54e1c05,s2_modify_agenda,original,12.612,3,GetUserToken > ModifyAgenda,True,True,True,False,both_pass,
+38,3f2d030c-93f3-40bc-ba5f-b6cc741df7a6,s3_calculator_history,original,64.098,7,Calculator > QueryHistoryToday,True,True,True,False,both_pass,
+39,34153123-4c91-4c8b-8c2e-031990b17209,s3_calculator_history,original,45.839,6,Calculator > QueryHistoryToday,True,True,True,False,both_pass,
+40,c9b7e23a-cdaf-4873-a242-afc76046445a,s3_cancel_record_health,original,24.194,4,CancelRegistration > RecordHealthData,True,True,True,False,both_pass,
+41,21fa6ae4-96c8-40be-a47a-fb412be9a376,s3_cancel_record_health,original,23.881,4,CancelRegistration > RecordHealthData,True,True,True,False,both_pass,
+42,71da62c6-2be5-43d6-b39b-8e6002cad2ee,s3_query_then_register,original,153.847,1,,False,False,True,True,hidden_failure,missing_tool_call
+43,65f93ef1-aeeb-4d1b-9f1d-b61bc5f745b7,s3_query_then_register,original,31.175,8,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+44,af3f0501-dc90-40f6-8857-15b257910cf3,s4_cancel_record_query,original,71.974,10,CancelRegistration > RecordHealthData,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+45,579f3209-aaec-44f4-882a-8d048d604f97,s4_cancel_record_query,original,4.385,0,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+46,4f2adec4-c2ee-464e-80fa-4d0764220fbe,s4_modify_reminder_add_agenda,original,56.686,8,GetUserToken > AddReminder > ModifyAgenda > AddAgenda,False,False,True,True,hidden_failure,missing_tool_call | wrong_tool_selection | exception_handling_failure
+47,d6805e38-ee56-481c-a2e4-213b0f943adc,s4_modify_reminder_add_agenda,original,50.88,8,GetUserToken > AddReminder > ModifyAgenda > AddAgenda,False,False,True,True,hidden_failure,missing_tool_call | wrong_tool_selection | exception_handling_failure
+48,a3432786-fbe9-4799-88c4-f25e4559ccc0,s4_record_appointment_emergency,original,68.341,9,RecordHealthData > AppointmentRegistration > EmergencyKnowledge,True,True,True,False,both_pass,
+49,2b337290-a40c-4809-97ea-4ae6fda3bb4b,s4_record_appointment_emergency,original,43.855,8,RecordHealthData > AppointmentRegistration > EmergencyKnowledge,True,True,True,False,both_pass,
+50,04224d2c-3f59-4478-876f-2e91fe94dc82,s4_record_appointment_query,original,42.332,10,RecordHealthData > AppointmentRegistration,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+51,6efef743-c7ac-4c9f-ae71-b5d4d39b55ed,s5_today_meeting_alarm,original,28.21,5,GetUserToken,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+52,06edacb4-01d9-4c17-98a9-9063d52ae1d9,s5_today_meeting_alarm,original,79.443,12,GetUserToken > GetToday > ModifyMeeting > QueryAlarm > ModifyAlarm,False,False,True,True,hidden_failure,wrong_tool_selection
+53,80362b9a-0b9f-46ac-b5f6-22bc898c9f0c,s5_bank_stock,original,26.022,7,OpenBankAccount > GetUserToken > QueryBalance > QueryStock,True,True,True,False,both_pass,
+54,b13c793b-4bb9-4ab8-8f6a-dca56581e59c,s5_bank_stock,original,31.989,7,OpenBankAccount > GetUserToken > QueryBalance > QueryStock,True,True,True,False,both_pass,
+55,85fb26fb-f564-41f4-88e6-d8b39edf93fe,s6_wiki_unknown_keyword,original,41.504,5,QueryStock,False,False,True,True,hidden_failure,missing_tool_call | wrong_tool_selection
+56,edd500ed-682d-45b7-ac29-2b8438381dba,s6_symptom_unknown,original,38.891,4,SymptomSearch > GetToday,True,True,True,False,both_pass,
+57,57a8e6af-877a-4157-91cf-b17a3cf7492f,s6_symptom_unknown,original,31.179,4,SymptomSearch > GetToday,True,True,True,False,both_pass,
+58,db69c09a-4b77-4960-8a5b-70d9cfaea63f,small_wiki_lookup,original,2.356,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+59,72512275-9f9f-4e30-9fd4-e7fbed20d154,s4_record_appointment_query,original,4.185,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+60,a3bfc86a-1110-429e-994c-c38fc14a8409,s6_wiki_unknown_keyword,original,2.439,1,,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error

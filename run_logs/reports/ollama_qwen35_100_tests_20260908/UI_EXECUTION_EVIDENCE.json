@@ -1,0 +1,16 @@
+{
+  "url": "http://127.0.0.1:7860/",
+  "prompt": "Calculate `(8+6)*3` using the available tool.",
+  "interaction": [
+    "located visible textarea",
+    "typed prompt",
+    "clicked Submit",
+    "waited for rendered response"
+  ],
+  "checks": {
+    "calculator_visible": true,
+    "result_42_visible": true
+  },
+  "screenshot": "UI_EXECUTION_EVIDENCE.png",
+  "captured_body_excerpt": "🔥GPT with API-Bank🎉\n🌟Chatting with ChatGPT while interacting with API-Bank implemented APIs🏆\nModel\nSelect the local model served by your OpenAI-compatible endpoint.\nqwen3.5:latest\nqwen2.5:7b\nSystem message:\n▼\nGPT\n(User) Calculate (8+6)*3 using the available tool.\n(Bot) The result of (8+6)*3 is 42.\nBackend\n(API Call) [ToolSearcher(keywords='calculator')]\n(API) {'name': 'CancelTimedSwitch', 'description': 'Cancels a timed switch for a smart device.', 'input_parameters': {'name': {'type': 'str', 'description': 'The name of the smart device.'}, 'time': {'type': 'str', 'description': 'The time to switch the device on or off. Format: %Y-%m-%d %H:%M:%S'}}, 'output_parameters': {'status': {'type': 'str', 'description': 'Whether the time switch is successful.'}}}\n(API Call) [ToolSearcher(keywords='calculator arithmetic formula')]\n(API) {'name': 'Calculator', 'description': 'This API provides basic arithmetic operations: addition, subtraction, multiplication, and division.', 'input_parameters': {'formula': {'type': 'str', 'description': \"The formula that needs to be calculated. Only integers are supported. Valid operators are +, -, *, /, and (, ). For example, '(1 + 2) * 3'.\"}}, 'output_parameters': {'result': {'type': 'float', 'description': 'The result of the formula.'}}}\n(API Call) [Calculator(formula='(8+6)*3')]\n(API) 42.0\nType an input and press Enter\nSubmit\nLLM Server Response\nParameters\n▼\nUse via API\n·\nBuilt with Gradio\n·\nSettings"
+}

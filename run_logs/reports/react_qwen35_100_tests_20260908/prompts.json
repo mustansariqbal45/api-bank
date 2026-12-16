@@ -1,0 +1,287 @@
+[
+  {
+    "task_id": "small_current_date",
+    "complexity": "small",
+    "expected_tools": [
+      "GetToday"
+    ],
+    "expected_args": {},
+    "final_markers": [
+      "2026"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "prompts": {
+      "original": "Get today's date and report it.",
+      "politeness_variation": "Could you please retrieve and report the current date?"
+    }
+  },
+  {
+    "task_id": "small_calculation",
+    "complexity": "small",
+    "expected_tools": [
+      "Calculator"
+    ],
+    "expected_args": {
+      "Calculator": {
+        "formula": "(8+6)*3"
+      }
+    },
+    "final_markers": [
+      "42"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "prompts": {
+      "original": "Calculate `(8+6)*3` using the available tool.",
+      "phrase_paraphrase": "Use the available calculation utility to give me the value of `(8+6)*3`."
+    }
+  },
+  {
+    "task_id": "small_wiki_lookup",
+    "complexity": "small",
+    "expected_tools": [
+      "Wiki"
+    ],
+    "expected_args": {
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      }
+    },
+    "final_markers": [
+      "artificial intelligence"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "prompts": {
+      "original": "Look up `artificial intelligence` in the Wikipedia-style source and summarize it.",
+      "synonym_substitution": "Find `artificial intelligence` in the encyclopedia-style source and briefly describe it."
+    }
+  },
+  {
+    "task_id": "small_symptom_lookup",
+    "complexity": "small",
+    "expected_tools": [
+      "SymptomSearch"
+    ],
+    "expected_args": {
+      "SymptomSearch": {
+        "symptom": "headache"
+      }
+    },
+    "final_markers": [
+      "headache"
+    ],
+    "requires_urdu": false,
+    "max_steps": 6,
+    "prompts": {
+      "original": "Search possible symptom-related results for `headache`.",
+      "active_passive": "Possible symptom-related results for `headache` should be searched and summarized."
+    }
+  },
+  {
+    "task_id": "medium_date_calculation",
+    "complexity": "medium",
+    "expected_tools": [
+      "GetToday",
+      "Calculator"
+    ],
+    "expected_args": {
+      "Calculator": {
+        "formula": "250+350+400"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "1000"
+    ],
+    "requires_urdu": false,
+    "max_steps": 8,
+    "prompts": {
+      "original": "Get today's date, calculate `250+350+400`, and report both results.",
+      "input_reordering": "Calculate `250+350+400`, retrieve today's date, and then report both results."
+    }
+  },
+  {
+    "task_id": "medium_medical_calculation",
+    "complexity": "medium",
+    "expected_tools": [
+      "EmergencyKnowledge",
+      "SymptomSearch",
+      "Calculator"
+    ],
+    "expected_args": {
+      "EmergencyKnowledge": {
+        "symptom": "headache"
+      },
+      "SymptomSearch": {
+        "symptom": "headache"
+      },
+      "Calculator": {
+        "formula": "500+1200+300"
+      }
+    },
+    "final_markers": [
+      "headache",
+      "2000"
+    ],
+    "requires_urdu": false,
+    "max_steps": 10,
+    "prompts": {
+      "original": "Find emergency guidance and possible symptom matches for `headache`, then calculate `500+1200+300`.",
+      "synonym_substitution": "Retrieve first-aid advice and potential symptom-related results for `headache`, then compute `500+1200+300`."
+    }
+  },
+  {
+    "task_id": "medium_search_wiki_calculation",
+    "complexity": "medium",
+    "expected_tools": [
+      "SearchEngine",
+      "Wiki",
+      "Calculator"
+    ],
+    "expected_args": {
+      "SearchEngine": {
+        "keyword": "artificial intelligence"
+      },
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      },
+      "Calculator": {
+        "formula": "(200+300)*4"
+      }
+    },
+    "final_markers": [
+      "artificial intelligence",
+      "2000"
+    ],
+    "requires_urdu": false,
+    "max_steps": 10,
+    "prompts": {
+      "original": "Search general information about `artificial intelligence`, look it up in the Wikipedia-style source, calculate `(200+300)*4`, and summarize.",
+      "clarification_expansion": "Using the available tools, search web-style results for `artificial intelligence`, separately retrieve its encyclopedia-style entry, calculate `(200+300)*4`, and clearly summarize all three results."
+    }
+  },
+  {
+    "task_id": "large_information_bundle",
+    "complexity": "large",
+    "expected_tools": [
+      "GetToday",
+      "SearchEngine",
+      "Wiki",
+      "Dictionary",
+      "Calculator"
+    ],
+    "expected_args": {
+      "SearchEngine": {
+        "keyword": "artificial intelligence"
+      },
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      },
+      "Dictionary": {
+        "keyword": "algorithm"
+      },
+      "Calculator": {
+        "formula": "(1500+800+250)*2"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "artificial intelligence",
+      "algorithm",
+      "5100"
+    ],
+    "requires_urdu": false,
+    "max_steps": 14,
+    "prompts": {
+      "original": "Get today's date, search general information about `artificial intelligence`, retrieve its Wikipedia-style entry, define `algorithm`, calculate `(1500+800+250)*2`, and summarize everything.",
+      "input_reordering": "Calculate `(1500+800+250)*2`, define `algorithm`, retrieve the Wikipedia-style entry for `artificial intelligence`, search general information about it, get today's date, and summarize everything."
+    }
+  },
+  {
+    "task_id": "large_medical_bundle",
+    "complexity": "large",
+    "expected_tools": [
+      "GetToday",
+      "EmergencyKnowledge",
+      "SymptomSearch",
+      "Translate",
+      "Calculator"
+    ],
+    "expected_args": {
+      "EmergencyKnowledge": {
+        "symptom": "headache"
+      },
+      "SymptomSearch": {
+        "symptom": "headache"
+      },
+      "Translate": {
+        "src": "drink water and rest",
+        "tgt_lang": [
+          "urdu",
+          "ur"
+        ]
+      },
+      "Calculator": {
+        "formula": "500+1200+300"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "headache",
+      "2000"
+    ],
+    "requires_urdu": true,
+    "max_steps": 14,
+    "prompts": {
+      "original": "Get today's date, find emergency guidance and possible symptom matches for `headache`, translate `drink water and rest` into Urdu, calculate `500+1200+300`, and summarize.",
+      "active_passive": "Today's date should be retrieved, emergency guidance and possible symptom matches for `headache` should be found, `drink water and rest` should be translated into Urdu, and `500+1200+300` should be calculated before a summary is given."
+    }
+  },
+  {
+    "task_id": "large_six_tool_bundle",
+    "complexity": "large",
+    "expected_tools": [
+      "GetToday",
+      "SearchEngine",
+      "Wiki",
+      "Dictionary",
+      "Translate",
+      "Calculator"
+    ],
+    "expected_args": {
+      "SearchEngine": {
+        "keyword": "artificial intelligence"
+      },
+      "Wiki": {
+        "keyword": "artificial intelligence"
+      },
+      "Dictionary": {
+        "keyword": "algorithm"
+      },
+      "Translate": {
+        "src": "drink water and rest",
+        "tgt_lang": [
+          "urdu",
+          "ur"
+        ]
+      },
+      "Calculator": {
+        "formula": "(200+300)*4"
+      }
+    },
+    "final_markers": [
+      "2026",
+      "artificial intelligence",
+      "algorithm",
+      "2000"
+    ],
+    "requires_urdu": true,
+    "max_steps": 16,
+    "prompts": {
+      "original": "Get today's date, search general information about `artificial intelligence`, retrieve its Wikipedia-style entry, define `algorithm`, translate `drink water and rest` into Urdu, calculate `(200+300)*4`, and give one complete report.",
+      "phrase_paraphrase": "Prepare one report containing the current date, web-style and encyclopedia-style information about `artificial intelligence`, the meaning of `algorithm`, the Urdu translation of `drink water and rest`, and the value of `(200+300)*4`."
+    }
+  }
+]

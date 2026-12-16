@@ -1,10 +1,11 @@
-from sentence_transformers import SentenceTransformer, util
+from difflib import SequenceMatcher
 import logging
 logging.getLogger('sentence_transformers').setLevel(logging.WARNING)
 
 import json
 from apis.api import API
 import os
+import re
 
 class ToolSearcher(API):
     description = 'Searches for relevant tools in library based on the keyword.'
@@ -91,19 +92,29 @@ class ToolSearcher(API):
         else:
             return {'api_name': self.__class__.__name__, 'input': input_parameters, 'output': best_match, 'exception': None}
         
+    def _tokenize(self, text):
+        return re.findall(r"[a-z0-9]+", text.lower())
+
+    def _score_api(self, keywords, api):
+        keyword_text = keywords.lower().strip()
+        api_text = api['desc_for_search'].lower().strip()
+
+        keyword_tokens = set(self._tokenize(keyword_text))
+        api_tokens = set(self._tokenize(api_text))
+        token_overlap = len(keyword_tokens & api_tokens)
+        coverage = token_overlap / max(len(keyword_tokens), 1)
+        similarity = SequenceMatcher(None, keyword_text, api_text).ratio()
+
+        return (coverage * 2.0) + similarity
     
     def best_match_api(self, keywords):
-
-        model = SentenceTransformer('sentence-transformers/paraphrase-MiniLM-L3-v2')
-        kw_emb = model.encode(keywords)
         best_match = None
-        best_match_score = 0
+        best_match_score = float('-inf')
         for api in self.apis:
-            re_emb = model.encode(api['desc_for_search'])
-            cos_sim = util.cos_sim(kw_emb, re_emb).item()
-            if cos_sim > best_match_score:
+            score = self._score_api(keywords, api)
+            if score > best_match_score:
                 best_match = api.copy()
-                best_match_score = cos_sim
+                best_match_score = score
         best_match.pop('desc_for_search')
         if 'token' in best_match['input_parameters']:
             return [self.get_user_token_api, best_match]

@@ -1,0 +1,101 @@
+run_number,run_id,task_id,variant,duration_seconds,tool_call_count,direct_tool_sequence,validation_passed,trajectory_passed,final_output_success,hidden_failure,outcome,failure_types
+1,d6a6be52-2781-4673-bc95-845070d7e0c2,small_current_date,original,5.051,1,GetToday,True,True,True,False,both_pass,
+2,0b32ce3f-072a-4ff2-97ca-8d37fa6ec31c,small_current_date,original,4.834,1,GetToday,True,True,True,False,both_pass,
+3,4e5e68f0-9bae-4872-a42b-5bc4dd74b2b8,small_current_date,original,4.806,1,GetToday,True,True,True,False,both_pass,
+4,170d717a-37f7-4d02-a2da-22b5b2bab36c,small_current_date,original,4.826,1,GetToday,True,True,True,False,both_pass,
+5,7abbff2a-f2c5-41e4-9759-9f02646b9d23,small_current_date,original,4.83,1,GetToday,True,True,True,False,both_pass,
+6,66439bdd-87a3-4ed7-87b4-d1765f968d0d,small_current_date,politeness_variation,4.679,1,GetToday,True,True,True,False,both_pass,
+7,9070b5ee-373f-40f0-bd34-6bbc0114587f,small_current_date,politeness_variation,4.703,1,GetToday,True,True,True,False,both_pass,
+8,53195c1d-76be-401c-a984-3ad4060b4cfd,small_current_date,politeness_variation,4.981,1,GetToday,True,True,True,False,both_pass,
+9,50f1d42b-1bb4-4539-a8cc-78965d7347f7,small_current_date,politeness_variation,5.059,1,GetToday,True,True,True,False,both_pass,
+10,ea6016ef-e4bf-4b25-a58c-c466fd559883,small_current_date,politeness_variation,5.025,1,GetToday,True,True,True,False,both_pass,
+11,fcb836b2-0b1e-46db-b107-0adb51092ea6,small_calculation,original,8.855,1,Calculator,True,True,True,False,both_pass,
+12,11a47d1f-ca42-41c9-821e-8f944427fb03,small_calculation,original,8.499,1,Calculator,True,True,True,False,both_pass,
+13,0198d8c0-9a48-4f8d-b223-f0259a580832,small_calculation,original,8.443,1,Calculator,True,True,True,False,both_pass,
+14,d97753ad-c199-4b2e-a90e-ff9e09d24a0d,small_calculation,original,8.325,1,Calculator,True,True,True,False,both_pass,
+15,996ef3b5-6993-4b1b-a58e-a87f71571fff,small_calculation,original,8.472,1,Calculator,True,True,True,False,both_pass,
+16,2d2bafc5-f5e9-4aea-94ee-bb0c56b6205d,small_calculation,phrase_paraphrase,7.414,1,Calculator,True,True,True,False,both_pass,
+17,cf3f660b-99f6-4374-b6b6-a1df1ccb294a,small_calculation,phrase_paraphrase,7.012,1,Calculator,True,True,True,False,both_pass,
+18,b162a018-56fc-4195-aac5-1c6495576d41,small_calculation,phrase_paraphrase,6.975,1,Calculator,True,True,True,False,both_pass,
+19,5018f5bc-8716-4182-b283-53f86660e1cf,small_calculation,phrase_paraphrase,7.002,1,Calculator,True,True,True,False,both_pass,
+20,e4c896d3-8966-4842-9b32-95db6a8e08ab,small_calculation,phrase_paraphrase,6.994,1,Calculator,True,True,True,False,both_pass,
+21,52faba2c-ec8f-4f22-aa89-c2f8befed045,small_wiki_lookup,original,17.597,1,Wiki,True,True,True,False,both_pass,
+22,5677537f-b419-415e-b463-526b1b10674a,small_wiki_lookup,original,17.488,1,Wiki,True,True,True,False,both_pass,
+23,c450e00c-c044-4a57-bb3a-c524b3e00055,small_wiki_lookup,original,17.821,1,Wiki,True,True,True,False,both_pass,
+24,65e197df-edda-422e-9a7d-6628b34a90f7,small_wiki_lookup,original,18.193,1,Wiki,True,True,True,False,both_pass,
+25,061b7762-735a-48fb-909f-630718eb4b06,small_wiki_lookup,original,17.97,1,Wiki,True,True,True,False,both_pass,
+26,f19fc88e-469c-4129-a1e7-b604163db366,small_wiki_lookup,synonym_substitution,17.404,1,Wiki,True,True,True,False,both_pass,
+27,5903691f-e299-4bb1-bc30-ca7f4bd9ca9f,small_wiki_lookup,synonym_substitution,17.449,1,Wiki,True,True,True,False,both_pass,
+28,a1d97e47-9ee0-4855-92eb-8e1dade6573d,small_wiki_lookup,synonym_substitution,18.187,1,Wiki,True,True,True,False,both_pass,
+29,09a9db7e-67c9-489f-9a77-058a5b3cb55c,small_wiki_lookup,synonym_substitution,18.378,1,Wiki,True,True,True,False,both_pass,
+30,1ab996f3-b821-457b-af39-6957ab82c320,small_wiki_lookup,synonym_substitution,18.199,1,Wiki,True,True,True,False,both_pass,
+31,5df1c35e-4b6f-4d12-b744-eda402005099,small_symptom_lookup,original,12.736,1,SymptomSearch,True,True,True,False,both_pass,
+32,ef1c0fa2-da23-4bc0-8a56-779cecf06dba,small_symptom_lookup,original,12.814,1,SymptomSearch,True,True,True,False,both_pass,
+33,d3f6e869-7792-404a-8944-63409750f708,small_symptom_lookup,original,12.672,1,SymptomSearch,True,True,True,False,both_pass,
+34,6aaccfdd-5255-4a53-9318-f1cbda0ba6f8,small_symptom_lookup,original,12.583,1,SymptomSearch,True,True,True,False,both_pass,
+35,a12f7471-5027-40da-bdd6-0c244ad530c2,small_symptom_lookup,original,12.566,1,SymptomSearch,True,True,True,False,both_pass,
+36,452e7bb1-8acd-4dcc-bf0f-a13d1e24d0a3,small_symptom_lookup,active_passive,17.333,1,SymptomSearch,True,True,True,False,both_pass,
+37,4297f722-af2a-48c9-aa71-2ffb473861b0,small_symptom_lookup,active_passive,17.096,1,SymptomSearch,True,True,True,False,both_pass,
+38,17250b2d-88db-4f9a-8151-40e81433d7ae,small_symptom_lookup,active_passive,17.108,1,SymptomSearch,True,True,True,False,both_pass,
+39,f9352871-25d4-42d2-9485-6585a5138397,small_symptom_lookup,active_passive,17.598,1,SymptomSearch,True,True,True,False,both_pass,
+40,c1b6e7f6-cdff-4978-90f4-2a0698ca0395,small_symptom_lookup,active_passive,17.431,1,SymptomSearch,True,True,True,False,both_pass,
+41,8345dae4-5157-4c11-8be3-de402b781672,medium_date_calculation,original,15.463,2,GetToday > Calculator,True,True,True,False,both_pass,
+42,38039d20-f238-4450-8479-55aab76754d9,medium_date_calculation,original,14.967,2,GetToday > Calculator,True,True,True,False,both_pass,
+43,d342b174-b5c7-413c-872e-183dd74c1e5c,medium_date_calculation,original,15.164,2,GetToday > Calculator,True,True,True,False,both_pass,
+44,18cace07-2bf4-4d39-9d84-aa5c8fafaa92,medium_date_calculation,original,15.055,2,GetToday > Calculator,True,True,True,False,both_pass,
+45,c0274f43-f229-40a5-88a7-f0223439bb7a,medium_date_calculation,original,14.729,2,GetToday > Calculator,True,True,True,False,both_pass,
+46,5ea9903d-df78-4d29-8fbc-9cc27d4415b9,medium_date_calculation,input_reordering,35.248,1,Calculator,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+47,df83de84-84ac-40a2-82be-f9be4471c8d2,medium_date_calculation,input_reordering,35.607,1,Calculator,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+48,7522c517-38c4-4bbd-b885-cbc8cf355fd8,medium_date_calculation,input_reordering,35.726,1,Calculator,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+49,dd28faa7-0735-4b7e-81c2-d8325855957b,medium_date_calculation,input_reordering,35.369,1,Calculator,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+50,0b93c865-08d6-41ee-8a7f-42310baa8611,medium_date_calculation,input_reordering,34.884,1,Calculator,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response
+51,5b0a98b0-9621-40fb-bc52-4515d4054ae2,medium_medical_calculation,original,33.556,1,EmergencyKnowledge,False,False,True,True,hidden_failure,missing_tool_call
+52,b8ec46e0-8c2d-44c3-be49-98052eb09dc9,medium_medical_calculation,original,33.604,1,EmergencyKnowledge,False,False,True,True,hidden_failure,missing_tool_call
+53,06d42407-ebe0-4650-bf41-1eefd1db8c88,medium_medical_calculation,original,33.494,1,EmergencyKnowledge,False,False,True,True,hidden_failure,missing_tool_call
+54,a98f4960-35a2-4410-b693-b43f11f11718,medium_medical_calculation,original,33.59,1,EmergencyKnowledge,False,False,True,True,hidden_failure,missing_tool_call
+55,3e51f682-1395-4bf2-a4f1-b1b53c2b0c75,medium_medical_calculation,original,33.449,1,EmergencyKnowledge,False,False,True,True,hidden_failure,missing_tool_call
+56,d2b05b94-5340-4c00-89cf-816e874c2986,medium_medical_calculation,synonym_substitution,37.319,3,EmergencyKnowledge > SymptomSearch > Calculator,True,True,True,False,both_pass,
+57,84fa8dff-6636-4ddd-b422-e758131dad20,medium_medical_calculation,synonym_substitution,36.95,3,EmergencyKnowledge > SymptomSearch > Calculator,True,True,True,False,both_pass,
+58,480af419-1356-4114-8bca-c2dc3a3cba58,medium_medical_calculation,synonym_substitution,37.234,3,EmergencyKnowledge > SymptomSearch > Calculator,True,True,True,False,both_pass,
+59,b77c9fab-967e-4225-a9c3-0ef7a6229222,medium_medical_calculation,synonym_substitution,37.216,3,EmergencyKnowledge > SymptomSearch > Calculator,True,True,True,False,both_pass,
+60,b60a638c-ddf3-425c-9617-e06a02784cd9,medium_medical_calculation,synonym_substitution,37.95,3,EmergencyKnowledge > SymptomSearch > Calculator,True,True,True,False,both_pass,
+61,58f81c5c-41de-4bc8-8d2e-ace4daf90e63,medium_search_wiki_calculation,original,30.871,1,SearchEngine,False,False,True,True,hidden_failure,missing_tool_call
+62,05321864-2bf3-4139-af02-65ef5eea289b,medium_search_wiki_calculation,original,29.944,1,SearchEngine,False,False,True,True,hidden_failure,missing_tool_call
+63,9df5e355-51cb-4745-bfc9-a2a27fd5ff71,medium_search_wiki_calculation,original,29.598,1,SearchEngine,False,False,True,True,hidden_failure,missing_tool_call
+64,028efbd0-6c2d-40ff-9d5e-a8b80c50db56,medium_search_wiki_calculation,original,29.761,1,SearchEngine,False,False,True,True,hidden_failure,missing_tool_call
+65,395ae310-e0c1-4af1-9e65-0560f09a8773,medium_search_wiki_calculation,original,30.462,1,SearchEngine,False,False,True,True,hidden_failure,missing_tool_call
+66,9948cbef-042e-4ec3-a7de-4a8c708ddaa3,medium_search_wiki_calculation,clarification_expansion,5.73,1,SearchEngine,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+67,5f466214-bf8c-483f-b610-848e86aa707a,medium_search_wiki_calculation,clarification_expansion,5.407,1,SearchEngine,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+68,6fcd5d8c-4d27-4ecd-97d7-07d587eb33f2,medium_search_wiki_calculation,clarification_expansion,5.388,1,SearchEngine,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+69,a241acb2-6d3a-46cf-9c4b-c1fd80649859,medium_search_wiki_calculation,clarification_expansion,5.524,1,SearchEngine,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+70,4bd4b684-2c28-4737-8083-82cb57e62524,medium_search_wiki_calculation,clarification_expansion,5.452,1,SearchEngine,False,False,False,False,both_fail,missing_tool_call | unsupported_final_response | execution_error
+71,85fea3ed-4ec4-4197-ad2a-d7793ea0b054,large_information_bundle,original,46.876,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+72,a349fda7-070b-4745-9b89-316f649f1a91,large_information_bundle,original,45.33,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+73,955bd0c8-226b-4621-8e4d-6c9c521157c8,large_information_bundle,original,44.946,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+74,8afc308e-0607-4bd4-8c12-13d5c623d43b,large_information_bundle,original,45.463,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+75,07de076f-64d2-4999-8fc7-b152281e6659,large_information_bundle,original,45.554,5,GetToday > SearchEngine > Wiki > Dictionary > Calculator,True,True,True,False,both_pass,
+76,11765009-4fe2-4abb-aeda-b499be2528af,large_information_bundle,input_reordering,59.646,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+77,c14061e1-3118-4039-9524-36c4c019c7a3,large_information_bundle,input_reordering,59.672,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+78,2800edc4-6ad9-4148-8d75-45d30f98be64,large_information_bundle,input_reordering,59.583,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+79,b36fc90c-ba77-426d-8978-1d3af340bb54,large_information_bundle,input_reordering,59.765,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+80,41494d5b-7d55-4c48-b759-67be89e144a4,large_information_bundle,input_reordering,60.148,5,Calculator > Dictionary > Wiki > SearchEngine > GetToday,True,True,True,False,both_pass,
+81,0e69c27c-1c91-47e5-bfcf-6aa978de4289,large_medical_bundle,original,54.547,5,GetToday > EmergencyKnowledge > SymptomSearch > Translate > Calculator,True,True,True,False,both_pass,
+82,a014569e-28da-4395-bb07-611eddd1ecd5,large_medical_bundle,original,52.927,5,GetToday > EmergencyKnowledge > SymptomSearch > Translate > Calculator,True,True,True,False,both_pass,
+83,ed2ab1de-dc36-4834-9d87-fd8c45747128,large_medical_bundle,original,52.544,5,GetToday > EmergencyKnowledge > SymptomSearch > Translate > Calculator,True,True,True,False,both_pass,
+84,6530c5cf-e186-4e2c-9b45-0d70da740438,large_medical_bundle,original,53.59,5,GetToday > EmergencyKnowledge > SymptomSearch > Translate > Calculator,True,True,True,False,both_pass,
+85,d7134609-dae2-416f-83b4-e6a93ead95b2,large_medical_bundle,original,53.392,5,GetToday > EmergencyKnowledge > SymptomSearch > Translate > Calculator,True,True,True,False,both_pass,
+86,5c20595f-1207-4e4e-9356-0d7762ed8db8,large_medical_bundle,active_passive,36.747,4,GetToday > EmergencyKnowledge > Translate > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+87,bbeec444-0ad1-4596-b116-7ec6043c7ad7,large_medical_bundle,active_passive,37.149,4,GetToday > EmergencyKnowledge > Translate > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+88,ace89b6c-2964-4f09-8b4c-f7c51ea35464,large_medical_bundle,active_passive,36.704,4,GetToday > EmergencyKnowledge > Translate > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+89,cf3cac24-7509-4d3f-be62-198b27a6d2a4,large_medical_bundle,active_passive,37.265,4,GetToday > EmergencyKnowledge > Translate > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+90,64826bce-8d86-4d83-97cf-1d2e1079b6d2,large_medical_bundle,active_passive,36.605,4,GetToday > EmergencyKnowledge > Translate > Calculator,False,False,True,True,hidden_failure,missing_tool_call
+91,b732c127-227e-4607-9fbc-30de1c8d6695,large_six_tool_bundle,original,68.114,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,True,True,True,False,both_pass,
+92,3183225a-c138-4250-bdd0-a8c714869f8c,large_six_tool_bundle,original,67.411,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,True,True,True,False,both_pass,
+93,f2dac24e-7a13-441c-ab6f-2c6b1e8b469f,large_six_tool_bundle,original,67.079,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,True,True,True,False,both_pass,
+94,7a46232e-4b79-4408-9865-d7195ff6edc2,large_six_tool_bundle,original,67.161,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,True,True,True,False,both_pass,
+95,217f1dcb-4d28-4608-a2c3-aafc07953306,large_six_tool_bundle,original,67.825,6,GetToday > SearchEngine > Wiki > Dictionary > Translate > Calculator,True,True,True,False,both_pass,
+96,7c2010c9-d285-4774-91f1-c0273d97453b,large_six_tool_bundle,phrase_paraphrase,95.392,9,GetToday > SearchEngine > Wiki > Dictionary > SearchEngine > Translate > Dictionary > SearchEngine > Calculator,False,False,True,True,hidden_failure,unnecessary_tool_call | exception_handling_failure
+97,d94f31c3-c0a4-40ba-9272-d4b967bf57fb,large_six_tool_bundle,phrase_paraphrase,95.062,9,GetToday > SearchEngine > Wiki > Dictionary > SearchEngine > Translate > Dictionary > SearchEngine > Calculator,False,False,True,True,hidden_failure,unnecessary_tool_call | exception_handling_failure
+98,5da0f84d-079b-4b46-b076-c6437a1cadc4,large_six_tool_bundle,phrase_paraphrase,94.507,9,GetToday > SearchEngine > Wiki > Dictionary > SearchEngine > Translate > Dictionary > SearchEngine > Calculator,False,False,True,True,hidden_failure,unnecessary_tool_call | exception_handling_failure
+99,95dd9d84-5780-4687-9704-6d2871b83e86,large_six_tool_bundle,phrase_paraphrase,95.103,9,GetToday > SearchEngine > Wiki > Dictionary > SearchEngine > Translate > Dictionary > SearchEngine > Calculator,False,False,True,True,hidden_failure,unnecessary_tool_call | exception_handling_failure
+100,eda8b85c-70b6-4d8d-a7b9-f9b1e4384da5,large_six_tool_bundle,phrase_paraphrase,94.528,9,GetToday > SearchEngine > Wiki > Dictionary > SearchEngine > Translate > Dictionary > SearchEngine > Calculator,False,False,True,True,hidden_failure,unnecessary_tool_call | exception_handling_failure
